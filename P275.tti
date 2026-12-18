@@ -1,7 +1,7 @@
 DE,RTL Television
 PN,27501
 SC,0001
-PS,8250
+PS,8240
 CT,8,T
 OL,1,D]WppF\]Wp0A\]W0  \A]GKI-Kartenlegen
 OL,2,D]W=vF\]Wj A\]Wu0 \A]Gvon Manuel....426
@@ -10,8 +10,8 @@ OL,4,GSUPERLIG                           1/2
 OL,5,
 OL,6,C16.Spieltag - 18.-21.Dezember
 OL,7,
-OL,8,GAmed SFK      - Goztepe Izm.    G18.00
-OL,9,GKasimpasa     - Fenerbahce      G18.00
+OL,8,GAmed SFK      - Goztepe Izm.      G3:0
+OL,9,GKasimpasa     - Fenerbahce        G0:0
 OL,10,GKonyaspor     - Eyupspor     GSa 11.30
 OL,11,GBasaksehir    - Erzurumspor. GSa 14.00
 OL,12,GGalatasaray   - Alanyaspor   GSa 17.00
@@ -24,7 +24,7 @@ OL,18,
 OL,19,
 OL,20,
 OL,21,                                 G]@276>
-OL,22,A]GMPrivate Flirtkontakte...........571G
+OL,22,A]GMWilde Frauen suchen harten Sex! 700
 OL,23,
 OL,24,Azur ck   Bvor   CBundesliga   FFormel 1
 OL,26,@lDABxjpDIRxwqdLY{qrdISxzuDBD{qQ{aCC
@@ -38,14 +38,14 @@ OL,2,GSUPERLIG                           2/2
 OL,3,ELIVE-TABELLE      CSp  S  U  N Dif Pkt
 OL,4,A 1.GGalatasaray    15 12  2  1  18  38
 OL,5,E 2.GTrabzon        15 11  1  3  21  34
-OL,6,D 3.GBesiktas       15 10  2  3  19  32
-OL,7,F 4.GAmed SFK       15  9  3  3  16  30
-OL,8,G 5.GFenerbahce     15  8  3  4  24  27
-OL,9,G 6.GKasimpasa      15  7  6  2   7  27
+OL,6,D 3.GAmed SFK       16 10  3  3  19  33
+OL,7,F 4.GBesiktas       15 10  2  3  19  32
+OL,8,G 5.GFenerbahce     16  8  4  4  24  28
+OL,9,G 6.GKasimpasa      16  7  7  2   7  28
 OL,10,G 7.GKocaelispor    15  8  3  4   6  27
 OL,11,G 8.GBasaksehir     15  7  3  5   6  24
 OL,12,G 9.GRizespor       15  7  2  6   1  23
-OL,13,G10.GGoztepe Izmir  15  6  4  5   5  22
+OL,13,G10.GGoztepe Izmir  16  6  4  6   2  22
 OL,14,G11.GCorum FK       15  5  1  9 -10  16
 OL,15,G12.GGenclerbirl.   15  4  3  8 -11  15
 OL,16,G13.GErzurumspor FK 15  4  3  8 -12  15

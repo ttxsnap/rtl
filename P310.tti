@@ -24,7 +24,7 @@ OL,18,G
 OL,19,GBesser! So?........................844
 OL,20,G
 OL,21,G]DKI-Hilfe bei Sorgen: Ruf uns an!.530
-OL,22,G]DMSorgen? KI-Freundin wei~ Rat!...530G
+OL,22,A]GMFlirten mit Niveau - neugierig? 571G
 OL,23,
 OL,24,     CRTL-Shows         FRTL-Service
 FL,310,310,350,400,8FF,100
@@ -32,9 +32,9 @@ PN,31002
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]WppF\]Wp0A\]W0  \A]GJetzt traumhafte
-OL,2,D]W=vF\]Wj A\]Wu0 \A]GReisen buchen.500
-OL,3,D]W  F\]W  A\]W   \Q####################
+OL,1,D]WppF\]Wp0A\]W0  \
+OL,2,D]W=vF\]Wj A\]Wu0 \
+OL,3,D]W  F\]W  A\]W   \
 OL,4,CNEWS, MAGAZINE & DOKUS            G2/2C
 OL,5,G
 OL,6,GSeitenwechsel
