@@ -1,0 +1,59 @@
+DE,RTL Television
+PN,89301
+SC,0001
+PS,8240
+CT,8,T
+OL,1,T$V$Q$ATV-Quoten - R]CKBLICK       G1/2A
+OL,2,      Q#####################
+OL,3, Mittwoch,16.12.26  Aab 3      14-59
+OL,4,D]GRTL             Mio. MA%   Mio. MA%
+OL,5,C03:00 CSI: MIAMI  0,13  6,2  0,05  5,0
+OL,6,G03:09 CSI: DEN T  0,13  6,9  0,05  5,7
+OL,7,C03:53 CSI: DEN T  0,17  9,5  0,10 10,4
+OL,8,G04:37 CSI: DEN T  0,17  9,0  0,10  9,5
+OL,9,C05:18 CSI: DEN T  0,14  6,3  0,09  7,8
+OL,10,G05:59 DEUTSCHLAN  0,17  5,7  0,10  7,1
+OL,11,C08:57 GUTE ZEITE  0,17  4,5  0,09  5,8
+OL,12,G09:27 ULRICH WET  0,15  4,0  0,06  4,9
+OL,13,C09:58 ULRICH WET  0,26  6,6  0,07  5,0
+OL,14,G10:59 BARBARA SA  0,41  9,1  0,07  4,8
+OL,15,C11:59 PUNKT ZW\L  0,63  9,8  0,25 11,7
+OL,16,G14:59 BARBARA SA  0,58  7,2  0,17  6,7
+OL,17,C15:53 ULRICH WET  0,91  9,6  0,26  9,1
+OL,18,G16:56 ULRICH WET  0,97  9,2  0,25  7,9
+OL,19,C17:28 UNTER UNS   0,50  4,2  0,11  3,1
+OL,20,G
+OL,21,AAGF/GfK / DAP AGF SCOPE / RTL Data
+OL,22,A]GMA-Trend > 890  D]GTop 5     > 891
+OL,23,D]Gaktuell  > 892  A]GR}ckblick > 893
+OL,24,Azur}ck  Bvor  CImpressum   FVermarktung
+FL,892,894,109,108,8FF,100
+PN,89302
+SC,0002
+PS,8240
+CT,8,T
+OL,1,T$V$Q$ATV-Quoten - R]CKBLICK       G2/2A
+OL,2,      Q#####################
+OL,3, Mittwoch,16.12.26  Aab 3      14-59
+OL,4,D]GRTL             Mio. MA%   Mio. MA%
+OL,5,C17:59 EXPLOSIV -  0,76  5,3  0,22  5,3
+OL,6,G18:30 EXCLUSIV -  1,27  8,2  0,45 10,0
+OL,7,C18:44 RTL AKTUEL  2,17 13,0  0,65 13,0
+OL,8,G19:04 RTL AKTUEL  1,95 11,2  0,55 10,6
+OL,9,C19:07 ALLES WAS   1,07  6,0  0,32  6,0
+OL,10,G19:38 GUTE ZEITE  1,46  7,3  0,62  9,5
+OL,11,C20:14 STERN TV R  1,05  5,0  0,63  8,3
+OL,12,G22:20 STERN TV    0,93  7,0  0,37  7,4
+OL,13,C00:00 RTL NACHTJ  0,61  8,5  0,23  7,8
+OL,14,G00:28 RTL NACHTJ  0,42  7,3  0,16  6,4
+OL,15,C00:46 RTL NACHTJ  0,31  6,5  0,13  6,3
+OL,16,G00:48 CSI: MIAMI  0,25  6,5  0,12  6,7
+OL,17,C01:37 CSI: MIAMI  0,19  6,5  0,07  5,3
+OL,18,G02:23 CSI: MIAMI  0,17  7,0  0,06  5,2
+OL,19,C
+OL,20,G
+OL,21,AAGF/GfK / DAP AGF SCOPE / RTL Data
+OL,22,A]GMA-Trend > 890  D]GTop 5     > 891
+OL,23,D]Gaktuell  > 892  A]GR}ckblick > 893
+OL,24,Azur}ck  Bvor  CImpressum   FVermarktung
+FL,892,894,109,108,8FF,100
