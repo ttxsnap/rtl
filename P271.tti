@@ -11,10 +11,10 @@ OL,5,
 OL,6,C16.Spieltag - 19.-21.Dezember
 OL,7,
 OL,8,GBrentford     - Newcastle         G1:4
-OL,9,GBournemouth   - Coventry          E1:0
-OL,10,GLeeds Utd     - Fulham            E0:0
-OL,11,GMan City      - Hull City         E1:0
-OL,12,GLiverpool     - Tottenham       G18.30
+OL,9,GBournemouth   - Coventry          G1:1
+OL,10,GLeeds Utd     - Fulham            G3:0
+OL,11,GMan City      - Hull City         G2:1
+OL,12,GLiverpool     - Tottenham         G2:1
 OL,13,GBrighton      - Ipswich      GSo 15.00
 OL,14,GNott'm Fore.  - Everton      GSo 15.00
 OL,15,GSunderland    - Cr.Palace    GSo 15.00
@@ -24,7 +24,7 @@ OL,18,
 OL,19,
 OL,20,
 OL,21,                                 G]@272>
-OL,22,A]GMBis zu 70% sparen auf Zahnersatz 443
+OL,22,A]GMUnkomplizierte Sofortkontakte...800G
 OL,23,
 OL,24,Azur ck   Bvor   CBundesliga   FFormel 1
 FL,270,272,220,250,8FF,100
@@ -37,20 +37,20 @@ OL,2,GPREMIER LEAGUE                     2/2
 OL,3,ELIVE-TABELLE      CSp  S  U  N Dif Pkt
 OL,4,A 1.GArsenal        15 10  4  1  13  34
 OL,5,A 2.GMan City       16  9  4  3  11  31
-OL,6,A 3.GBrighton       15  8  3  4  17  27
-OL,7,A 4.GLiverpool      15  7  5  3   6  26
-OL,8,D 5.GBrentford      16  6  7  3  12  25
-OL,9,G 6.GLeeds Utd      16  6  7  3   7  25
+OL,6,A 3.GLiverpool      16  8  5  3   7  29
+OL,7,A 4.GBrighton       15  8  3  4  17  27
+OL,8,D 5.GLeeds Utd      16  7  6  3  10  27
+OL,9,G 6.GBrentford      16  6  7  3  12  25
 OL,10,G 7.GNewcastle      16  7  4  5   4  25
-OL,11,G 8.GBournemouth    16  7  4  5   1  25
-OL,12,G 9.GHull City      16  6  6  4   6  24
-OL,13,G10.GChelsea        15  7  2  6   3  23
+OL,11,G 8.GHull City      16  6  6  4   6  24
+OL,12,G 9.GChelsea        15  7  2  6   3  23
+OL,13,G10.GBournemouth    16  6  5  5   0  23
 OL,14,G11.GAston Villa    15  5  7  3   4  22
-OL,15,G12.GTottenham      15  5  5  5   1  20
+OL,15,G12.GTottenham      16  5  5  6   0  20
 OL,16,G13.GEverton        15  4  6  5  -4  18
-OL,17,G14.GNott'm Forest  15  3  6  6  -5  15
-OL,18,G15.GCoventry       16  5  0 11 -18  15
-OL,19,G16.GFulham         16  2  8  6  -5  14
+OL,17,G14.GCoventry       16  5  1 10 -17  16
+OL,18,G15.GNott'm Forest  15  3  6  6  -5  15
+OL,19,G16.GFulham         16  2  7  7  -8  13
 OL,20,G17.GSunderland     15  3  4  8 -11  13
 OL,21,A18.GIpswich        15  3  3  9 -13  12
 OL,22,A19.GMan Utd        15  2  5  8 -13  11

@@ -29,6 +29,35 @@ OL,23, G  99ct/Min.Festnetz und mobil     -w-
 OL,24,ANews     BSport     CWetter    FWerbung
 FL,110,200,180,108,8FF,100
 PN,58202
+SC,0001
+PS,8240
+CT,8,T
+OL,1,- S4 h,4h 4<$h 4 4  h 4h,h,4h,4,<$h,$G
+OL,2,  S5 j 5je5= j *:   j,5j$j,5j<% 5 *,4G
+OL,3,A]S-,*,%*"%-$*, %   * %*,* %*"$ % (,%G
+OL,4,
+OL,5,A]@Anja      W            
+OL,6,   Suche Hobbygolfer, der Lust hat, auf
+OL,7,   gemeinsame Freizeitgestaltung
+OL,8,A                    ]@09002-656 656 17
+OL,9,
+OL,10,C]@Susanna   W            
+OL,11,   Hast Du Mut, es mit einer Powerfrau
+OL,12,   aufzunehmen? Dann melde Dich
+OL,13,GBin 49J., habe vielseitige Interessen.
+OL,14,                   0137-737 4618
+OL,15,
+OL,16, ]AINGE   \Mit 66 Jahren da f{ngt das
+OL,17,ALeben an. Wo ist der Mann f.gemeins.
+OL,18,AUnternehmungen  G 0137-737 4619
+OL,19,
+OL,20,A]GVIVI   \GNat}rliche, s}~e Maus, 26,
+OL,21, sucht attraktiven, humorvollen Mann
+OL,22,                   0137-737 4620
+OL,23,AAATW 1 Eur/Anr.Festn. und mobil  -w-
+OL,24,ANews     BSport     CWetter    FWerbung
+FL,110,200,180,108,8FF,100
+PN,58203
 SC,0002
 PS,8240
 CT,8,T

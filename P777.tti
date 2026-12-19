@@ -1,8 +1,7 @@
 DE,RTL Television
-PN,77701
+PN,77700
 SC,0000
 PS,8241
-CT,8,T
 OL,1,G
 OL,2,
 OL,3,
@@ -26,63 +25,5 @@ OL,20,@]GKK1. und 2. Bundesliga, Champions /
 OL,21,@]GKKEuropa League und DFB-Pokal - hier
 OL,22,@]GKKgibt's alle Tore im Live-Ticker
 OL,23,A]GKKSport-Meldungen & Ergebnisse >200
-OL,24,         A                   B
-FL,220,221,777,777,8FF,100
-PN,77702
-SC,0000
-PS,8241
-CT,8,T
-OL,1,G                   KKM05-KOEG2:2G(2:1)
-OL,2,
-OL,3,
-OL,4,
-OL,5,
-OL,6,
-OL,7,
-OL,8,
-OL,9,
-OL,10,
-OL,11,
-OL,12,
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
-OL,23,
-OL,24,         A                   B
-FL,220,221,777,777,8FF,100
-PN,77703
-SC,0000
-PS,8241
-CT,8,T
-OL,1,G                   KKSVE-HSVG1:1G(0:0)
-OL,2,
-OL,3,
-OL,4,
-OL,5,
-OL,6,
-OL,7,
-OL,8,
-OL,9,
-OL,10,
-OL,11,
-OL,12,
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
-OL,23,
 OL,24,         A                   B
 FL,220,221,777,777,8FF,100

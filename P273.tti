@@ -13,8 +13,8 @@ OL,7,
 OL,8,GFrosinone     - Lazio Rom         G2:6
 OL,9,GLecce         - Inter             G1:5
 OL,10,GSassuolo      - Parma             G4:1
-OL,11,GAC Mailand    - Como 1907       G18.00
-OL,12,GAS Rom        - Juventus        G20.45
+OL,11,GAC Mailand    - Como 1907         G1:1
+OL,12,GAS Rom        - Juventus          G0:3
 OL,13,GAC Florenz    - Bologna      GSo 12.30
 OL,14,GFC Turin      - Cagliari     GSo 15.00
 OL,15,GVenezia FC    - AC Monza     GSo 15.00
@@ -24,7 +24,7 @@ OL,18,
 OL,19,
 OL,20,
 OL,21,                                 G]@274>
-OL,22,A]GMBis zu 70% sparen auf Zahnersatz 443
+OL,22,A]GMAnonyme Kontakte zu sexy Frauen 700
 OL,23,
 OL,24,Azur ck   Bvor   CBundesliga   FFormel 1
 FL,272,274,220,250,8FF,100
@@ -37,11 +37,11 @@ OL,2,GSERIE A                            2/2
 OL,3,ELIVE-TABELLE      CSp  S  U  N Dif Pkt
 OL,4,A 1.GLazio Rom      16 13  3  0  25  42
 OL,5,A 2.GInter          16 11  4  1  23  37
-OL,6,A 3.GAC Mailand     15 10  4  1  16  34
-OL,7,A 4.GAS Rom         15 10  3  2  27  33
-OL,8,D 5.GComo 1907      15 10  2  3  12  32
-OL,9,C 6.GFrosinone      16  8  3  5   5  27
-OL,10,G 7.GJuventus       15  7  3  5   7  24
+OL,6,A 3.GAC Mailand     16 10  5  1  16  35
+OL,7,A 4.GAS Rom         16 10  3  3  24  33
+OL,8,D 5.GComo 1907      16 10  3  3  12  33
+OL,9,C 6.GJuventus       16  8  3  5  10  27
+OL,10,G 7.GFrosinone      16  8  3  5   5  27
 OL,11,G 8.GBologna        15  6  4  5   2  22
 OL,12,G 9.GAtalanta       15  6  4  5   1  22
 OL,13,G10.GSSC Neapel     15  5  5  5   4  20

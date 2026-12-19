@@ -10,9 +10,9 @@ OL,4,GSUPER LEAGUE                       1/2
 OL,5,
 OL,6,C18.Spieltag - 19.-20.Dezember
 OL,7,
-OL,8,GFC Lausanne   - St.Gallen       G18.00
-OL,9,GGrasshoppers  - FC Luzern       G18.00
-OL,10,GFC Basel      - FC Zurich       G20.30
+OL,8,GFC Lausanne   - St.Gallen         G2:2
+OL,9,GGrasshoppers  - FC Luzern         G3:2
+OL,10,GFC Basel      - FC Zurich         E1:0
 OL,11,GFC Vaduz      - FC Lugano    GSo 14.00
 OL,12,GFC Thun       - FC Sion      GSo 16.30
 OL,13,GServette      - Young Boys   GSo 16.30
@@ -41,15 +41,15 @@ OL,5,ELIVE-TABELLE      CSp  S  U  N Dif Pkt
 OL,6,A 1.GFC Lugano      17 13  3  1  23  42
 OL,7,A 2.GYoung Boys     17 12  4  1  23  40
 OL,8,A 3.GFC Sion        17 10  3  4  13  33
-OL,9,A 4.GSt.Gallen      17  8  2  7   1  26
-OL,10,A 5.GFC Zurich      17  6  7  4  -1  25
-OL,11,A 6.GFC Luzern      17  5  6  6  -3  21
+OL,9,A 4.GSt.Gallen      18  8  3  7   1  27
+OL,10,A 5.GFC Zurich      18  6  7  5  -2  25
+OL,11,A 6.GFC Luzern      18  5  6  7  -4  21
 OL,12,A 7.GServette       17  5  4  8  -3  19
-OL,13,A 8.GFC Thun        17  5  3  9 -10  18
-OL,14,A 9.GFC Basel       17  4  4  9  -8  16
-OL,15,A10.GFC Vaduz       17  4  3 10  -5  15
-OL,16,A11.GGrasshoppers   17  3  6  8 -15  15
-OL,17,A12.GFC Lausanne    17  1  7  9 -15  10
+OL,13,A 8.GFC Basel       18  5  4  9  -7  19
+OL,14,A 9.GFC Thun        17  5  3  9 -10  18
+OL,15,A10.GGrasshoppers   18  4  6  8 -14  18
+OL,16,A11.GFC Vaduz       17  4  3 10  -5  15
+OL,17,A12.GFC Lausanne    18  1  8  9 -15  11
 OL,18,
 OL,19,
 OL,20,
