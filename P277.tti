@@ -1,7 +1,7 @@
 DE,RTL Television
 PN,27701
 SC,0001
-PS,8240
+PS,8250
 CT,8,T
 OL,1,D]WppF\]Wp0A\]W0  \
 OL,2,D]W=vF\]Wj A\]Wu0 \
@@ -10,9 +10,9 @@ OL,4,GSUPER LEAGUE                       1/2
 OL,5,
 OL,6,C18.Spieltag - 19.-20.Dezember
 OL,7,
-OL,8,GFC Lausanne   - St.Gallen    GSa 18.00
-OL,9,GGrasshoppers  - FC Luzern    GSa 18.00
-OL,10,GFC Basel      - FC Zurich    GSa 20.30
+OL,8,GFC Lausanne   - St.Gallen       G18.00
+OL,9,GGrasshoppers  - FC Luzern       G18.00
+OL,10,GFC Basel      - FC Zurich       G20.30
 OL,11,GFC Vaduz      - FC Lugano    GSo 14.00
 OL,12,GFC Thun       - FC Sion      GSo 16.30
 OL,13,GServette      - Young Boys   GSo 16.30

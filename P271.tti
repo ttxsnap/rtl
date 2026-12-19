@@ -10,11 +10,11 @@ OL,4,GPREMIER LEAGUE                     1/2
 OL,5,
 OL,6,C16.Spieltag - 19.-21.Dezember
 OL,7,
-OL,8,GBrentford     - Newcastle    GSa 13.30
-OL,9,GBournemouth   - Coventry     GSa 16.00
-OL,10,GLeeds Utd     - Fulham       GSa 16.00
-OL,11,GMan City      - Hull City    GSa 16.00
-OL,12,GLiverpool     - Tottenham    GSa 18.30
+OL,8,GBrentford     - Newcastle       G13.30
+OL,9,GBournemouth   - Coventry        G16.00
+OL,10,GLeeds Utd     - Fulham          G16.00
+OL,11,GMan City      - Hull City       G16.00
+OL,12,GLiverpool     - Tottenham       G18.30
 OL,13,GBrighton      - Ipswich      GSo 15.00
 OL,14,GNott'm Fore.  - Everton      GSo 15.00
 OL,15,GSunderland    - Cr.Palace    GSo 15.00
@@ -24,7 +24,7 @@ OL,18,
 OL,19,
 OL,20,
 OL,21,                                 G]@272>
-OL,22,A]GMUnkomplizierte Sofortkontakte...800G
+OL,22,
 OL,23,
 OL,24,Azur ck   Bvor   CBundesliga   FFormel 1
 FL,270,272,220,250,8FF,100

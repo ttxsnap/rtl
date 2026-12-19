@@ -12,9 +12,9 @@ OL,6,C16.Spieltag - 18.-20.Dezember
 OL,7,
 OL,8,GFrosinone     - Lazio Rom         G2:6
 OL,9,GLecce         - Inter             G1:5
-OL,10,GSassuolo      - Parma        GSa 15.00
-OL,11,GAC Mailand    - Como 1907    GSa 18.00
-OL,12,GAS Rom        - Juventus     GSa 20.45
+OL,10,GSassuolo      - Parma           G15.00
+OL,11,GAC Mailand    - Como 1907       G18.00
+OL,12,GAS Rom        - Juventus        G20.45
 OL,13,GAC Florenz    - Bologna      GSo 12.30
 OL,14,GFC Turin      - Cagliari     GSo 15.00
 OL,15,GVenezia FC    - AC Monza     GSo 15.00
@@ -24,13 +24,13 @@ OL,18,
 OL,19,
 OL,20,
 OL,21,                                 G]@274>
-OL,22,A]GMAnonyme Kontakte zu sexy Frauen 700
+OL,22,
 OL,23,
 OL,24,Azur ck   Bvor   CBundesliga   FFormel 1
 FL,272,274,220,250,8FF,100
 PN,27302
 SC,0002
-PS,8240
+PS,8250
 CT,8,T
 OL,1,G
 OL,2,GSERIE A                            2/2

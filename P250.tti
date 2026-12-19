@@ -1,7 +1,7 @@
 DE,RTL Television
 PN,25001
 SC,0001
-PS,8250
+PS,8240
 CT,8,T
 OL,1,D]WppF\]Wp0A\]W0  \
 OL,2,D]W=vF\]Wj A\]Wu0 \
@@ -31,7 +31,7 @@ OL,26,@oDLXo}sDN\xzudACo}CCCCCCC
 FL,248,251,220,280,8FF,100
 PN,25002
 SC,0002
-PS,8240
+PS,8250
 CT,8,T
 OL,1,D]WppF\]Wp0A\]W0  \    C]DScharfe Kurven
 OL,2,D]W=vF\]Wj A\]Wu0 \    C]D  744, 745
@@ -54,7 +54,7 @@ OL,18,
 OL,19,
 OL,20,
 OL,21,D]GMEGA FLIRT FUN - ruf an leg los..800
-OL,22,A]GMSex-Spiele LIVE! > 730,746,759,763@]
+OL,22,A]GM580-583   Sofortkontakte   580-583 G
 OL,23,
 OL,24,Azur ck  Bvor  CBundesliga   FSport-News
 OL,26,@oDLXo}sDN\xzudACo}CCCCCCC
@@ -84,10 +84,10 @@ OL,18,
 OL,19,
 OL,20,
 OL,21,D]GMEGA FLIRT FUN - ruf an leg los..800
-OL,22,A]GM-> in die Kiste fur nur 99ct/SMS 790
+OL,22,A]GMMit Vollspeed ins hei e Date > 678 G
 OL,23,
 OL,24,Azur ck  Bvor  CBundesliga   FSport-News
-OL,26,@oDLXo}sDN\xzudACo}~dJUxzCCCCC
+OL,26,@oDLXo}sDN\xzudACo}~dLYo}CCCCC
 FL,248,251,220,280,8FF,100
 PN,25004
 SC,0004

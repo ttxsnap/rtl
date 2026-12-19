@@ -1,7 +1,7 @@
 DE,RTL Television
 PN,22001
 SC,0001
-PS,8250
+PS,8240
 CT,8,T
 OL,1,D]WppF\]Wp0A\]W0  \A]GEr sucht ihn live
 OL,2,D]W=vF\]Wj A\]Wu0 \A]Gam Telefon....667
@@ -10,11 +10,11 @@ OL,4,G1.BUNDESLIGA                       1/4
 OL,5,
 OL,6,C14.Spieltag - 18.-20.Dezember
 OL,7,GFC Bayern   - Werder         G2:0 >222
-OL,8,GLeverkusen  - E.Frankfu.GSa 15.30 >223
-OL,9,GAugsburg    - Paderborn GSa 15.30 >224
-OL,10,GMainz 05    - Koln      GSa 15.30 >225
-OL,11,GElversberg  - Hamburg   GSa 15.30 >226
-OL,12,GRB Leipzig  - Dortmund  GSa 18.30 >227
+OL,8,GLeverkusen  - E.Frankfu.   G15.30 >223
+OL,9,GAugsburg    - Paderborn    G15.30 >224
+OL,10,GMainz 05    - Koln         G15.30 >225
+OL,11,GElversberg  - Hamburg      G15.30 >226
+OL,12,GRB Leipzig  - Dortmund     G18.30 >227
 OL,13,GFreiburg    - Stuttgart GSo 15.30 >228
 OL,14,GU.Berlin    - HoffenheimGSo 17.30 >229
 OL,15,GSchalke     - M'gladbachGSo 19.30 >230
@@ -31,7 +31,7 @@ OL,26,@rDHPxw{dBExp|DABxp~dBExzCCCCC
 FL,219,221,250,777,8FF,100
 PN,22002
 SC,0002
-PS,8250
+PS,8240
 CT,8,T
 OL,1,D]WppF\]Wp0A\]W0  \A]GEr sucht ihn live
 OL,2,D]W=vF\]Wj A\]Wu0 \A]Gam Telefon....667
@@ -40,11 +40,11 @@ OL,4,G1.BUNDESLIGA                       2/4
 OL,5,
 OL,6,C14.Spieltag - 18.-20.Dezember
 OL,7,GFC Bayern   - Werder         G2:0 >222
-OL,8,GLeverkusen  - E.Frankfu.GSa 15.30 >223
-OL,9,GAugsburg    - Paderborn GSa 15.30 >224
-OL,10,GMainz 05    - Koln      GSa 15.30 >225
-OL,11,GElversberg  - Hamburg   GSa 15.30 >226
-OL,12,GRB Leipzig  - Dortmund  GSa 18.30 >227
+OL,8,GLeverkusen  - E.Frankfu.   G15.30 >223
+OL,9,GAugsburg    - Paderborn    G15.30 >224
+OL,10,GMainz 05    - Koln         G15.30 >225
+OL,11,GElversberg  - Hamburg      G15.30 >226
+OL,12,GRB Leipzig  - Dortmund     G18.30 >227
 OL,13,GFreiburg    - Stuttgart GSo 15.30 >228
 OL,14,GU.Berlin    - HoffenheimGSo 17.30 >229
 OL,15,GSchalke     - M'gladbachGSo 19.30 >230
@@ -54,10 +54,10 @@ OL,18,GLive-Tabelle.. 221SjG2.BL Ergebnis 233
 OL,19,GTorjagerliste. 231SjG2.BL Tabelle. 234
 OL,20,GNach.Spieltag. 232SjG3.BL Erg/Tab. 235
 OL,21,FErgebnis-Ticker zur 1.& 2.Liga     777
-OL,22,A]GMDie XXX-FLATRATE: Nur 3 EUR/Tag 763
+OL,22,A]GMSingle-Frauen live nur fur dich 570
 OL,23,
 OL,24,Azur ck   Bvor   CFormel 1  FLive-Ticker
-OL,26,@rDHPxw{dBExp|DABxpCCCCCCC
+OL,26,@rDHPxw{dBExp|DABxp~DN\xzCCCCC
 FL,219,221,250,777,8FF,100
 PN,22003
 SC,0003
@@ -70,11 +70,11 @@ OL,4,G1.BUNDESLIGA                       3/4
 OL,5,
 OL,6,C14.Spieltag - 18.-20.Dezember
 OL,7,GFC Bayern   - Werder         G2:0 >222
-OL,8,GLeverkusen  - E.Frankfu.GSa 15.30 >223
-OL,9,GAugsburg    - Paderborn GSa 15.30 >224
-OL,10,GMainz 05    - Koln      GSa 15.30 >225
-OL,11,GElversberg  - Hamburg   GSa 15.30 >226
-OL,12,GRB Leipzig  - Dortmund  GSa 18.30 >227
+OL,8,GLeverkusen  - E.Frankfu.   G15.30 >223
+OL,9,GAugsburg    - Paderborn    G15.30 >224
+OL,10,GMainz 05    - Koln         G15.30 >225
+OL,11,GElversberg  - Hamburg      G15.30 >226
+OL,12,GRB Leipzig  - Dortmund     G18.30 >227
 OL,13,GFreiburg    - Stuttgart GSo 15.30 >228
 OL,14,GU.Berlin    - HoffenheimGSo 17.30 >229
 OL,15,GSchalke     - M'gladbachGSo 19.30 >230
@@ -84,7 +84,7 @@ OL,18,GLive-Tabelle.. 221SjG2.BL Ergebnis 233
 OL,19,GTorjagerliste. 231SjG2.BL Tabelle. 234
 OL,20,GNach.Spieltag. 232SjG3.BL Erg/Tab. 235
 OL,21,FErgebnis-Ticker zur 1.& 2.Liga     777
-OL,22,A]GMEr sucht Ihn live am Telefon > 778 G
+OL,22,A]GMSinnliche Frauen jeden Alters > 480
 OL,23,
 OL,24,Azur ck   Bvor   CFormel 1  FLive-Ticker
 OL,26,@rDHPxw{dBExp|DABxpCCCCCCC
@@ -100,11 +100,11 @@ OL,4,G1.BUNDESLIGA                       4/4
 OL,5,
 OL,6,C14.Spieltag - 18.-20.Dezember
 OL,7,GFC Bayern   - Werder         G2:0 >222
-OL,8,GLeverkusen  - E.Frankfu.GSa 15.30 >223
-OL,9,GAugsburg    - Paderborn GSa 15.30 >224
-OL,10,GMainz 05    - Koln      GSa 15.30 >225
-OL,11,GElversberg  - Hamburg   GSa 15.30 >226
-OL,12,GRB Leipzig  - Dortmund  GSa 18.30 >227
+OL,8,GLeverkusen  - E.Frankfu.   G15.30 >223
+OL,9,GAugsburg    - Paderborn    G15.30 >224
+OL,10,GMainz 05    - Koln         G15.30 >225
+OL,11,GElversberg  - Hamburg      G15.30 >226
+OL,12,GRB Leipzig  - Dortmund     G18.30 >227
 OL,13,GFreiburg    - Stuttgart GSo 15.30 >228
 OL,14,GU.Berlin    - HoffenheimGSo 17.30 >229
 OL,15,GSchalke     - M'gladbachGSo 19.30 >230

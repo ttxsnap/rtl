@@ -1,10 +1,10 @@
 DE,RTL Television
 PN,20900
 SC,0000
-PS,8250
-OL,1,D]WppF\]Wp0A\]W0  \
-OL,2,D]W=vF\]Wj A\]Wu0 \
-OL,3,D]W  F\]W  A\]W   \
+PS,8240
+OL,1,D]WppF\]Wp0A\]W0  \A]GSingles warten
+OL,2,D]W=vF\]Wj A\]Wu0 \A]Gauf Dich......800
+OL,3,D]W  F\]W  A\]W   \Q####################
 OL,4,GFUSSBALL                           1/1
 OL,5,
 OL,6,CHainer wunscht sich fitte Stars
@@ -23,8 +23,9 @@ OL,18,GZDF. Die Munchner empfangen am Freitag-
 OL,19,Gabend (20.30 Uhr/Sky) Werder Bremen.
 OL,20,
 OL,21,                                 G]@210>
-OL,22,A]GM Scharfe Girls 19+ Live! 744-746
+OL,22,G]DMDeine KI-Freundin hort Dir zu!..530G
 OL,23,
 OL,24,Azur ck   Bvor   CBundesliga   FFormel 1
-OL,26,@ndDIxzpDKVxpvDABxpwdISxzxDKVo}zdEKxzC
+OL,26,@ndDIxzpDKVxpvDABxpwdISxzxDKVo}zdEKxz~dK
+OL,26,AWxwCCCCCCCCCCCC
 FL,208,210,220,250,8FF,100

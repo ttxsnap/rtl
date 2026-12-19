@@ -1,55 +1,27 @@
 DE,RTL Television
-PN,84801
-SC,0001
+PN,84800
+SC,0000
 PS,8240
-CT,8,T
 OL,1,A]W p|t0
-OL,2,A]W~# #mp                  GAktionsende
-OL,3,A]W}0 `? +u    G L e t ' s  G26.12.2026
-OL,4,A]W"/t~!  j5xl4 |`t  x|0`<t Gnach
-OL,5,A]W>mx7  `~i5j5`' z7"a|' G"Wer wird
-OL,6,A]W+,/#-./!"-'-!/ +&"/,!+,& GMillion1/2
-OL,7,G]@H***MAGISCHE WEIHNACHTEN***
-OL,8,G]@Ihre Chance aufA100.000 Euro!
-OL,9,G]@
-OL,10,G]ATELEFON: 01379-1010 + ENDZIFFER
-OL,11,G]ASMS: ENDZIFFER@anA44644
-OL,12,G]@0,50 EUR/Teilnahme +
-OL,13,G]@Gewinnm|glichkeit ab 14 J.
-OL,14,G]A
-OL,15,G]AAUT: 0901-061061 + ENDZIFFER
-OL,16,G]@0,60 EUR/Anruf
-OL,17,G]ASCHWEIZ: 0901-5916 + ENDZIFFER
-OL,18,G]@0,90 CHF/Anruf; Alternativteilnahme
-OL,19,G]@Smartphone/Tablet(nur Gewinnspiel):
-OL,20,G]@m.letsdance.twister.ch
-OL,21,G]AEndziffern erfahren Sie in der Show!
-OL,22,A]GTeilnahme & Gewinnm|glichkeit ab 14J.
-OL,23,A]GInfos: RTLtext 835 & RTL.deAInfos: RT
-PN,84802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,A]W p|t0
-OL,2,A]W~# #mp                  GIhre
-OL,3,A]W}0 `? +u    G L e t ' s  G100.000EUR
-OL,4,A]W"/t~!  j5xl4 |`t  x|0`<t GChance!
+OL,2,A]W~# #mp                  G   Das
+OL,3,A]W}0 `? +u    G L e t ' s  GZuschauer-
+OL,4,A]W"/t~!  j5xl4 |`t  x|0`<t G Voting
 OL,5,A]W>mx7  `~i5j5`' z7"a|'
-OL,6,A]W+,/#-./!"-'-!/ +&"/,!+,&        G2/2W
-OL,7,G]@Weihnachten wird magisch!
-OL,8,G]@
-OL,9,G]@Mit Ihrer Teilnahme am Voting haben
-OL,10,G]@Sie automatisch die Chance auf
+OL,6,A]W+,/#-./!"-'-!/ +&"/,!+,&        G1/1W
+OL,7,G]G
+OL,8,M]A Das Zuschauer-Voting ist beendet.
+OL,9,
+OL,10,G]A
 OL,11,G]@
-OL,12,G]AIM100.000 Euro
+OL,12,M]@ Der CHRISTMAS DANCING STAR 2026
 OL,13,
-OL,14,G]A
-OL,15,G]@Lassen Sie sich das nicht entgehen!
-OL,16,G]@
-OL,17,G]@Aktionsende: 26.12.26 nach
-OL,18,G]@'Wer wird Million{r?'
-OL,19,G]@Weitere Infos & teilnehmende Formate
-OL,20,G]@auf winario.de
-OL,21,G]ATelefonnummern & Endziffern  >>>
-OL,22,A]GTeilnahme & Gewinnm|glichkeit ab 14J.
-OL,23,A]GInfos: RTLtext 835 & RTL.deAInfos: RT
+OL,14,G]@ M       wurde gew{hlt!
+OL,15,
+OL,16,G]A
+OL,17,G]ABekanntgabe 100.000 Euro Gewinner
+OL,18,G]Aam n{chsten Werktag auf winario.de
+OL,19,G]@
+OL,20,G]@Wir gratulieren & w}nschen allen
+OL,21,G]@fr|hliche Weihnachten.
+OL,22,A]GM
+OL,23,

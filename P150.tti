@@ -1,7 +1,7 @@
 DE,RTL Television
 PN,15001
 SC,0001
-PS,8250
+PS,8240
 CT,8,T
 OL,1,D]WppF\]Wp0A\]W0  \A]GVollgas ohne
 OL,2,D]W=vF\]Wj A\]Wu0 \A]GWartezeit.....772
@@ -59,7 +59,7 @@ OL,24,ANews      Bvor      CProgramm     FGZSZ
 FL,110,151,300,601,8FF,100
 PN,15003
 SC,0003
-PS,8240
+PS,8250
 CT,8,T
 OL,1,D]WppF\]Wp0A\]W0  \A]GVollgas ohne
 OL,2,D]W=vF\]Wj A\]Wu0 \A]GWartezeit.....772
@@ -88,7 +88,7 @@ OL,24,ANews      Bvor      CProgramm     FGZSZ
 FL,110,151,300,601,8FF,100
 PN,15004
 SC,0004
-PS,8250
+PS,8240
 CT,8,T
 OL,1,D]WppF\]Wp0A\]W0  \
 OL,2,D]W=vF\]Wj A\]Wu0 \
@@ -169,7 +169,7 @@ OL,18,CNeu im Kino
 OL,19,GMCU-Film vereint die Heldenteams...167
 OL,20,GDas gro~e Finale von "Dune"........168
 OL,21,G
-OL,22,A]GMLust auf geile Frauen?  > 728,754  G
+OL,22,A]GM   666 <  Neu! SPEED Dating > 666  G
 OL,23,
 OL,24,ANews      Bvor      CProgramm     FGZSZ
 FL,110,151,300,601,8FF,100
