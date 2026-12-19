@@ -1,26 +1,26 @@
 {
  "service": "RTL Television",
  "pid": 105,
- "pages": 443,
- "subpages": 833,
+ "pages": 442,
+ "subpages": 838,
  "hex_pages": [],
- "saved": "2026-12-19T04:36:44+0000",
+ "saved": "2026-12-19T10:45:58+0000",
  "header": {
   "page": "100",
-  "raw": "100\u0007RTLtext  \u0007Sa 19.12.\u000705:36:13"
+  "raw": "100\u0007RTLtext  \u0007Sa 19.12.\u000711:45:27"
  },
- "x26_pages": 100,
+ "x26_pages": 96,
  "rolling_pages": [
   "100",
   "101",
   "200",
-  "419",
   "423",
   "437",
   "438",
   "593",
   "596",
   "598",
+  "671",
   "712",
   "713",
   "714",
@@ -28,7 +28,12 @@
  ],
  "data_pages": {},
  "dvr_overflows": 0,
- "cn_db": 32.27,
+ "cn_db": 32.58,
  "mhz": 362,
- "kept_missing": {}
+ "kept_missing": {
+  "840": {
+   "runs": 1,
+   "last_seen": "2026-12-19T04:36:44+0000"
+  }
+ }
 }

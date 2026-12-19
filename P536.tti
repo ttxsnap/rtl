@@ -1,27 +1,57 @@
 DE,RTL Television
-PN,53600
-SC,0000
+PN,53601
+SC,0001
 PS,8240
+CT,8,T
 OL,1,D]WppF\]Wp0A\]W0  \
 OL,2,D]W=vF\]Wj A\]Wu0 \
 OL,3,D]W  F\]W  A\]W   \
-OL,4,C                                   1/1
-OL,5,C                       So 20.12.C10:50
+OL,4,C                                   1/2
+OL,5,C                       So 20.12.C16:00
 OL,6,G                                C
-OL,7,CK|nigliche Weihnachten
+OL,7,CEine K|nigin zu Weihnachten (UT)
 OL,8,C
-OL,9,GPrinz Leopold von Cordinia verliebt
-OL,10,Gsich in Emily Taylor, eine einfache
-OL,11,GN{herin aus Philadelphia, und m|chte
-OL,12,Gsie heiraten. Seine Mutter, K|nigin
-OL,13,GIsadora, hat jedoch andere Vorstellun-
-OL,14,Ggen f}r die Zukunft ihres Sohnes und
-OL,15,Gstellt sich gegen die Verbindung. Die
-OL,16,GGeschichte dreht sich um die Heraus-
-OL,17,Gforderungen, die das Paar aufgrund der
-OL,18,Gunterschiedlichen Erwartungen und ge-
-OL,19,Gsellschaftlichen Standesunterschiede
-OL,20,Gbew{ltigen muss.
+OL,9,GF}r das rund um die Uhr arbeitende
+OL,10,GZimmerm{dchen Allie liegt nichts fer-
+OL,11,Gner, als eine K|nigin zu Weihnachten
+OL,12,Gzu sein. Als sie dann auch noch gefeu-
+OL,13,Gert wird, tritt sie widerwillig den
+OL,14,GJob als Kinderm{dchen eines jungen
+OL,15,GM{dchens an. Dessen Familie lebt al-
+OL,16,Glerdings in Europa in einem echten
+OL,17,GSchloss...
+OL,18,G
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,A]GMDer ganze Text im ]berblick.....101
+OL,23,
+OL,24,      CWetter             FWerbung
+FL,536,536,180,891,8FF,100
+PN,53602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]WppF\]Wp0A\]W0  \
+OL,2,D]W=vF\]Wj A\]Wu0 \
+OL,3,D]W  F\]W  A\]W   \
+OL,4,C                                   2/2
+OL,5,C                       Fr 25.12.C10:50
+OL,6,G                       Sa 26.12.C07:50
+OL,7,CEine K|nigin zu Weihnachten (UT)
+OL,8,C
+OL,9,GF}r das rund um die Uhr arbeitende
+OL,10,GZimmerm{dchen Allie liegt nichts fer-
+OL,11,Gner, als eine K|nigin zu Weihnachten
+OL,12,Gzu sein. Als sie dann auch noch gefeu-
+OL,13,Gert wird, tritt sie widerwillig den
+OL,14,GJob als Kinderm{dchen eines jungen
+OL,15,GM{dchens an. Dessen Familie lebt al-
+OL,16,Glerdings in Europa in einem echten
+OL,17,GSchloss...
+OL,18,G
+OL,19,G
+OL,20,G
 OL,21,G
 OL,22,A]GMDer ganze Text im ]berblick.....101
 OL,23,
