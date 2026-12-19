@@ -1,30 +1,92 @@
 DE,RTL Television
-PN,22600
+PN,22601
 SC,0000
 PS,8240
+CT,8,T
 OL,1,D]WppF\]Wp0A\]W0  \A]GHeute noch
 OL,2,D]W=vF\]Wj A\]Wu0 \A]Gverabrden?!...571
 OL,3,D]W  F\]W  A\]W   \Q####################
-OL,4,GElversberg - Hamburg         GSa 15.30
+OL,4,G1.BUNDESLIGA                       1/1
 OL,5,
-OL,6,C       Stadion:GUrsapharm-Arena
-OL,7,C               GElversberg
-OL,8,
-OL,9,CSchiedsrichter:GSchlager
-OL,10,C   Assistent 1:GWaschitzki-Gunther
-OL,11,C   Assistent 2:GFritsch
-OL,12,
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,C        RB Leipzig - Dortmund ->G]@227>
+OL,6,CHSV holt glucklichen Punkt
+OL,7,GDer Hamburger SV hat sich im nachsten
+OL,8,GDuell mit einem Aufsteiger immerhin zu
+OL,9,Geinem Teilerfolg gerettet. Die Nord-
+OL,10,Gdeutschen holten bei der SV Elversberg
+OL,11,Gtrotz klarer Unterlegenheit ein 1:1
+OL,12,G(0:0) und betrieben nach der Heimpleite
+OL,13,Ggegen Schalke 04 zumindest ein kleines
+OL,14,GStuck Wiedergutmachung.
+OL,15,G
+OL,16,GDie Saarlander agierten extrem domi-
+OL,17,Gnant, verpassten aber den greifbaren
+OL,18,Gdritten Sieg in Serie. Nach dem Ruck-
+OL,19,Gstand durch Albert Gronbaek (49.) ret-
+OL,20,Gtete Francis Onyeka (52.) das Remis.
+OL,21,                                 G]@227>
 OL,22,A]GMBis zu 70% sparen auf Zahnersatz 443
 OL,23,
 OL,24,Azur ck   Bvor   CFormel 1  FLive-Ticker
-OL,26,@rdN]xzCCCCCCCCCCC
+OL,26,@nDFLxzodO_xpvdACxzxDEJxpzDQbxz{DKVxwndF
+OL,26,AMiqPitpdHQi`xDFLIrOIPyDGNIzCCCC
+FL,777,227,250,777,8FF,100
+PN,22602
+SC,0001
+PS,8240
+CT,8,T
+OL,1,D]WppF\]Wp0A\]W0  \A]GHeute noch
+OL,2,D]W=vF\]Wj A\]Wu0 \A]Gverabrden?!...571
+OL,3,D]W  F\]W  A\]W   \Q####################
+OL,4,G1.BUNDESLIGA                       1/2
+OL,5,
+OL,6,CHSV holt glucklichen Punkt
+OL,7,GDer Hamburger SV hat sich im nachsten
+OL,8,GDuell mit einem Aufsteiger immerhin zu
+OL,9,Geinem Teilerfolg gerettet. Die Nord-
+OL,10,Gdeutschen holten bei der SV Elversberg
+OL,11,Gtrotz klarer Unterlegenheit ein 1:1
+OL,12,G(0:0) und betrieben nach der Heimpleite
+OL,13,Ggegen Schalke 04 zumindest ein kleines
+OL,14,GStuck Wiedergutmachung.
+OL,15,G
+OL,16,GDie Saarlander agierten extrem domi-
+OL,17,Gnant, verpassten aber den greifbaren
+OL,18,Gdritten Sieg in Serie. Nach dem Ruck-
+OL,19,Gstand durch Albert Gronbaek (49.) ret-
+OL,20,Gtete Francis Onyeka (52.) das Remis.
+OL,21,                                 G]@227>
+OL,22,A]GMBis zu 70% sparen auf Zahnersatz 443
+OL,23,
+OL,24,Azur ck   Bvor   CFormel 1  FLive-Ticker
+OL,26,@nDFLxzodO_xpvdACxzxDEJxpzDQbxz{DKVxwC
+FL,777,227,250,777,8FF,100
+PN,22603
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]WppF\]Wp0A\]W0  \A]GHeute noch verab-
+OL,2,D]W=vF\]Wj A\]Wu0 \A]Greden?!.......571
+OL,3,D]W  F\]W  A\]W   \Q####################
+OL,4,GElversberg - Hamburg        G1:1G(0:0)
+OL,5,
+OL,6,FTore:G0:1GGronbakG(49.),G1:1GOnyekaGGGG
+OL,7,G(52.)
+OL,8,FSVE:GKristofG-GGuntherG(74.Adam),GGGGGG
+OL,9,GPinckert,CRohr,GSirchG-GKeidel,GOnyekaG
+OL,10,G(88.Schnellbacher),GPorebaG-GFutkeuGGGG
+OL,11,G(64.Mokwa),GPetkovG(88.Darvich),GGGGGGG
+OL,12,GZimmerschiedG(64.Krattenmacher)
+OL,13,FHSV:GTangvikG-GBornauw,COuahdi,GGGGGGGG
+OL,14,CWolfe,GTorunarigha,CVuskovicGGGGGGGGGGG
+OL,15,G(88.Poulsen)G-GAdelineC(65.Stange),GGGG
+OL,16,GCapaldo,GGronbakG(74.Lokonga)G-GDakaGGG
+OL,17,G(65.Moffi),CRossing-LelesiitGGGGGGGGGGG
+OL,18,G(65.Vieira)
+OL,19,CSR:GSchlager        CZ:G9.307
+OL,20,
+OL,21,C        RB Leipzig - Dortmund ->G]@227>
+OL,22,A]GMNetter Plausch mit Singles   > 571 G
+OL,23,
+OL,24,Azur ck   Bvor   CFormel 1  FLive-Ticker
+OL,26,@ndFMxwPxppdHQxzxDFLxwOxpyDGNxwCCC
 FL,777,227,250,777,8FF,100
