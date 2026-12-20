@@ -18,13 +18,13 @@ OL,12,GAS Rom        - Juventus          G0:3
 OL,13,GAC Florenz    - Bologna           G1:3
 OL,14,GFC Turin      - Cagliari          G1:0
 OL,15,GVenezia FC    - AC Monza          G1:2
-OL,16,GFC Genua      - Udinese         G18.00
-OL,17,GAtalanta      - SSC Neapel      G20.45
+OL,16,GFC Genua      - Udinese           G0:2
+OL,17,GAtalanta      - SSC Neapel        G2:2
 OL,18,
 OL,19,
 OL,20,
 OL,21,                                 G]@274>
-OL,22,A]GMBis zu 70% sparen auf Zahnersatz 443
+OL,22,A]GMAnonyme Kontakte zu sexy Frauen 700
 OL,23,
 OL,24,Azur ck   Bvor   CBundesliga   FFormel 1
 FL,272,274,220,250,8FF,100
@@ -43,17 +43,17 @@ OL,8,D 5.GComo 1907      16 10  3  3  12  33
 OL,9,C 6.GJuventus       16  8  3  5  10  27
 OL,10,G 7.GFrosinone      16  8  3  5   5  27
 OL,11,G 8.GBologna        16  7  4  5   4  25
-OL,12,G 9.GAtalanta       15  6  4  5   1  22
-OL,13,G10.GSSC Neapel     15  5  5  5   4  20
+OL,12,G 9.GAtalanta       16  6  5  5   1  23
+OL,13,G10.GSSC Neapel     16  5  6  5   4  21
 OL,14,G11.GFC Turin       16  5  4  7  -3  19
 OL,15,G12.GAC Monza       16  6  1  9  -5  19
-OL,16,G13.GFC Genua       15  5  2  8 -10  17
-OL,17,G14.GCagliari       16  5  2  9 -11  17
+OL,16,G13.GCagliari       16  5  2  9 -11  17
+OL,17,G14.GFC Genua       16  5  2  9 -12  17
 OL,18,G15.GSassuolo       16  4  3  9 -12  15
 OL,19,G16.GLecce          16  4  1 11 -18  13
 OL,20,G17.GAC Florenz     16  3  3 10 -13  12
-OL,21,A18.GVenezia FC     16  3  2 11 -17  11
-OL,22,A19.GParma          16  3  2 11 -18  11
-OL,23,A20.GUdinese        15  2  3 10 -17   9
+OL,21,A18.GUdinese        16  3  3 10 -15  12
+OL,22,A19.GVenezia FC     16  3  2 11 -17  11
+OL,23,A20.GParma          16  3  2 11 -18  11
 OL,24,Azur ck   Bvor   CBundesliga   FFormel 1
 FL,272,274,220,250,8FF,100

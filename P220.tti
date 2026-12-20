@@ -16,8 +16,8 @@ OL,10,GMainz 05    - Koln           G2:2 >225
 OL,11,GElversberg  - Hamburg        G1:1 >226
 OL,12,GRB Leipzig  - Dortmund       G2:0 >227
 OL,13,GFreiburg    - Stuttgart      G2:1 >228
-OL,14,GU.Berlin    - Hoffenheim     E0:1 >229
-OL,15,GSchalke     - M'gladbach   G19.30 >230
+OL,14,GU.Berlin    - Hoffenheim     G1:5 >229
+OL,15,GSchalke     - M'gladbach     G2:1 >230
 OL,16,S,,,,,,,,,,,,,,,,,,,l,,,,,,,,,,,,,,,,,,
 OL,17,C1.Bundesliga      SjCWeitere Ligen
 OL,18,GLive-Tabelle.. 221SjG2.BL Ergebnis 233
@@ -26,9 +26,9 @@ OL,20,GNach.Spieltag. 232SjG3.BL Erg/Tab. 235
 OL,21,FErgebnis-Ticker zur 1.& 2.Liga     777
 OL,22,A]GMHubsche Single Frauen ab 20 J...470
 OL,23,
-OL,24,Azur ck   Bvor   CFormel 1  FLive-Ticker
+OL,24,    Bvor       CFormel 1  FLive-Ticker
 OL,26,@rDHPxw{dBExp|DABxp~dBExzCCCCC
-FL,219,221,250,777,8FF,100
+FL,220,221,250,777,8FF,100
 PN,22002
 SC,0002
 PS,8240
@@ -46,19 +46,19 @@ OL,10,GMainz 05    - Koln           G2:2 >225
 OL,11,GElversberg  - Hamburg        G1:1 >226
 OL,12,GRB Leipzig  - Dortmund       G2:0 >227
 OL,13,GFreiburg    - Stuttgart      G2:1 >228
-OL,14,GU.Berlin    - Hoffenheim     E0:1 >229
-OL,15,GSchalke     - M'gladbach   G19.30 >230
+OL,14,GU.Berlin    - Hoffenheim     G1:5 >229
+OL,15,GSchalke     - M'gladbach     G2:1 >230
 OL,16,S,,,,,,,,,,,,,,,,,,,l,,,,,,,,,,,,,,,,,,
 OL,17,C1.Bundesliga      SjCWeitere Ligen
 OL,18,GLive-Tabelle.. 221SjG2.BL Ergebnis 233
 OL,19,GTorjagerliste. 231SjG2.BL Tabelle. 234
 OL,20,GNach.Spieltag. 232SjG3.BL Erg/Tab. 235
 OL,21,FErgebnis-Ticker zur 1.& 2.Liga     777
-OL,22,A]GMSingle-Frauen live nur fur dich 570
+OL,22,A]GMDie XXX-FLATRATE: Nur 3 EUR/Tag 763
 OL,23,
-OL,24,Azur ck   Bvor   CFormel 1  FLive-Ticker
-OL,26,@rDHPxw{dBExp|DABxp~DN\xzCCCCC
-FL,219,221,250,777,8FF,100
+OL,24,    Bvor       CFormel 1  FLive-Ticker
+OL,26,@rDHPxw{dBExp|DABxpCCCCCCC
+FL,220,221,250,777,8FF,100
 PN,22003
 SC,0003
 PS,8240
@@ -76,19 +76,19 @@ OL,10,GMainz 05    - Koln           G2:2 >225
 OL,11,GElversberg  - Hamburg        G1:1 >226
 OL,12,GRB Leipzig  - Dortmund       G2:0 >227
 OL,13,GFreiburg    - Stuttgart      G2:1 >228
-OL,14,GU.Berlin    - Hoffenheim     E0:1 >229
-OL,15,GSchalke     - M'gladbach   G19.30 >230
+OL,14,GU.Berlin    - Hoffenheim     G1:5 >229
+OL,15,GSchalke     - M'gladbach     G2:1 >230
 OL,16,S,,,,,,,,,,,,,,,,,,,l,,,,,,,,,,,,,,,,,,
 OL,17,C1.Bundesliga      SjCWeitere Ligen
 OL,18,GLive-Tabelle.. 221SjG2.BL Ergebnis 233
 OL,19,GTorjagerliste. 231SjG2.BL Tabelle. 234
 OL,20,GNach.Spieltag. 232SjG3.BL Erg/Tab. 235
 OL,21,FErgebnis-Ticker zur 1.& 2.Liga     777
-OL,22,A]GMSinnliche Frauen jeden Alters > 480
+OL,22,A]GMEr sucht Ihn live am Telefon > 778 G
 OL,23,
-OL,24,Azur ck   Bvor   CFormel 1  FLive-Ticker
+OL,24,    Bvor       CFormel 1  FLive-Ticker
 OL,26,@rDHPxw{dBExp|DABxpCCCCCCC
-FL,219,221,250,777,8FF,100
+FL,220,221,250,777,8FF,100
 PN,22004
 SC,0004
 PS,8240
@@ -106,8 +106,8 @@ OL,10,GMainz 05    - Koln           G2:2 >225
 OL,11,GElversberg  - Hamburg        G1:1 >226
 OL,12,GRB Leipzig  - Dortmund       G2:0 >227
 OL,13,GFreiburg    - Stuttgart      G2:1 >228
-OL,14,GU.Berlin    - Hoffenheim     E0:1 >229
-OL,15,GSchalke     - M'gladbach   G19.30 >230
+OL,14,GU.Berlin    - Hoffenheim     G1:5 >229
+OL,15,GSchalke     - M'gladbach     G2:1 >230
 OL,16,S,,,,,,,,,,,,,,,,,,,l,,,,,,,,,,,,,,,,,,
 OL,17,C1.Bundesliga      SjCWeitere Ligen
 OL,18,GLive-Tabelle.. 221SjG2.BL Ergebnis 233
@@ -116,6 +116,6 @@ OL,20,GNach.Spieltag. 232SjG3.BL Erg/Tab. 235
 OL,21,FErgebnis-Ticker zur 1.& 2.Liga     777
 OL,22,A]GM Schamlose Girls 20+  > 728 & 754  G
 OL,23,
-OL,24,Azur ck   Bvor   CFormel 1  FLive-Ticker
+OL,24,    Bvor       CFormel 1  FLive-Ticker
 OL,26,@rDHPxw{dBExp|DABxpCCCCCCC
-FL,219,221,250,777,8FF,100
+FL,220,221,250,777,8FF,100
