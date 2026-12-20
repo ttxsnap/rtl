@@ -15,9 +15,9 @@ OL,9,GAugsburg    - Paderborn      G3:2 >224
 OL,10,GMainz 05    - Koln           G2:2 >225
 OL,11,GElversberg  - Hamburg        G1:1 >226
 OL,12,GRB Leipzig  - Dortmund       G2:0 >227
-OL,13,GFreiburg    - Stuttgart GSo 15.30 >228
-OL,14,GU.Berlin    - HoffenheimGSo 17.30 >229
-OL,15,GSchalke     - M'gladbachGSo 19.30 >230
+OL,13,GFreiburg    - Stuttgart    G15.30 >228
+OL,14,GU.Berlin    - Hoffenheim   G17.30 >229
+OL,15,GSchalke     - M'gladbach   G19.30 >230
 OL,16,S,,,,,,,,,,,,,,,,,,,l,,,,,,,,,,,,,,,,,,
 OL,17,C1.Bundesliga      SjCWeitere Ligen
 OL,18,GLive-Tabelle.. 221SjG2.BL Ergebnis 233
@@ -45,19 +45,19 @@ OL,9,GAugsburg    - Paderborn      G3:2 >224
 OL,10,GMainz 05    - Koln           G2:2 >225
 OL,11,GElversberg  - Hamburg        G1:1 >226
 OL,12,GRB Leipzig  - Dortmund       G2:0 >227
-OL,13,GFreiburg    - Stuttgart GSo 15.30 >228
-OL,14,GU.Berlin    - HoffenheimGSo 17.30 >229
-OL,15,GSchalke     - M'gladbachGSo 19.30 >230
+OL,13,GFreiburg    - Stuttgart    G15.30 >228
+OL,14,GU.Berlin    - Hoffenheim   G17.30 >229
+OL,15,GSchalke     - M'gladbach   G19.30 >230
 OL,16,S,,,,,,,,,,,,,,,,,,,l,,,,,,,,,,,,,,,,,,
 OL,17,C1.Bundesliga      SjCWeitere Ligen
 OL,18,GLive-Tabelle.. 221SjG2.BL Ergebnis 233
 OL,19,GTorjagerliste. 231SjG2.BL Tabelle. 234
 OL,20,GNach.Spieltag. 232SjG3.BL Erg/Tab. 235
 OL,21,FErgebnis-Ticker zur 1.& 2.Liga     777
-OL,22,A]GMDie XXX-FLATRATE: Nur 3 EUR/Tag 763
+OL,22,A]GMSingle-Frauen live nur fur dich 570
 OL,23,
 OL,24,Azur ck   Bvor   CFormel 1  FLive-Ticker
-OL,26,@rDHPxw{dBExp|DABxpCCCCCCC
+OL,26,@rDHPxw{dBExp|DABxp~DN\xzCCCCC
 FL,219,221,250,777,8FF,100
 PN,22003
 SC,0003
@@ -75,16 +75,16 @@ OL,9,GAugsburg    - Paderborn      G3:2 >224
 OL,10,GMainz 05    - Koln           G2:2 >225
 OL,11,GElversberg  - Hamburg        G1:1 >226
 OL,12,GRB Leipzig  - Dortmund       G2:0 >227
-OL,13,GFreiburg    - Stuttgart GSo 15.30 >228
-OL,14,GU.Berlin    - HoffenheimGSo 17.30 >229
-OL,15,GSchalke     - M'gladbachGSo 19.30 >230
+OL,13,GFreiburg    - Stuttgart    G15.30 >228
+OL,14,GU.Berlin    - Hoffenheim   G17.30 >229
+OL,15,GSchalke     - M'gladbach   G19.30 >230
 OL,16,S,,,,,,,,,,,,,,,,,,,l,,,,,,,,,,,,,,,,,,
 OL,17,C1.Bundesliga      SjCWeitere Ligen
 OL,18,GLive-Tabelle.. 221SjG2.BL Ergebnis 233
 OL,19,GTorjagerliste. 231SjG2.BL Tabelle. 234
 OL,20,GNach.Spieltag. 232SjG3.BL Erg/Tab. 235
 OL,21,FErgebnis-Ticker zur 1.& 2.Liga     777
-OL,22,A]GMEr sucht Ihn live am Telefon > 778 G
+OL,22,A]GMSinnliche Frauen jeden Alters > 480
 OL,23,
 OL,24,Azur ck   Bvor   CFormel 1  FLive-Ticker
 OL,26,@rDHPxw{dBExp|DABxpCCCCCCC
@@ -105,9 +105,9 @@ OL,9,GAugsburg    - Paderborn      G3:2 >224
 OL,10,GMainz 05    - Koln           G2:2 >225
 OL,11,GElversberg  - Hamburg        G1:1 >226
 OL,12,GRB Leipzig  - Dortmund       G2:0 >227
-OL,13,GFreiburg    - Stuttgart GSo 15.30 >228
-OL,14,GU.Berlin    - HoffenheimGSo 17.30 >229
-OL,15,GSchalke     - M'gladbachGSo 19.30 >230
+OL,13,GFreiburg    - Stuttgart    G15.30 >228
+OL,14,GU.Berlin    - Hoffenheim   G17.30 >229
+OL,15,GSchalke     - M'gladbach   G19.30 >230
 OL,16,S,,,,,,,,,,,,,,,,,,,l,,,,,,,,,,,,,,,,,,
 OL,17,C1.Bundesliga      SjCWeitere Ligen
 OL,18,GLive-Tabelle.. 221SjG2.BL Ergebnis 233
