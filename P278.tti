@@ -14,10 +14,10 @@ OL,8,GTelstar       - Willem II         G2:0
 OL,9,GExcelsior     - AZ Alkmaar        G1:3
 OL,10,GF.Sittard     - Sp.Rotterdam      G1:2
 OL,11,GFC Utrecht    - Heerenveen        G0:0
-OL,12,GNEC Nijmegen  - ADO Den Haag    G12.15
-OL,13,GFeyenoord     - T.Enschede      G14.30
-OL,14,GSC Cambuur    - Groningen       G14.30
-OL,15,GGo Ahead Ea.  - Ajax            G16.45
+OL,12,GNEC Nijmegen  - ADO Den Haag      G3:0
+OL,13,GFeyenoord     - T.Enschede        G1:4
+OL,14,GSC Cambuur    - Groningen         G1:2
+OL,15,GGo Ahead Ea.  - Ajax              E0:0
 OL,16,GPSV Eindhov.  - PEC Zwolle      G20.00
 OL,17,
 OL,18,
@@ -38,17 +38,17 @@ OL,3,D]W  F\]W  A\]W   \
 OL,4,GEREDIVISIE                         2/2
 OL,5,ELIVE-TABELLE      CSp  S  U  N Dif Pkt
 OL,6,A 1.GPSV Eindhoven  16 12  2  2  36  38
-OL,7,E 2.GAjax           16 10  5  1  25  35
+OL,7,E 2.GAjax           17 10  6  1  25  36
 OL,8,D 3.GHeerenveen     17 10  4  3  15  34
-OL,9,F 4.GT.Enschede     15  9  3  3  19  30
+OL,9,F 4.GT.Enschede     16 10  3  3  22  33
 OL,10,F 5.GAZ Alkmaar     17  9  3  5  12  30
-OL,11,F 6.GFeyenoord      16  7  5  4  16  26
+OL,11,F 6.GFeyenoord      17  7  5  5  13  26
 OL,12,F 7.GF.Sittard      17  6  6  5  -2  24
-OL,13,G 8.GGroningen      16  5  5  6   0  20
-OL,14,G 9.GNEC Nijmegen   16  5  5  6  -1  20
-OL,15,G10.GGo Ahead Eagl. 16  5  5  6 -10  20
+OL,13,G 8.GNEC Nijmegen   17  6  5  6   2  23
+OL,14,G 9.GGroningen      17  6  5  6   1  23
+OL,15,G10.GGo Ahead Eagl. 17  5  6  6 -10  21
 OL,16,G11.GExcelsior      16  6  2  8 -11  20
-OL,17,G12.GSC Cambuur     16  5  4  7  -3  19
+OL,17,G12.GSC Cambuur     17  5  4  8  -4  19
 OL,18,G13.GFC Utrecht     17  5  4  8 -16  19
 OL,19,G14.GPEC Zwolle     16  4  5  7 -11  17
 OL,20,G15.GSp.Rotterdam   16  4  4  8 -14  16

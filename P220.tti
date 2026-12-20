@@ -15,8 +15,8 @@ OL,9,GAugsburg    - Paderborn      G3:2 >224
 OL,10,GMainz 05    - Koln           G2:2 >225
 OL,11,GElversberg  - Hamburg        G1:1 >226
 OL,12,GRB Leipzig  - Dortmund       G2:0 >227
-OL,13,GFreiburg    - Stuttgart    G15.30 >228
-OL,14,GU.Berlin    - Hoffenheim   G17.30 >229
+OL,13,GFreiburg    - Stuttgart      G2:1 >228
+OL,14,GU.Berlin    - Hoffenheim     E0:1 >229
 OL,15,GSchalke     - M'gladbach   G19.30 >230
 OL,16,S,,,,,,,,,,,,,,,,,,,l,,,,,,,,,,,,,,,,,,
 OL,17,C1.Bundesliga      SjCWeitere Ligen
@@ -45,8 +45,8 @@ OL,9,GAugsburg    - Paderborn      G3:2 >224
 OL,10,GMainz 05    - Koln           G2:2 >225
 OL,11,GElversberg  - Hamburg        G1:1 >226
 OL,12,GRB Leipzig  - Dortmund       G2:0 >227
-OL,13,GFreiburg    - Stuttgart    G15.30 >228
-OL,14,GU.Berlin    - Hoffenheim   G17.30 >229
+OL,13,GFreiburg    - Stuttgart      G2:1 >228
+OL,14,GU.Berlin    - Hoffenheim     E0:1 >229
 OL,15,GSchalke     - M'gladbach   G19.30 >230
 OL,16,S,,,,,,,,,,,,,,,,,,,l,,,,,,,,,,,,,,,,,,
 OL,17,C1.Bundesliga      SjCWeitere Ligen
@@ -75,8 +75,8 @@ OL,9,GAugsburg    - Paderborn      G3:2 >224
 OL,10,GMainz 05    - Koln           G2:2 >225
 OL,11,GElversberg  - Hamburg        G1:1 >226
 OL,12,GRB Leipzig  - Dortmund       G2:0 >227
-OL,13,GFreiburg    - Stuttgart    G15.30 >228
-OL,14,GU.Berlin    - Hoffenheim   G17.30 >229
+OL,13,GFreiburg    - Stuttgart      G2:1 >228
+OL,14,GU.Berlin    - Hoffenheim     E0:1 >229
 OL,15,GSchalke     - M'gladbach   G19.30 >230
 OL,16,S,,,,,,,,,,,,,,,,,,,l,,,,,,,,,,,,,,,,,,
 OL,17,C1.Bundesliga      SjCWeitere Ligen
@@ -105,8 +105,8 @@ OL,9,GAugsburg    - Paderborn      G3:2 >224
 OL,10,GMainz 05    - Koln           G2:2 >225
 OL,11,GElversberg  - Hamburg        G1:1 >226
 OL,12,GRB Leipzig  - Dortmund       G2:0 >227
-OL,13,GFreiburg    - Stuttgart    G15.30 >228
-OL,14,GU.Berlin    - Hoffenheim   G17.30 >229
+OL,13,GFreiburg    - Stuttgart      G2:1 >228
+OL,14,GU.Berlin    - Hoffenheim     E0:1 >229
 OL,15,GSchalke     - M'gladbach   G19.30 >230
 OL,16,S,,,,,,,,,,,,,,,,,,,l,,,,,,,,,,,,,,,,,,
 OL,17,C1.Bundesliga      SjCWeitere Ligen

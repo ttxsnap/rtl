@@ -14,8 +14,8 @@ OL,8,GSevilla       - Racing            G4:0
 OL,9,GValencia      - Espanyol          G0:2
 OL,10,GOsasuna       - Villarreal        G1:3
 OL,11,GBarcelona     - S.Sebastian       G3:0
-OL,12,GRayo          - Malaga          G14.00
-OL,13,GRC Celta      - Atletico        G16.15
+OL,12,GRayo          - Malaga            G3:2
+OL,13,GRC Celta      - Atletico          E0:0
 OL,14,GAlaves        - Elche CF        G18.30
 OL,15,GGetafe        - Levante         G18.30
 OL,16,GDeportivo     - Real Madrid     G21.00
@@ -38,7 +38,7 @@ OL,2,GPRIMERA DIVISION                   2/2
 OL,3,ELIVE-TABELLE      CSp  S  U  N Dif Pkt
 OL,4,A 1.GBarcelona      18 17  0  1  53  51
 OL,5,A 2.GReal Madrid    17 13  1  3  30  40
-OL,6,A 3.GAtletico       17 11  2  4  15  35
+OL,6,A 3.GAtletico       18 12  2  4  16  38
 OL,7,A 4.GBetis Sevilla  16  9  4  3   5  31
 OL,8,E 5.GSevilla        17  8  5  4   9  29
 OL,9,D 6.GVillarreal     17  8  3  6   8  27
@@ -46,15 +46,15 @@ OL,10,G 7.GS.Sebastian    18  8  1  9  -9  25
 OL,11,G 8.GAthletic       16  6  6  4   9  24
 OL,12,G 9.GEspanyol       17  5  6  6   2  21
 OL,13,G10.GAlaves         16  5  6  5   1  21
-OL,14,G11.GRacing         17  6  3  8 -15  21
-OL,15,G12.GDeportivo      16  4  7  5  -4  19
-OL,16,G13.GOsasuna        17  5  4  8 -15  19
-OL,17,G14.GRayo           16  5  3  8 -12  18
+OL,14,G11.GRayo           17  6  3  8 -11  21
+OL,15,G12.GRacing         17  6  3  8 -15  21
+OL,16,G13.GDeportivo      16  4  7  5  -4  19
+OL,17,G14.GOsasuna        17  5  4  8 -15  19
 OL,18,G15.GValencia       17  4  5  8 -10  17
-OL,19,G16.GRC Celta       16  2  8  6  -5  14
+OL,19,G16.GRC Celta       17  2  8  7  -6  14
 OL,20,G17.GLevante        16  2  7  7  -8  13
 OL,21,A18.GGetafe         16  3  4  9 -18  13
 OL,22,A19.GElche CF       16  2  6  8  -9  12
-OL,23,A20.GMalaga         16  0  5 11 -27   5
+OL,23,A20.GMalaga         17  0  5 12 -28   5
 OL,24,Azur ck   Bvor   CBundesliga   FFormel-1
 FL,271,273,220,250,8FF,100

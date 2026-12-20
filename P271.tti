@@ -15,10 +15,10 @@ OL,9,GBournemouth   - Coventry          G1:1
 OL,10,GLeeds Utd     - Fulham            G3:0
 OL,11,GMan City      - Hull City         G2:1
 OL,12,GLiverpool     - Tottenham         G2:1
-OL,13,GBrighton      - Ipswich         G15.00
-OL,14,GNott'm Fore.  - Everton         G15.00
-OL,15,GSunderland    - Cr.Palace       G15.00
-OL,16,GArsenal       - Man Utd         G17.30
+OL,13,GBrighton      - Ipswich           G4:0
+OL,14,GNott'm Fore.  - Everton           G2:1
+OL,15,GSunderland    - Cr.Palace         G2:2
+OL,16,GArsenal       - Man Utd           E1:0
 OL,17,GChelsea       - Aston Villa  GMo 21.00
 OL,18,
 OL,19,
@@ -35,10 +35,10 @@ CT,8,T
 OL,1,G
 OL,2,GPREMIER LEAGUE                     2/2
 OL,3,ELIVE-TABELLE      CSp  S  U  N Dif Pkt
-OL,4,A 1.GArsenal        15 10  4  1  13  34
+OL,4,A 1.GArsenal        16 11  4  1  14  37
 OL,5,A 2.GMan City       16  9  4  3  11  31
-OL,6,A 3.GLiverpool      16  8  5  3   7  29
-OL,7,A 4.GBrighton       15  8  3  4  17  27
+OL,6,A 3.GBrighton       16  9  3  4  21  30
+OL,7,A 4.GLiverpool      16  8  5  3   7  29
 OL,8,D 5.GLeeds Utd      16  7  6  3  10  27
 OL,9,G 6.GBrentford      16  6  7  3  12  25
 OL,10,G 7.GNewcastle      16  7  4  5   4  25
@@ -47,13 +47,13 @@ OL,12,G 9.GChelsea        15  7  2  6   3  23
 OL,13,G10.GBournemouth    16  6  5  5   0  23
 OL,14,G11.GAston Villa    15  5  7  3   4  22
 OL,15,G12.GTottenham      16  5  5  6   0  20
-OL,16,G13.GEverton        15  4  6  5  -4  18
-OL,17,G14.GCoventry       16  5  1 10 -17  16
-OL,18,G15.GNott'm Forest  15  3  6  6  -5  15
-OL,19,G16.GFulham         16  2  7  7  -8  13
-OL,20,G17.GSunderland     15  3  4  8 -11  13
-OL,21,A18.GIpswich        15  3  3  9 -13  12
-OL,22,A19.GMan Utd        15  2  5  8 -13  11
-OL,23,A20.GCr.Palace      15  3  2 10 -16  11
+OL,16,G13.GNott'm Forest  16  4  6  6  -4  18
+OL,17,G14.GEverton        16  4  6  6  -5  18
+OL,18,G15.GCoventry       16  5  1 10 -17  16
+OL,19,G16.GSunderland     16  3  5  8 -11  14
+OL,20,G17.GFulham         16  2  7  7  -8  13
+OL,21,A18.GCr.Palace      16  3  3 10 -16  12
+OL,22,A19.GIpswich        16  3  3 10 -17  12
+OL,23,A20.GMan Utd        16  2  5  9 -14  11
 OL,24,Azur ck   Bvor   CBundesliga   FFormel 1
 FL,270,272,220,250,8FF,100
