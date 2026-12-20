@@ -1,11 +1,12 @@
 DE,RTL Television
-PN,86100
-SC,0000
+PN,86101
+SC,0001
 PS,8240
+CT,8,T
 OL,1,D]WppF\]Wp0A\]W0  \
 OL,2,D]W=vF\]Wj A\]Wu0 \
 OL,3,D]W  F\]W  A\]W   \
-OL,4,C                                   1/1
+OL,4,C                                   1/2
 OL,5,G                       Fr 25.12.C19:05
 OL,6,G                                C
 OL,7,CInside Lindt
@@ -24,6 +25,35 @@ OL,19,Gbis ins Weihnachtsregal.
 OL,20,G
 OL,21,G
 OL,22,A]GMDie NFL-Regeln einfach erkl{rt..298G
+OL,23,
+OL,24, BSMS-Flirt      CFun       FFu~ball
+FL,861,670,700,210,8FF,100
+PN,86102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]WppF\]Wp0A\]W0  \
+OL,2,D]W=vF\]Wj A\]Wu0 \
+OL,3,D]W  F\]W  A\]W   \
+OL,4,C                                   2/2
+OL,5,G                       Sa 26.12.C19:05
+OL,6,G                                C
+OL,7,CInside FERRERO - Die Geheimnisse von
+OL,8,CNutella, Kinder Schokolade & Co.
+OL,9,GWie entstehen die s}~en Kultprodukte
+OL,10,Gwirklich? Reporter Stefan Uhl besucht
+OL,11,Gdas Ferrero-Werk im hessischen Stadt-
+OL,12,Gallendorf und blickt hinter die Kulis-
+OL,13,Gsen der Produktion. In der Reportage
+OL,14,Gwird die Herstellung Schritt f}r
+OL,15,GSchritt - von der Kakaobohne bis ins
+OL,16,GGlas begleitet. Die Reise f}hrt bis
+OL,17,Gan die Elfenbeink}ste, wo Carolin von
+OL,18,Gder Groeben vor Ort zeigt, welche Sta-
+OL,19,Gtionen die wertvolle Bohne durch-
+OL,20,Gl{uft, bevor sie in Ferrero-Speziali-
+OL,21,Gt{ten landet.
+OL,22,A]CM@]G ganze Text im ]berblick.....101
 OL,23,
 OL,24, BSMS-Flirt      CFun       FFu~ball
 FL,861,670,700,210,8FF,100
