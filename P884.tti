@@ -26,8 +26,8 @@ OL,20,  CDownload). Die Beschreibung der
 OL,21,  CFunktionsweise und die Kosten sind
 OL,22,  Cab Teletextseite 670 hinterlegt.
 OL,23,A]CMITMACHEN >>670  CHATTER-FOTOS >>689
-OL,24, BSMS-Flirt      CFun       FFu~ball
-FL,884,670,700,210,8FF,100
+OL,24,     BSMS-Flirt             CFun
+FL,884,670,700,884,8FF,100
 PN,88402
 SC,0002
 PS,8240
@@ -55,8 +55,8 @@ OL,20,  C
 OL,21,  C
 OL,22,  C            G                  AH>>GI
 OL,23,A]  CJETZT ANMELDEN UND MITMACHEN >>670
-OL,24, BSMS-Flirt      CFun       FFu~ball
-FL,884,670,700,210,8FF,100
+OL,24,     BSMS-Flirt             CFun
+FL,884,670,700,884,8FF,100
 PN,88403
 SC,0003
 PS,8240
@@ -84,8 +84,8 @@ OL,20,  C
 OL,21,  C
 OL,22,  G                               AH>>IG
 OL,23,A]CJETZT ANMELDEN UND MITMACHENAC>>670A
-OL,24, BSMS-Flirt      CFun       FFu~ball
-FL,884,670,700,210,8FF,100
+OL,24,     BSMS-Flirt             CFun
+FL,884,670,700,884,8FF,100
 PN,88404
 SC,0004
 PS,8240
@@ -113,8 +113,8 @@ OL,20,  CArt au~er }ber die Funktion #TEL#.
 OL,21,  CUnzul{ssig im Rahmen des MMS-Uploads
 OL,22,  Csind eingestellte Fotos        AH>>IC
 OL,23,A]CJETZT ANMELDEN UND MITMACHENA C>>670A
-OL,24, BSMS-Flirt      CFun       FFu~ball
-FL,884,670,700,210,8FF,100
+OL,24,     BSMS-Flirt             CFun
+FL,884,670,700,884,8FF,100
 PN,88405
 SC,0005
 PS,8240
@@ -142,8 +142,8 @@ OL,20,CCRechtsverst|~e zu pr}fen. Die Ent-
 OL,21,CCscheidung }ber die Zul{ssigkeit des
 OL,22,CCInhaltes liegt im Ermessen von AdA.
 OL,23,A]CCHATR[UME > 671ACCHATTER-FOTOS > 689A
-OL,24, BSMS-Flirt      CFun       FFu~ball
-FL,884,670,700,210,8FF,100
+OL,24,     BSMS-Flirt             CFun
+FL,884,670,700,884,8FF,100
 PN,88406
 SC,0006
 PS,8240
@@ -171,8 +171,8 @@ OL,20,  Cden Mobilfunkanbieter.
 OL,21,  C
 OL,22,  C                             AH  >>G
 OL,23,A]CMITMACHEN >>670A
-OL,24, BSMS-Flirt      CFun       FFu~ball
-FL,884,670,700,210,8FF,100
+OL,24,     BSMS-Flirt             CFun
+FL,884,670,700,884,8FF,100
 PN,88407
 SC,0007
 PS,8240
@@ -200,8 +200,8 @@ OL,20,  CDatenschutz- und medienrechtlichen
 OL,21,  CBestimmungen.
 OL,22,  C                             AH  >>G
 OL,23,A]CCHATR[UME > 671ACCHATTER-FOTOS > 690A
-OL,24, BSMS-Flirt      CFun       FFu~ball
-FL,884,670,700,210,8FF,100
+OL,24,     BSMS-Flirt             CFun
+FL,884,670,700,884,8FF,100
 PN,88408
 SC,0008
 PS,8240
@@ -229,8 +229,8 @@ OL,20,  Cder Dienste einverstanden sind und
 OL,21,  Cdurch die Ver|ffentlichung keine
 OL,22,  CRechte Dritter verletzt werden. A>>
 OL,23,A]CSO GEHTs >>670A
-OL,24, BSMS-Flirt      CFun       FFu~ball
-FL,884,670,700,210,8FF,100
+OL,24,     BSMS-Flirt             CFun
+FL,884,670,700,884,8FF,100
 PN,88409
 SC,0009
 PS,8240
@@ -258,8 +258,8 @@ OL,20,  C
 OL,21,  C                      HAHelpline >> G
 OL,22,  C
 OL,23,A]CCHATR[UME >>671A    CSO GEHT'S >>550A
-OL,24, BSMS-Flirt      CFun       FFu~ball
-FL,884,670,700,210,8FF,100
+OL,24,     BSMS-Flirt             CFun
+FL,884,670,700,884,8FF,100
 PN,88410
 SC,0010
 PS,8240
@@ -287,5 +287,5 @@ OL,20,  G
 OL,21,  G
 OL,22,  G
 OL,23,A]CSO GEHTs >>670A
-OL,24, BSMS-Flirt      CFun       FFu~ball
-FL,884,670,700,210,8FF,100
+OL,24,     BSMS-Flirt             CFun
+FL,884,670,700,884,8FF,100

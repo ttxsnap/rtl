@@ -26,8 +26,8 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,A]G<894                               >
-OL,24,ANews    BSport    CFu~ball    FProgramm
-FL,110,200,210,300,8FF,100
+OL,24,    ANews       BSport      FProgramm
+FL,110,200,899,300,8FF,100
 PN,89902
 SC,0002
 PS,8240
@@ -55,5 +55,5 @@ OL,20,Gwebmaster(at)rtl.de
 OL,21,G
 OL,22,G
 OL,23,A]G<894                               >
-OL,24,ANews    BSport    CFu~ball    FProgramm
-FL,110,200,210,300,8FF,100
+OL,24,    ANews       BSport      FProgramm
+FL,110,200,899,300,8FF,100

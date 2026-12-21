@@ -26,8 +26,8 @@ OL,20,GVOX HD sowie zahlreiche andere Program-
 OL,21,Gme in hochaufl|senderBildqualit{t emp-
 OL,22,Gfangen.                            >>>
 OL,23,A]A
-OL,24, BSMS-Flirt      CFun       FFu~ball
-FL,874,670,700,210,8FF,100
+OL,24,     BSMS-Flirt             CFun
+FL,874,670,700,874,8FF,100
 PN,87402
 SC,0002
 PS,8240
@@ -55,8 +55,8 @@ OL,20,Gdie Dauer von 12 Monaten ohne Kosten
 OL,21,Gund Verpflichtungen durch HD+ gew{hrt.
 OL,22,G                                   >>>
 OL,23,A]A
-OL,24, BSMS-Flirt      CFun       FFu~ball
-FL,874,670,700,210,8FF,100
+OL,24,     BSMS-Flirt             CFun
+FL,874,670,700,874,8FF,100
 PN,87403
 SC,0003
 PS,8240
@@ -84,5 +84,5 @@ OL,20,G
 OL,21,G
 OL,22,G                                G]@880>
 OL,23,A]G
-OL,24, BSMS-Flirt      CFun       FFu~ball
-FL,874,670,700,210,8FF,100
+OL,24,     BSMS-Flirt             CFun
+FL,874,670,700,874,8FF,100
