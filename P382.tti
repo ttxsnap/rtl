@@ -3,8 +3,8 @@ PN,38201
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]WppF\]Wp0A\]W0  \C]DZahnersatz: Bis
-OL,2,D]W=vF\]Wj A\]Wu0 \C]Dzu 70% sparen.443
+OL,1,D]WppF\]Wp0A\]W0  \C]ALust auf die
+OL,2,D]W=vF\]Wj A\]Wu0 \C]ANachbarin?..S.779
 OL,3,D]W  F\]W  A\]W   \S####################
 OL,4,CCSI (UT)                           1/4
 OL,5,G                       Mi 23.12.C03:05
@@ -32,9 +32,9 @@ PN,38202
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]WppF\]Wp0A\]W0  \A]GJetzt g}nstig Ur-
-OL,2,D]W=vF\]Wj A\]Wu0 \A]Glaub buchen...500
-OL,3,D]W  F\]W  A\]W   \Q####################
+OL,1,D]WppF\]Wp0A\]W0  \C]ALust auf die
+OL,2,D]W=vF\]Wj A\]Wu0 \C]ANachbarin?..S.779
+OL,3,D]W  F\]W  A\]W   \S####################
 OL,4,CCSI (UT)                           2/4
 OL,5,G                       Mi 23.12.C03:50
 OL,6,G                                C
@@ -61,8 +61,8 @@ PN,38203
 SC,0003
 PS,8240
 CT,8,T
-OL,1,D]WppF\]Wp0A\]W0  \C]DZahnersatz: Bis
-OL,2,D]W=vF\]Wj A\]Wu0 \C]Dzu 70% sparen.443
+OL,1,D]WppF\]Wp0A\]W0  \C]ALust auf die
+OL,2,D]W=vF\]Wj A\]Wu0 \C]ANachbarin?..S.779
 OL,3,D]W  F\]W  A\]W   \S####################
 OL,4,CCSI (UT)                           3/4
 OL,5,G                       Mi 23.12.C04:35
@@ -90,9 +90,9 @@ PN,38204
 SC,0004
 PS,8240
 CT,8,T
-OL,1,D]WppF\]Wp0A\]W0  \A]GJetzt g}nstig Ur-
-OL,2,D]W=vF\]Wj A\]Wu0 \A]Glaub buchen...500
-OL,3,D]W  F\]W  A\]W   \Q####################
+OL,1,D]WppF\]Wp0A\]W0  \C]ALust auf die
+OL,2,D]W=vF\]Wj A\]Wu0 \C]ANachbarin?..S.779
+OL,3,D]W  F\]W  A\]W   \S####################
 OL,4,CCSI (UT)                           4/4
 OL,5,G                       Mi 23.12.C05:20
 OL,6,G                       Do 24.12.C03:20

@@ -3,9 +3,9 @@ PN,86601
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]WppF\]Wp0A\]W0  \
-OL,2,D]W=vF\]Wj A\]Wu0 \
-OL,3,D]W  F\]W  A\]W   \
+OL,1,D]WppF\]Wp0A\]W0  \E]GNette Sie sucht
+OL,2,D]W=vF\]Wj A\]Wu0 \E]Gnetten Ihn > 800
+OL,3,D]W  F\]W  A\]W   \U####################
 OL,4,C                                   1/2
 OL,5,G                       Mo 21.12.C22:30
 OL,6,G                                C
@@ -32,9 +32,9 @@ PN,86602
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]WppF\]Wp0A\]W0  \
-OL,2,D]W=vF\]Wj A\]Wu0 \
-OL,3,D]W  F\]W  A\]W   \
+OL,1,D]WppF\]Wp0A\]W0  \E]GNette Sie sucht
+OL,2,D]W=vF\]Wj A\]Wu0 \E]Gnetten Ihn > 800
+OL,3,D]W  F\]W  A\]W   \U####################
 OL,4,C                                   2/2
 OL,5,G                       Mo 21.12.C22:30
 OL,6,G                                C
@@ -53,7 +53,7 @@ OL,18,G
 OL,19,G
 OL,20,G
 OL,21,G
-OL,22,A]GM@]G ganze Text im ]berblick.....101
+OL,22,A]GM@]GA FLIRT FUN - ruf an leg los..800
 OL,23,
 OL,24,     BSMS-Flirt             CFun
 FL,866,670,700,866,8FF,100
