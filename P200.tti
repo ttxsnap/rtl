@@ -3,36 +3,6 @@ PN,20001
 SC,0000
 PS,8240
 CT,8,T
-OL,1,D]WppF\]Wp0A\]W0  \A]GEr sucht ihn live
-OL,2,D]W=vF\]Wj A\]Wu0 \A]Gam Telefon....667
-OL,3,D]W  F\]W  A\]W   \Q####################
-OL,4,GSPORT - UBERSICHT
-OL,5,
-OL,6,CFUSSBALLS,,,,,,,,,,,,,,,,,,,,,,,,,C201
-OL,7,GFC Schalke 04 beendet Heimfluch... 230
-OL,8,GTSG Hoffenheim fertigt Union ab... 229
-OL,9,GBayern mit perfekter Hinrunde..... 202
-OL,10,GSC Freiburg ist "Weihnachtsvize".. 220
-OL,11,GKaiserslautern patzt in Hannover.. 203
-OL,12,
-OL,13,CSPORT-MIXS,,,,,,,,,,,,,,,,,,,,,,,,C280
-OL,14,GAicher ist Sportlerin des Jahres.. 281
-OL,15,GDeutscher EM-Traum geplatzt....... 282
-OL,16,GAmmour schlagt Friedrich erneut... 283
-OL,17,GTrauer um Ex- NHL-Goalie.......... 284
-OL,18,GLangenhan siegt in China.......... 285
-OL,19,GNachster Ruckschlag fur Freitag... 286
-OL,20,
-OL,21,CFORMEL 1S,,,,,,,,,,,,,,,,,,,,,,,,,C250
-OL,22,A]GMExtravagante Erotik per SMS.....752G
-OL,23,
-OL,24,AWetter    Bvor    CFu ball    FFormel 1
-OL,26,@ldDIxjxDFLxp{DABxpKxzVxzCCCCC
-FL,180,201,201,250,8FF,100
-PN,20002
-SC,0000
-PS,8240
-CT,8,T
 OL,1,D]WppF\]Wp0A\]W0  \
 OL,2,D]W=vF\]Wj A\]Wu0 \
 OL,3,D]W  F\]W  A\]W   \
@@ -59,7 +29,7 @@ OL,23,
 OL,24,AWetter    Bvor    CFu ball    FFormel 1
 OL,26,@ldDIxjxDFLxp{DABxpKxzVxz~dGOxpCCC
 FL,180,201,201,250,8FF,100
-PN,20003
+PN,20002
 SC,0000
 PS,8240
 CT,8,T
@@ -84,12 +54,12 @@ OL,18,GLangenhan siegt in China.......... 285
 OL,19,GNachster Ruckschlag fur Freitag... 286
 OL,20,
 OL,21,CFORMEL 1S,,,,,,,,,,,,,,,,,,,,,,,,,C250
-OL,22,A]GMLIVE! Bis Du kommst.............794G
+OL,22,C]@M  Livegesprache mit Singles   570  G
 OL,23,
 OL,24,AWetter    Bvor    CFu ball    FFormel 1
-OL,26,@ldDIxjxDFLxp{DABxpKxzVxz~dGOizCCC
+OL,26,@ldDIxjxDFLxp{DABxpKxzVxz~dGOxpCCC
 FL,180,201,201,250,8FF,100
-PN,20004
+PN,20003
 SC,0000
 PS,8240
 CT,8,T
@@ -114,7 +84,37 @@ OL,18,GLangenhan siegt in China.......... 285
 OL,19,GNachster Ruckschlag fur Freitag... 286
 OL,20,
 OL,21,CFORMEL 1S,,,,,,,,,,,,,,,,,,,,,,,,,C250
-OL,22,A]GMHot games for men......744-746, 758G
+OL,22,A]GMSingles privat am Telefon ?   > 574G
+OL,23,
+OL,24,AWetter    Bvor    CFu ball    FFormel 1
+OL,26,@ldDIxjxDFLxp{DABxpKxzVxz~dGOI{CCC
+FL,180,201,201,250,8FF,100
+PN,20004
+SC,0000
+PS,8240
+CT,8,T
+OL,1,D]WppF\]Wp0A\]W0  \A]GEr sucht ihn live
+OL,2,D]W=vF\]Wj A\]Wu0 \A]Gam Telefon....667
+OL,3,D]W  F\]W  A\]W   \Q####################
+OL,4,GSPORT - UBERSICHT
+OL,5,
+OL,6,CFUSSBALLS,,,,,,,,,,,,,,,,,,,,,,,,,C201
+OL,7,GFC Schalke 04 beendet Heimfluch... 230
+OL,8,GTSG Hoffenheim fertigt Union ab... 229
+OL,9,GBayern mit perfekter Hinrunde..... 202
+OL,10,GSC Freiburg ist "Weihnachtsvize".. 220
+OL,11,GKaiserslautern patzt in Hannover.. 203
+OL,12,
+OL,13,CSPORT-MIXS,,,,,,,,,,,,,,,,,,,,,,,,C280
+OL,14,GAicher ist Sportlerin des Jahres.. 281
+OL,15,GDeutscher EM-Traum geplatzt....... 282
+OL,16,GAmmour schlagt Friedrich erneut... 283
+OL,17,GTrauer um Ex- NHL-Goalie.......... 284
+OL,18,GLangenhan siegt in China.......... 285
+OL,19,GNachster Ruckschlag fur Freitag... 286
+OL,20,
+OL,21,CFORMEL 1S,,,,,,,,,,,,,,,,,,,,,,,,,C250
+OL,22,A]GMFragen zu Liebe, Job und Geld > 413
 OL,23,
 OL,24,AWetter    Bvor    CFu ball    FFormel 1
 OL,26,@ldDIxjxDFLxp{DABxpKxzVxzCCCCC
