@@ -5,27 +5,27 @@ PS,8240
 CT,8,T
 OL,1,A]G      REISEN ZU TOP-PREISEN       1/6
 OL,2,A]G     Reiseservice D. Zelder
-OL,3,C]DDEZEMBER + JANUAR      ab    1Wo  2Wo
-OL,4, MALLORCA  RIU Festival   4*HP  399  699
-OL,5, GRAN CANA Broncemar      4*AI  680 1130
-OL,6, GRAN CANA RIU Pal.Maspal.5*HP 1195 2485
-OL,7, FUERTEVEN Paraiso Playa  4*AI  599  999
-OL,8, FUERTEVEN RIU Oliva Beach3+AI  683 1095
-OL,9, FUERTEVEN R2 Pajara B.   4*AI  795 1285
-OL,10, LANZAROTE Royal Monica   3+AI  597  995
-OL,11, TENERIFFA BEST Jacaranda 4*AI  883 1556
-OL,12, TENERIFFA Semiramis      4+HP  597  978
-OL,13, [GYPTEN   Grand Resort   5*AI  475  731
-OL,14, [GYPTEN   Beach Albatros 4*AI  633 1038
-OL,15, TUNESIEN  Seabel Alhambra4*AI  499  665
-OL,16, T]RKEI    Aspendos Beach 5*AI  463  799
-OL,17, T]RKEI    Melas Lara     5*AI  647 1095
-OL,18, DOM REP   VIK Arena Blanc4*AI  2Wo 1699
-OL,19, KENIA     Papillon Lagoon4*AI  2Wo 1744
-OL,20, THAILAND  Pattaya Garden 2+FR  2Wo  941
+OL,3,C]DJANUAR + FEBRUAR       ab    1Wo  2Wo
+OL,4, GRAN CANA Principado     3*HP  771 1295
+OL,5, GRAN CANA Waikiki        4*AI  899 1555
+OL,6, FUERTEVEN IFA Altamarena 4*AI  686 1095
+OL,7, FUERTEVEN Iber.Pl.Gaviota4+AI 1100 1895
+OL,8, LANZAROTE Albatros       4+AI  799 1198
+OL,9, LANZAROTE RIU Paraiso Lan4*AI  963 1575
+OL,10, TENERIFFA Los Hibiscos   4+AI  999 1681
+OL,11, TENERIFFA Taoro Garden   4+HP  771 1185
+OL,12, [GYPTEN   Dana Beach     5*AI  687 1059
+OL,13, [GYPTEN   Grand Resort   4*AI  499  691
+OL,14, TUNESIEN  Iber.KantaouiB.5*AI  577  849
+OL,15, TUNESIEN  Seabel Alhambra4*AI  499  768
+OL,16, TUNESIEN  Djerba Resort  4*AI  482  633
+OL,17, MALLORCA  Pab.Playa d.Pal4*HP  590  999
+OL,18, T]RKEI    Aska Just in B.4*AI  378  499
+OL,19, T]RKEI    Aspendos Beach 5*AI  496  780
+OL,20, T]RKEI    Fame Resid.Lara5*AI  566  899
 OL,21,C]DWEITERE ZIELE UND HOTELS AUF ANFRAGE
-OL,22,A]GHICH HABE NEUE ANGEBOTE !!
-OL,23,A]GTel. 02331-2040301  heute 14-21 Uhr
+OL,22,A]GHBUCHEN SIE RESTPL[TZE - LANGZEIT !
+OL,23,A]GTel. 02331-2040301  heute 10-21 Uhr
 OL,24,      CWetter         FReise-]bersicht
 FL,515,515,180,500,8FF,100
 PN,51502
@@ -33,6 +33,35 @@ SC,0002
 PS,8240
 CT,8,T
 OL,1,A]G      REISEN ZU TOP-PREISEN       2/6
+OL,2,A]G     Reiseservice D. Zelder
+OL,3,C]DJANUAR + FEBRUAR FERNZIELE  ab    2Wo
+OL,4, DOM REP   Wyndham Punta Cana 4*AI  2483
+OL,5, DOM REP   Vista Sol Punta Can4*AI  2301
+OL,6, DOM REP   VIVA Tangerine     4*AI  1849
+OL,7, MEXICO    Solymar Cancun     3*AI  1599
+OL,8, MEXICO    RIU Lupita         4*AI  2195
+OL,9, KAPVERDEN RIU Cabo Verde     5*AI  2195
+OL,10, KAPVERDEN RIU Karamboa       5*AI  1950
+OL,11, KENIA     Travellers Club    4*AI  2260
+OL,12, MAURITIUS Silver Beach       3*AI  2225
+OL,13, MAURITIUS C Mauritius        4+AI  2481
+OL,14, DUBAI     Cove Rotana R.alKha5*AI  1699
+OL,15, DUBAI     RIU Dubai          4*AI  1995
+OL,16, MALEDIVEN Fiyavalhu Maldives 4*AI  3255
+OL,17, JAMAIKA   Deja Resort        3+AI  2899
+OL,18, SRI LANKA Hibiscus Beach     3+AI  1636
+OL,19, THAILAND  Pattaya Garden Res.2+FR   973
+OL,20, THAILAND  Baan Boa Patong    3*FR  1299
+OL,21,C]DWEITERE ZIELE UND HOTELS AUF ANFRAGE
+OL,22,A]GHBUCHEN SIE RESTPL[TZE - LANGZEIT !
+OL,23,A]GTel. 02331-2040301  heute 10-21 Uhr
+OL,24,      CWetter         FReise-]bersicht
+FL,515,515,180,500,8FF,100
+PN,51503
+SC,0003
+PS,8240
+CT,8,T
+OL,1,A]G      REISEN ZU TOP-PREISEN       3/6
 OL,2,A]G     Reiseservice D. Zelder
 OL,3,M   Gruppenreise TUI cruises 2027
 OL,4,
@@ -53,37 +82,8 @@ OL,18,HPreis inkl. Flug  1879 Euro
 OL,19,
 OL,20, Bordguthaben + 1 Ausflug geschenkt !
 OL,21,
-OL,22,A]GHICH HABE NEUE ANGBOTE !!
-OL,23,A]GTel. 02331-2040301  heute 12-21 Uhr
-OL,24,      CWetter         FReise-]bersicht
-FL,515,515,180,500,8FF,100
-PN,51503
-SC,0003
-PS,8240
-CT,8,T
-OL,1,A]G      REISEN ZU TOP-PREISEN       3/6
-OL,2,A]G     Reiseservice D. Zelder
-OL,3, Liebe Kunden, auf den folgenden Seiten
-OL,4, pr{sentiere ich die Winter-Reise zu
-OL,5, TOP-Preisen. Aufenthalt bis 16 Wochen!
-OL,6, FRAGEN SIE BITTE NACH DEM BESTEN PREIS
-OL,7,C]DWINTER [GYPTEN    ab    2Wo  4Wo  6Wo
-OL,8, Manaville Safaga    4*AI  706 1254 1699
-OL,9, Coral Sun Beach     4*AI  699 1195 1755
-OL,10, Panorama Bung.Gouna 4*AI  759 1367 1795
-OL,11, Titanic Palace      5*AI  788 1395 1965
-OL,12, Three Corners Sunny 4*AI  746 1385 1995
-OL,13, Aladdin Beach Res.  4*AI  788 1399 1975
-OL,14, Beach Albatros      4*AI  955 1695 2225
-OL,15, Tropitel Sahl Hash. 5*AI  983 1631 2295
-OL,16, Albatros Makadi Res.5*AI  940 1760 2495
-OL,17, Dana Beach Resort   5*AI 1095 1995 2885
-OL,18, Desert Rose         5*AI 1488 2695 3885
-OL,19, Brayka Bay Resort   4*AI  881 1485 2085
-OL,20, Sentido Akassia B.  5*AI 1172 1895 2585
-OL,21,C]DWEITERE ZIELE UND HOTELS AUF ANFRAGE
-OL,22,A]GHICH HABE NEUE ANGEBOTE !
-OL,23,A]GTel. 02331-2040301  heute 12-21 Uhr
+OL,22,A]GHICH HABE EINE NEUE TELEFONNUMMER !
+OL,23,A]GTel. 02331 2040301  heute 14-21 Uhr
 OL,24,      CWetter         FReise-]bersicht
 FL,515,515,180,500,8FF,100
 PN,51504
@@ -92,27 +92,27 @@ PS,8240
 CT,8,T
 OL,1,A]G      REISEN ZU TOP-PREISEN       4/6
 OL,2,A]G     Reiseservice D. Zelder
-OL,3,C]DWINTER TUNESIEN    ab   2Wo  4Wo  6Wo
-OL,4, The Orangers Beach R.4*AI 662 1085 1585
-OL,5, Iberostar Averroes   4*AI 780 1135 1560
-OL,6, Sentido Bellevue P.  4*AI 681 1095 1585
-OL,7, Seabel Alhambra Beach4*AI 682 1058 1446
-OL,8, Riadh Palms          4*AI 626  899 1187
-OL,9, Marhaba Salem        4*AI 679 1089 1475
-OL,10, Marhaba Palace       5*AI 786 1364 1895
-OL,11, TUI Suneo Royal Kenz 4*AI 799 1274 1733
-OL,12, Iberost.Royal e.Mans.5*AI 822 1165 1609
-OL,13, Iberostar Kantaoui B.5*AI 833 1191 1657
-OL,14, Iberosr.Diar e.Andal.5*AI 839 1195 1663
-OL,15,C]DWINTER DJERBA      ab   2Wo  4Wo  6Wo
-OL,16, Djerba Resort        4*AI 563  781  995
-OL,17, Seabel Rym Beach     4*AI 598  968 1359
-OL,18, Calimera Yati Beach  4*AI 621  898 1235
-OL,19, Iberostar Mehari     4*AI 799 1195 1685
-OL,20, Sentido Djerba Beach 4*AI 881 1385 2085
+OL,3,C]DJANUAR + FEBRUAR       ab    1Wo  2Wo
+OL,4, GRAN CANA Principado     3*HP  771 1295
+OL,5, GRAN CANA Waikiki        4*AI  899 1555
+OL,6, FUERTEVEN IFA Altamarena 4*AI  686 1095
+OL,7, FUERTEVEN Iber.Pl.Gaviota4+AI 1100 1895
+OL,8, LANZAROTE Albatros       4+AI  799 1198
+OL,9, LANZAROTE RIU Paraiso Lan4*AI  963 1575
+OL,10, TENERIFFA Los Hibiscos   4+AI  999 1681
+OL,11, TENERIFFA Taoro Garden   4+HP  771 1185
+OL,12, [GYPTEN   Dana Beach     5*AI  687 1059
+OL,13, [GYPTEN   Grand Resort   4*AI  499  691
+OL,14, TUNESIEN  Iber.KantaouiB.5*AI  577  849
+OL,15, TUNESIEN  Seabel Alhambra4*AI  499  768
+OL,16, TUNESIEN  Djerba Resort  4*AI  482  633
+OL,17, MALLORCA  Pab.Playa d.Pal4*HP  590  999
+OL,18, T]RKEI    Aska Just in B.4*AI  378  499
+OL,19, T]RKEI    Aspendos Beach 5*AI  496  780
+OL,20, T]RKEI    Fame Resid.Lara5*AI  566  899
 OL,21,C]DWEITERE ZIELE UND HOTELS AUF ANFRAGE
-OL,22,A]GHICH HABE NEUE ANGEBOTE !
-OL,23,A]GTel. 02331-2040301  heute 12-21 Uhr
+OL,22,A]GHBUCHEN SIE RESTPL[TZE - LANGZEIT !
+OL,23,A]GTel. 02331-2040301  heute 10-21 Uhr
 OL,24,      CWetter         FReise-]bersicht
 FL,515,515,180,500,8FF,100
 PN,51505
@@ -121,27 +121,27 @@ PS,8240
 CT,8,T
 OL,1,A]G      REISEN ZU TOP-PREISEN       5/6
 OL,2,A]G     Reiseservice D. Zelder
-OL,3,C]DWINTER T]RKEI     ab    2Wo  4Wo  6Wo
-OL,4, Aska Just in Beach  4*AI  659 1085 1495
-OL,5, Seher Kumk|y Star   4*AI  682 1180 1695
-OL,6, Orange Palace       5*AI  687 1153 1680
-OL,7, Febeach             4*AI  754 1195 1776
-OL,8, Hotel Gardenia      4*AI  795 1285 1883
-OL,9, The Sense de Luxe   5*AI  830 1395 1985
-OL,10, Alba Queen Hotel    5*AI  840 1450 2085
-OL,11, Trendy Aspendos B.  5*AI  858 1416 1975
-OL,12, TUI Blue Xanthe     5*AI  922 1586 2345
-OL,13, Limak Limra Kemer   5*AI  788 1292 1775
-OL,14, Miracle Resort Lara 5*AI 1125 1895 2912
-OL,15, Fame Residence Lara 5*AI  999 1725 2625
-OL,16, Limak Lara Deluxe   5*AI  995 1785 2582
-OL,17, Melas Lara Hotel    5*AI 1065 1685 2635
-OL,18, Royal Wings Lara    5*AI 1192 2025 3085
-OL,19, Limak Arcadia Belek 5*AI  846 1395 1985
-OL,20, Paloma Sencia Belek 5*AI 1185 1985 2975
+OL,3,C]DJANUAR + FEBRUAR FERNZIELE  ab    2Wo
+OL,4, DOM REP   Wyndham Punta Cana 4*AI  2483
+OL,5, DOM REP   Vista Sol Punta Can4*AI  2301
+OL,6, DOM REP   VIVA Tangerine     4*AI  1849
+OL,7, MEXICO    Solymar Cancun     3*AI  1599
+OL,8, MEXICO    RIU Lupita         4*AI  2195
+OL,9, KAPVERDEN RIU Cabo Verde     5*AI  2195
+OL,10, KAPVERDEN RIU Karamboa       5*AI  1950
+OL,11, KENIA     Travellers Club    4*AI  2260
+OL,12, MAURITIUS Silver Beach       3*AI  2225
+OL,13, MAURITIUS C Mauritius        4+AI  2481
+OL,14, DUBAI     Cove Rotana R.alKha5*AI  1699
+OL,15, DUBAI     RIU Dubai          4*AI  1995
+OL,16, MALEDIVEN Fiyavalhu Maldives 4*AI  3255
+OL,17, JAMAIKA   Deja Resort        3+AI  2899
+OL,18, SRI LANKA Hibiscus Beach     3+AI  1636
+OL,19, THAILAND  Pattaya Garden Res.2+FR   973
+OL,20, THAILAND  Baan Boa Patong    3*FR  1299
 OL,21,C]DWEITERE ZIELE UND HOTELS AUF ANFRAGE
-OL,22,A]GHICH HABE NEUE ANGEBOTE !!
-OL,23,A]GTel. 02331-2040301  heute 12-21 Uhr
+OL,22,A]GHBUCHEN SIE RESTPL[TZE - LANGZEIT !
+OL,23,A]GTel. 02331-2040301  heute 10-21 Uhr
 OL,24,      CWetter         FReise-]bersicht
 FL,515,515,180,500,8FF,100
 PN,51506
@@ -150,26 +150,26 @@ PS,8240
 CT,8,T
 OL,1,A]G      REISEN ZU TOP-PREISEN       6/6
 OL,2,A]G     Reiseservice D. Zelder
-OL,3,C]DWINTER  SONSTIGE   ab   2Wo  4Wo  6Wo
-OL,4, MALLORC RIU Festiv. 4*HP  707 1185 1885
-OL,5, MALLORC CalaMillorP.4*HP  799 1225 1921
-OL,6, GR.CANA Beverly Park3+HP  899 1555 2285
-OL,7, GR.CANA Lucana      4*AI 1285 2240 3385
-OL,8, FUERTEV Jandia Playa4*HP  958 1685 2485
-OL,9, FUERTEV ParaisoPlaya4*AI 1118 1835 2785
-OL,10, LANZARO Costa Mar   3*HP  885 1475 1985
-OL,11, LANZARO RIU Paraiso 4*AI 1521 2995 4482
-OL,12, TENERIF BeLive Tener4*HP  863 1556 2232
-OL,13, TENERIF Semiramis   5*AI 1199 2085 2955
-OL,14, TENERIF Jacaranda   4*HP 1195 2185 3255
-OL,15, TENERIF LosHibiscos 4+AI 1235 2199 3488
-OL,16, MAROKKO Alleg.Agadir4*AI  889 1487 2273
-OL,17, THAILAN Pattaya Gard2*FR  965 1251 1595
-OL,18, KHAOLAK Orchid Beach3+FR 1195 1688 2285
-OL,19, KENIA   TavellersB. 3+AI 1664 2552 3479
-OL,20, DOM REP Tang.Cabaret4*AI 1625 2408 3671
-OL,21,C]DWEITERE ZIELE UND HOTELS AUF ANFRAGE
-OL,22,A]GHICH HABE NEUE ANGEBOTE !!
-OL,23,A]GTel. 02331-2040301  heute 12-21 Uhr
+OL,3,M   Gruppenreise TUI cruises 2027
+OL,4,
+OL,5,
+OL,6,FLust auf Sonne,malerische St{dte und
+OL,7,Funvergessliche Urlaubsmomente....?
+OL,8,FDann kommen Sie einfach mit auf die C
+OL,9,FKreuzfahrt durch die Adria !
+OL,10,
+OL,11,CEinfach mitkommen und diese tolle
+OL,12,CGruppenreise mit uns erleben....
+OL,13,
+OL,14,FDatum: 16.05.27 bis 23.05.27
+OL,15, Entspannung, Genuss und Wohlf}hlmomente
+OL,16, Gemeinsame Erlebnisse in Gesellschaft
+OL,17,
+OL,18,HPreis inkl. Flug  1879 Euro
+OL,19,
+OL,20, Bordguthaben + 1 Ausflug geschenkt !
+OL,21,
+OL,22,A]GHICH HABE EINE NEUE TELEFONNUMMER !
+OL,23,A]GTel. 02331 2040301  heute 14-21 Uhr
 OL,24,      CWetter         FReise-]bersicht
 FL,515,515,180,500,8FF,100

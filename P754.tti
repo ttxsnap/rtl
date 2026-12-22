@@ -1,27 +1,55 @@
 DE,RTL Television
-PN,75400
-SC,0000
+PN,75401
+SC,0001
 PS,8240
-OL,1,UZ                     h75 *t
-OL,2,UZ                    `to5 "%
-OL,3,UZ                   `?#j4#% "%
-OL,4,UZ                   j h/t$ `
-OL,5,UZ                  `//0zp$zu!
-OL,6,UZ                  ju|| /5
-OL,7,G                UZ` o'`5!"?5
-OL,8,G  DIESER DIENST UZj  oup~5x>/o="%
-OL,9,G  STEHT IHNEN   UZj   o?!x$h$
-OL,10,G  ABE22:00 UHR  UZj   "a/q~?!
-OL,11,G  WIEDER ZUR    UZ  v0 *%
-OL,12,G  VERF]GUNG!    UZ *;t *'
-OL,13,G                UZ  *o}p*wpppp
-OL,14,UZ               UZ   +}?#/o;5
-OL,15,UZ                     "ow}|1 *t;4
-OL,16,UZ                      "o?y5   *}0
-OL,17,UZ                       *{5     *5
-OL,18,UZ                       j5     (0
-OL,19,UZ                      h%     (1
-OL,20,UZ                      ?       %
-OL,21,UZ                     j        4
-OL,22,UZ                     ~5
-OL,23,UZ                     !
+CT,8,T
+OL,1,Qppppppppppppppppppppppppppppppppppppppp
+OL,2,C]@SOFORTKONTAKT ZU FRAUEN }bers Handy
+OL,3,C]@W{hleM 22 585 DLoder sende eine SMS
+OL,4,
+OL,5,Q#######################################
+OL,6,A]CLILLI  \Csch}chterne Studentin sucht
+OL,7,           Cvielseitig interessierten
+OL,8,           CTypen um die 30
+OL,9,C]@GABI   \GTemperamentv. Widderfrau,
+OL,10,          CGtopfit, sucht ausdauernden
+OL,11,          CGIhn f}r hei~e Stunden
+OL,12,A]CHELEN  \CLebenslustige Witwe, 66,
+OL,13,           Cw}nscht Leidenschaft  mit
+OL,14,           Cjung gebliebenen Mann
+OL,15,C]@MAREN  \GStreichle mich sanft zum
+OL,16,           GOrgasmus.Vernasch mich in
+OL,17,           Gmeinen hei~en Stiefeln
+OL,18,A]CSALLY  \C44, Rassige Strapstr{gerin
+OL,19,           CMag M{nner, die zupacken!
+OL,20,C]@ELENA  \G36, hei~es Fahrgestell,
+OL,21,           Gsucht Mann, dem es nicht
+OL,22,AATW       Ghei~ genug sein kann
+OL,23,A99ct/SMS,1,99Eur/Min.mobil        -w-
+PN,75402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,A]GGEHEIMTIPP:WWIh, 00h,4   h,$h,$h4|
+OL,2,W   `x|tp      WI*l i!*,5 s1*,4j, "7
+OL,3,W  h~4     WI(. %%(,%   (,%*,$*%/
+OL,4,W `?s13o0
+OL,5,W z)}/j% A Die einfachste Sex-Nummer
+OL,6,W {7|~}|a5 A Deutschlands!
+OL,7,W o5/.?"d
+OL,8,W ? +=r|?"
+OL,9,W 5~th?a|}        ]Q <lh,4 h,4  <lh,4
+OL,10,W o7hau       ]Q uzjp5 jp5  uzjp5
+OL,11,W ajjgo4      ]Q  j  5   5   j  5
+OL,12,W jjj?"oq~$     ]Q ##"#! "#!  ##"#!
+OL,13,W j5~25  ")x=`  `0t#-
+OL,14,W ?ju+'      )c={)z! ~}0
+OL,15,W  j "-p        ",j= h0
+OL,16,W  z    #,p       ~% *u
+OL,17,W  =       #,0   z7 h}: ANur f}r
+OL,18,W `%         "$`rq||"o57 AHandy-User!
+OL,19,W j?           x0+s "mj?5
+OL,20,W %         `~t"?!jt""a!
+OL,21,W         W ~?!  * AATW
+OL,22,W %         j7x|pp o0A1,99Eur/Min.
+OL,23,W           "////////%"////$Amobil -w-
