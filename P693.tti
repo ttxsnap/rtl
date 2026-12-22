@@ -2,26 +2,28 @@ DE,RTL Television
 PN,69300
 SC,0000
 PS,8240
-OL,1,D]WppF\]Wp0A\]W0  \        S/////////o5
-OL,2,D]W=vF\]Wj A\]Wu0 \        C  SMS CHAT \
-OL,3,D]W  F\]W  A\]W   \        S|||||||||~5
-OL,4,G
-OL,5,A]CFlirt  901020(50ct/SMS nur aus Dt.)
-OL,6,G         G017665791122
-OL,7,AJeanstyp>AKuraldisi hareketlerin
-OL,8,G         Ay}z}nden kovuldun!
-OL,9,BChristia>GKayitlandi!
-OL,10,AModi    >AChristia   , bu sayfada
-OL,11,G         Asadece T}rkce yazin l}tfen.
-OL,12,AModi    >ANRW6   , bu sayfada sadece
-OL,13,G         AT}rkce yazin l}tfen.
-OL,14,G         A.
-OL,15,AModi    >ANRW6 auf dieser Seite bitte
-OL,16,G         Anur auf t}rkisch chatten.
-OL,17,G         ADanke.
-OL,18,AModi    >AChristia   , bu sayfada
-OL,19,G         Asadece T}rkce yazin l}tfen.
-OL,20,AModi    >ANRW6 ,  , bu sayfada sadece
-OL,21,G         AT}rkce yazin l}tfen.
-OL,22,D]GM  JETZT sparen: Multi-SMS >687
-OL,23,G
+OL,1,D]WppF\]Wp0A\]W0  \       S//////////o5
+OL,2,D]W=vF\]Wj A\]Wu0 \       C  SMS CHAT
+OL,3,D]W  F\]W  A\]W   \       S||||||||||~5
+OL,4,
+OL,5,A]CSMS Chat auch in t}rkisch!
+OL,6,C
+OL,7,G
+OL,8,G
+OL,9,G    Der t}rkische Chat steht von
+OL,10,G
+OL,11,G     A 01:00 Uhr bis 06:00 Uhr
+OL,12,C
+OL,13,G         nicht zur Verf}gung!
+OL,14,G
+OL,15,C
+OL,16,C
+OL,17,G
+OL,18,C
+OL,19,G
+OL,20,C
+OL,21,
+OL,22,A]CMDeutschsprachiger Chat         >670
+OL,23,
+OL,24,   Azur}ck       Bvor         CFun
+FL,692,694,700,693,8FF,100
