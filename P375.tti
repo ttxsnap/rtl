@@ -3,9 +3,9 @@ PN,37501
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]WppF\]Wp0A\]W0  \E]Gin die Kiste f}r
-OL,2,D]W=vF\]Wj A\]Wu0 \E]Gnur 99ct/SMS 790
-OL,3,D]W  F\]W  A\]W   \U####################
+OL,1,D]WppF\]Wp0A\]W0  \D]FKartenleger,G
+OL,2,D]W=vF\]Wj A\]Wu0 \D]FHellseher ab S.410
+OL,3,D]W  F\]W  A\]W   \T####################
 OL,4,CBarbara Salesch                    1/2
 OL,5,G                       Di 22.12.C11:00
 OL,6,G                                C
@@ -32,9 +32,9 @@ PN,37502
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]WppF\]Wp0A\]W0  \E]Gin die Kiste f}r
-OL,2,D]W=vF\]Wj A\]Wu0 \E]Gnur 99ct/SMS 790
-OL,3,D]W  F\]W  A\]W   \U####################
+OL,1,D]WppF\]Wp0A\]W0  \D]FKartenleger,G
+OL,2,D]W=vF\]Wj A\]Wu0 \D]FHellseher ab S.410
+OL,3,D]W  F\]W  A\]W   \T####################
 OL,4,CBarbara Salesch                    2/2
 OL,5,G                       Di 22.12.C15:00
 OL,6,G                                C

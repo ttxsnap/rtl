@@ -1,12 +1,11 @@
 DE,RTL Television
-PN,32701
-SC,0001
+PN,32700
+SC,0000
 PS,8240
-CT,8,T
 OL,1,D]WppF\]Wp0A\]W0  \D]GREISEN ZU
 OL,2,D]W=vF\]Wj A\]Wu0 \D]GTOPPREISEN!...515
 OL,3,D]W  F\]W  A\]W   \T####################
-OL,4,C                                   1/2
+OL,4,C                                   1/1
 OL,5,G                       Mi 23.12.C22:25
 OL,6,G                                C
 OL,7,Cstern TV
@@ -25,35 +24,6 @@ OL,19,G
 OL,20,G
 OL,21,G
 OL,22,A]GMNeu: Kartenlegen treffsicher....423G
-OL,23,
-OL,24,Azur}ck  Bvor  CRTL-Magazine   FRatgeber
-FL,326,328,310,400,8FF,100
-PN,32702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]WppF\]Wp0A\]W0  \D]GREISEN ZU
-OL,2,D]W=vF\]Wj A\]Wu0 \D]GTOPPREISEN!...515
-OL,3,D]W  F\]W  A\]W   \T####################
-OL,4,C                                   2/2
-OL,5,G                       Mi 30.12.C22:35
-OL,6,G                                C
-OL,7,Cstern TV
-OL,8,C
-OL,9,Gstern TV |ffnet T}ren zu den Orten,
-OL,10,Gdie den meisten Menschen sonst verbor-
-OL,11,Ggen bleiben. Wie l{uft der Betrieb in
-OL,12,Gder gr|~ten Therme der Welt? Wer
-OL,13,Gsorgt f}r die Sicherheit von Achter-
-OL,14,Gbahnen? Und was passiert nachts auf
-OL,15,Gdem Autohof? Wir l}ften die Geheim-
-OL,16,Gnisse von Firmen, Vergn}gungsparks
-OL,17,Gund Campingpl{tzen. Von Wellnessoasen
-OL,18,Goder dem Oktoberfest. Stern TV-Repor-
-OL,19,Gter on tour: das Beste aus einem Jahr
-OL,20,Gstern TV.
-OL,21,G
-OL,22,D]GMSensationelle Reiseangebote.....514
 OL,23,
 OL,24,Azur}ck  Bvor  CRTL-Magazine   FRatgeber
 FL,326,328,310,400,8FF,100
