@@ -1,7 +1,8 @@
 DE,RTL Television
-PN,72100
+PN,72101
 SC,0001
 PS,8240
+CT,8,T
 OL,1,Q]COrgasmusgarantie 09005 7490 7066
 OL,2,U|4       (, x<,lt          ||||||||||||
 OL,3,U=,|0x<,|h| 5(nw`|,lt E   ]GIn den
@@ -25,5 +26,34 @@ OL,20,Gund dauergeil, will DeinenU]C09005/
 OL,21,GSaft!!!E   09005 7490 7070 ]C7490 7074
 OL,22,                           U////////////
 OL,23,A]C1,99 EUR/Min. alle Netze        -w-
+OL,24,    Bvor         CFun         FFun
+FL,721,670,800,700,8FF,100
+PN,72102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,U04p048,h#!GE           -w- Eur 1,99/Min
+OL,2,U=5u 5)d #4GG            UZ *4&d"e %(4
+OL,3,U5%u0!,&"#CundU          ZU   ,2tb0ji5
+OL,4,A    C]Eversaut U \    Z `p|~t;=k"nz
+OL,5,T    "###########!U   Z\~}!"%d?
+OL,6,CSusi, s}~e 19, nimmtU Z/'{}pa=7e%
+OL,7,Cden Mund gern vollU  \Z/#`~}je'b
+OL,8,G09005- 74 90 70 75U  UZ x ol454
+OL,9,                     \UZ k5+va%%
+OL,10,CMach die Hose auf und UZ +/'~5(u*$%
+OL,11,Cspr.tz ab wie nie!!U   Z    j} k&e!
+OL,12,G09005- 74 90 70 76      UZ  j"/w0)
+OL,13,U                          Z  0#u'~
+OL,14,CLausche wenn ich komme!U   Zj} ke5
+OL,15,G09005- 74 90 70 77U       Z ~|v
+OL,16,                        UZ `~;4
+OL,17,CExtem hei~e Spiele    U \Zzuj}
+OL,18,Cmit Nadja (26)!!U      ZZ  
+OL,19,G09005-74907078U         Zj?`
+OL,20,                        ZU?a~7
+OL,21,CLatino Girl: Vollgas   UZ/a|7
+OL,22,Csofort in 30 Sek      ZUz7 ~5
+OL,23,G09005-74 90 70 79          MEHR? >> 733
 OL,24,    Bvor         CFun         FFun
 FL,721,670,800,700,8FF,100
