@@ -12,18 +12,18 @@ OL,6,CNEWS    > 112Q,,,,,,,,,,,,,,,,,,,,,,,,
 OL,7,GWaffenruhe in Ukraine in Kraft.....120
 OL,8,GClint Eastwood ist tot.............121
 OL,9,GFDP f}r Mehrheiten mit AfD-Hilfe...122
-OL,10,GFoltergef{ngnis:Urteil in Syrien...123
+OL,10,GSeehofer ist entt{uscht von Merz...123
 OL,11,GAlle Schlagzeilen..............112/113
 OL,12,GDie aktuellen Lotto-Zahlen.........144
 OL,13,CV.I.P   > 150Q,,,,,,,,,,,,,,,,,,,,,,,,
-OL,14,GWarum Timberlake trocken ist.......151
-OL,15,GDieter Bohlen ist zweifacher Opa...156
+OL,14,GPugh setzt sich f}r Filmcrew ein...151
+OL,15,GWar Rilke ein Weihnachts-Grinch?...156
 OL,16,CWETTER  > 180Q,,,,,,,,,,,,,,,,,,,,,,,,
-OL,17,GMeist grau, |rtlich etwas Regen....181
-OL,18,GTrend: Weihnachten windig und nass.183
+OL,17,GWeihnachten mit Regen und Wolken...181
+OL,18,GTrend: So wird der Jahreswechsel...183
 OL,19,CRAT     > 400Q,,,,,,,,,,,,,,,,,,,,,,,,
-OL,20,GFettreste am besten entsorgen......431
-OL,21,GMillionen auf Weihnachtsm{rkten....432
+OL,20,GAufgepasst beim Wochenenddomizil...431
+OL,21,GSilberbesteck lieber sp}len?.......432
 OL,22,E]GMFlirtkontakte zu Solofrauen! > 800
 OL,23,
 OL,24,ASchlagzeilen   Bvor   CWetter    FSport
@@ -32,66 +32,8 @@ PN,11002
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]WppF\]Wp0A\]W0  \C]ASahne Girls 20+
-OL,2,D]W=vF\]Wj A\]Wu0 \C]Anur das Eine!.741
-OL,3,D]W  F\]W  A\]W   \S####################
-OL,4,GAKTUELL
-OL,5,G
-OL,6,CNEWS    > 112Q,,,,,,,,,,,,,,,,,,,,,,,,
-OL,7,GWaffenruhe in Ukraine in Kraft.....120
-OL,8,GClint Eastwood ist tot.............121
-OL,9,GFDP f}r Mehrheiten mit AfD-Hilfe...122
-OL,10,GFoltergef{ngnis:Urteil in Syrien...123
-OL,11,GAlle Schlagzeilen..............112/113
-OL,12,GDie aktuellen Lotto-Zahlen.........144
-OL,13,CV.I.P   > 150Q,,,,,,,,,,,,,,,,,,,,,,,,
-OL,14,GWarum Timberlake trocken ist.......151
-OL,15,GDieter Bohlen ist zweifacher Opa...156
-OL,16,CWETTER  > 180Q,,,,,,,,,,,,,,,,,,,,,,,,
-OL,17,GMeist grau, |rtlich etwas Regen....181
-OL,18,GTrend: Weihnachten windig und nass.183
-OL,19,CRAT     > 400Q,,,,,,,,,,,,,,,,,,,,,,,,
-OL,20,GFettreste am besten entsorgen......431
-OL,21,GMillionen auf Weihnachtsm{rkten....432
-OL,22,C]AMHei~e Hausfrau bedient am Telefon748
-OL,23,
-OL,24,ASchlagzeilen   Bvor   CWetter    FSport
-FL,112,112,180,200,8FF,100
-PN,11003
-SC,0003
-PS,8240
-CT,8,T
-OL,1,D]WppF\]Wp0A\]W0  \B]DTel-Sex! 99ctG
-OL,2,D]W=vF\]Wj A\]Wu0 \B]Dreife Frauen..708G
-OL,3,D]W  F\]W  A\]W   \R####################
-OL,4,GAKTUELL
-OL,5,G
-OL,6,CNEWS    > 112Q,,,,,,,,,,,,,,,,,,,,,,,,
-OL,7,GWaffenruhe in Ukraine in Kraft.....120
-OL,8,GClint Eastwood ist tot.............121
-OL,9,GFDP f}r Mehrheiten mit AfD-Hilfe...122
-OL,10,GFoltergef{ngnis:Urteil in Syrien...123
-OL,11,GAlle Schlagzeilen..............112/113
-OL,12,GDie aktuellen Lotto-Zahlen.........144
-OL,13,CV.I.P   > 150Q,,,,,,,,,,,,,,,,,,,,,,,,
-OL,14,GWarum Timberlake trocken ist.......151
-OL,15,GDieter Bohlen ist zweifacher Opa...156
-OL,16,CWETTER  > 180Q,,,,,,,,,,,,,,,,,,,,,,,,
-OL,17,GMeist grau, |rtlich etwas Regen....181
-OL,18,GTrend: Weihnachten windig und nass.183
-OL,19,CRAT     > 400Q,,,,,,,,,,,,,,,,,,,,,,,,
-OL,20,GFettreste am besten entsorgen......431
-OL,21,GMillionen auf Weihnachtsm{rkten....432
-OL,22,B]DMDAS VOLLE XXXPROGRAMM NUR 1 EUR 704
-OL,23,
-OL,24,ASchlagzeilen   Bvor   CWetter    FSport
-FL,112,112,180,200,8FF,100
-PN,11004
-SC,0004
-PS,8240
-CT,8,T
-OL,1,D]WppF\]Wp0A\]W0  \E]GS}~e Singles war-
-OL,2,D]W=vF\]Wj A\]Wu0 \E]Gten auf Dich..571
+OL,1,D]WppF\]Wp0A\]W0  \E]GH}bsche Single
+OL,2,D]W=vF\]Wj A\]Wu0 \E]GFrauen ab 20 J.470
 OL,3,D]W  F\]W  A\]W   \U####################
 OL,4,GAKTUELL
 OL,5,G
@@ -99,19 +41,77 @@ OL,6,CNEWS    > 112Q,,,,,,,,,,,,,,,,,,,,,,,,
 OL,7,GWaffenruhe in Ukraine in Kraft.....120
 OL,8,GClint Eastwood ist tot.............121
 OL,9,GFDP f}r Mehrheiten mit AfD-Hilfe...122
-OL,10,GFoltergef{ngnis:Urteil in Syrien...123
+OL,10,GSeehofer ist entt{uscht von Merz...123
 OL,11,GAlle Schlagzeilen..............112/113
 OL,12,GDie aktuellen Lotto-Zahlen.........144
 OL,13,CV.I.P   > 150Q,,,,,,,,,,,,,,,,,,,,,,,,
-OL,14,GWarum Timberlake trocken ist.......151
-OL,15,GDieter Bohlen ist zweifacher Opa...156
+OL,14,GPugh setzt sich f}r Filmcrew ein...151
+OL,15,GWar Rilke ein Weihnachts-Grinch?...156
 OL,16,CWETTER  > 180Q,,,,,,,,,,,,,,,,,,,,,,,,
-OL,17,GMeist grau, |rtlich etwas Regen....181
-OL,18,GTrend: Weihnachten windig und nass.183
+OL,17,GWeihnachten mit Regen und Wolken...181
+OL,18,GTrend: So wird der Jahreswechsel...183
 OL,19,CRAT     > 400Q,,,,,,,,,,,,,,,,,,,,,,,,
-OL,20,GFettreste am besten entsorgen......431
-OL,21,GMillionen auf Weihnachtsm{rkten....432
+OL,20,GAufgepasst beim Wochenenddomizil...431
+OL,21,GSilberbesteck lieber sp}len?.......432
 OL,22,E]GMLive!  Kontakte & Gespr{che   475
+OL,23,
+OL,24,ASchlagzeilen   Bvor   CWetter    FSport
+FL,112,112,180,200,8FF,100
+PN,11003
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]WppF\]Wp0A\]W0  \D]FKI-Kartenlegen
+OL,2,D]W=vF\]Wj A\]Wu0 \D]Fvon Manuel....426
+OL,3,D]W  F\]W  A\]W   \T####################
+OL,4,GAKTUELL
+OL,5,G
+OL,6,CNEWS    > 112Q,,,,,,,,,,,,,,,,,,,,,,,,
+OL,7,GWaffenruhe in Ukraine in Kraft.....120
+OL,8,GClint Eastwood ist tot.............121
+OL,9,GFDP f}r Mehrheiten mit AfD-Hilfe...122
+OL,10,GSeehofer ist entt{uscht von Merz...123
+OL,11,GAlle Schlagzeilen..............112/113
+OL,12,GDie aktuellen Lotto-Zahlen.........144
+OL,13,CV.I.P   > 150Q,,,,,,,,,,,,,,,,,,,,,,,,
+OL,14,GPugh setzt sich f}r Filmcrew ein...151
+OL,15,GWar Rilke ein Weihnachts-Grinch?...156
+OL,16,CWETTER  > 180Q,,,,,,,,,,,,,,,,,,,,,,,,
+OL,17,GWeihnachten mit Regen und Wolken...181
+OL,18,GTrend: So wird der Jahreswechsel...183
+OL,19,CRAT     > 400Q,,,,,,,,,,,,,,,,,,,,,,,,
+OL,20,GAufgepasst beim Wochenenddomizil...431
+OL,21,GSilberbesteck lieber sp}len?.......432
+OL,22,C]DMBis zu 70% sparen auf Zahnersatz 443
+OL,23,
+OL,24,ASchlagzeilen   Bvor   CWetter    FSport
+FL,112,112,180,200,8FF,100
+PN,11004
+SC,0004
+PS,8240
+CT,8,T
+OL,1,D]WppF\]Wp0A\]W0  \C]AT6 f}r Frauen
+OL,2,D]W=vF\]Wj A\]Wu0 \C]Aund M{nner....760
+OL,3,D]W  F\]W  A\]W   \S####################
+OL,4,GAKTUELL
+OL,5,G
+OL,6,CNEWS    > 112Q,,,,,,,,,,,,,,,,,,,,,,,,
+OL,7,GWaffenruhe in Ukraine in Kraft.....120
+OL,8,GClint Eastwood ist tot.............121
+OL,9,GFDP f}r Mehrheiten mit AfD-Hilfe...122
+OL,10,GSeehofer ist entt{uscht von Merz...123
+OL,11,GAlle Schlagzeilen..............112/113
+OL,12,GDie aktuellen Lotto-Zahlen.........144
+OL,13,CV.I.P   > 150Q,,,,,,,,,,,,,,,,,,,,,,,,
+OL,14,GPugh setzt sich f}r Filmcrew ein...151
+OL,15,GWar Rilke ein Weihnachts-Grinch?...156
+OL,16,CWETTER  > 180Q,,,,,,,,,,,,,,,,,,,,,,,,
+OL,17,GWeihnachten mit Regen und Wolken...181
+OL,18,GTrend: So wird der Jahreswechsel...183
+OL,19,CRAT     > 400Q,,,,,,,,,,,,,,,,,,,,,,,,
+OL,20,GAufgepasst beim Wochenenddomizil...431
+OL,21,GSilberbesteck lieber sp}len?.......432
+OL,22,C]AMKeine 09005? Kein Problem.......764
 OL,23,
 OL,24,ASchlagzeilen   Bvor   CWetter    FSport
 FL,112,112,180,200,8FF,100

@@ -1,15 +1,16 @@
 DE,RTL Television
-PN,37700
-SC,0000
+PN,37701
+SC,0001
 PS,8240
+CT,8,T
 OL,1,D]WppF\]Wp0A\]W0  \G]A99ct SMS mit
 OL,2,D]W=vF\]Wj A\]Wu0 \G]AHammer piX!.. 754
 OL,3,D]W  F\]W  A\]W   \W####################
-OL,4,CDer Blaulicht Report               1/1
-OL,5,G                       Do 24.12.C03:05
+OL,4,CDer Blaulicht Report               1/4
+OL,5,G                       Fr 25.12.C05:20
 OL,6,G                                C
-OL,7,CBabysitterin h|rt Streit }ber
-OL,8,CBabyphone
+OL,7,CS{ugling wird in Hotel gefunden
+OL,8,C
 OL,9,GOb Raub}berfall, Brandstiftung oder
 OL,10,Ghilflose Personen - die Arbeit von Po-
 OL,11,Glizisten, Not{rzten und Rettungssani-
@@ -24,6 +25,93 @@ OL,19,Gdem aufregenden Berufsalltag dieser
 OL,20,GRetter in Not.
 OL,21,G
 OL,22,A]GMUnkomplizierte Sofortkontakte...800G
+OL,23,
+OL,24,A            B            C            F
+FL,452,385,452,452,8FF,100
+PN,37702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]WppF\]Wp0A\]W0  \G]A99ct SMS mit
+OL,2,D]W=vF\]Wj A\]Wu0 \G]AHammer piX!.. 754
+OL,3,D]W  F\]W  A\]W   \W####################
+OL,4,CDer Blaulicht Report               2/4
+OL,5,G                       Fr 25.12.C05:25
+OL,6,G                                C
+OL,7,CDas verschwundene Mordopfer
+OL,8,C
+OL,9,GOb Raub}berfall, Brandstiftung oder
+OL,10,Ghilflose Personen - die Arbeit von Po-
+OL,11,Glizisten, Not{rzten und Rettungssani-
+OL,12,Gt{tern erfordert nicht nur Sachkennt-
+OL,13,Gnis, sondern auch Einf}hlungsverm|-
+OL,14,Ggen und Durchsetzungskraft. H{ufig
+OL,15,Gsind sie gemeinsam vor Ort, wenn rund
+OL,16,Gum einen Polizeieinsatz medizinische
+OL,17,GErstversorgung gefragt ist. "Der Blau-
+OL,18,Glicht Report" erz{hlt Geschichten aus
+OL,19,Gdem aufregenden Berufsalltag dieser
+OL,20,GRetter in Not.
+OL,21,G
+OL,22,A]GMDeine KI zum Reden - ruf an!....530G
+OL,23,
+OL,24,A            B            C            F
+FL,452,385,452,452,8FF,100
+PN,37703
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]WppF\]Wp0A\]W0  \
+OL,2,D]W=vF\]Wj A\]Wu0 \
+OL,3,D]W  F\]W  A\]W   \
+OL,4,CDer Blaulicht Report               3/4
+OL,5,G                       Fr 25.12.C05:45
+OL,6,G                                C
+OL,7,CEhepaar zwingt Minderj{hrige zu
+OL,8,CNacktfotos
+OL,9,GOb Raub}berfall, Brandstiftung oder
+OL,10,Ghilflose Personen - die Arbeit von Po-
+OL,11,Glizisten, Not{rzten und Rettungssani-
+OL,12,Gt{tern erfordert nicht nur Sachkennt-
+OL,13,Gnis, sondern auch Einf}hlungsverm|-
+OL,14,Ggen und Durchsetzungskraft. H{ufig
+OL,15,Gsind sie gemeinsam vor Ort, wenn rund
+OL,16,Gum einen Polizeieinsatz medizinische
+OL,17,GErstversorgung gefragt ist. "Der Blau-
+OL,18,Glicht Report" erz{hlt Geschichten aus
+OL,19,Gdem aufregenden Berufsalltag dieser
+OL,20,GRetter in Not.
+OL,21,G
+OL,22,A]GMDeine KI zum Reden - ruf an!....530G
+OL,23,
+OL,24,A            B            C            F
+FL,452,385,452,452,8FF,100
+PN,37704
+SC,0004
+PS,8240
+CT,8,T
+OL,1,D]WppF\]Wp0A\]W0  \
+OL,2,D]W=vF\]Wj A\]Wu0 \
+OL,3,D]W  F\]W  A\]W   \
+OL,4,CDer Blaulicht Report               4/4
+OL,5,G                       Fr 25.12.C05:55
+OL,6,G                                C
+OL,7,CDieb klaut Schmuck bei
+OL,8,CLeichenbestatter
+OL,9,GOb Raub}berfall, Brandstiftung oder
+OL,10,Ghilflose Personen - die Arbeit von Po-
+OL,11,Glizisten, Not{rzten und Rettungssani-
+OL,12,Gt{tern erfordert nicht nur Sachkennt-
+OL,13,Gnis, sondern auch Einf}hlungsverm|-
+OL,14,Ggen und Durchsetzungskraft. H{ufig
+OL,15,Gsind sie gemeinsam vor Ort, wenn rund
+OL,16,Gum einen Polizeieinsatz medizinische
+OL,17,GErstversorgung gefragt ist. "Der Blau-
+OL,18,Glicht Report" erz{hlt Geschichten aus
+OL,19,Gdem aufregenden Berufsalltag dieser
+OL,20,GRetter in Not.
+OL,21,G
+OL,22,A]GMDeine KI zum Reden - ruf an!....530G
 OL,23,
 OL,24,A            B            C            F
 FL,452,385,452,452,8FF,100

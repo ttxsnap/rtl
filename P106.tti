@@ -19,9 +19,9 @@ OL,13,GDer Blaulicht Report...............377
 OL,14,GDeutschland am Morgen..............311
 OL,15,GDie Alltagsk{mpfer.................843
 OL,16,GDie Beet-Br}der....................378
-OL,17,GD}nentod - Ein Nordsee-Krimi.......388
-OL,18,GEhrlich Brothers...................366
-OL,19,GEine Elfe zu Weihnachten...........334
+OL,17,GDie Stefan Raab Show...............363
+OL,18,GD}nentod - Ein Nordsee-Krimi.......388
+OL,19,GEhrlich Brothers...................366
 OL,20,G
 OL,21,
 OL,22,A]GMPrivate Flirtkontakte...........570
@@ -37,20 +37,20 @@ OL,2,D]W=vF\]Wj A\]Wu0 \A]GTOP Peisen >> 515
 OL,3,D]W  F\]W  A\]W   \Q####################
 OL,4,CSENDUNGEN A-Z                     G2/5C
 OL,5,G
-OL,6,GExclusiv...........................329
-OL,7,GExplosiv...........................325
-OL,8,GEXTRA - Das RTL Magazin............326
-OL,9,GFu~ball Bundesliga.................203
-OL,10,GGeteilte Weihnacht.................537
-OL,11,GGoethe vs. Schiller................387
-OL,12,GGZSZ...............................601
-OL,13,GInside.............................861
-OL,14,GLife
-OL,15,G- Menschen, Momente, Geschichten...315
-OL,16,GNeue Geschichten vom Pumuckl.......385
-OL,17,GNFL LIVE...........................201
-OL,18,G
-OL,19,GNFL Sideline.......................202
+OL,6,GEine Elfe zu Weihnachten...........331
+OL,7,GEine K|nigin zu Weihnachten........537
+OL,8,GExclusiv...........................329
+OL,9,GExplosiv...........................325
+OL,10,GEXTRA - Das RTL Magazin............326
+OL,11,GFu~ball Bundesliga.................203
+OL,12,GGeteilte Weihnacht.................338
+OL,13,GGoethe vs. Schiller................387
+OL,14,GGZSZ...............................601
+OL,15,GInside.............................861
+OL,16,GLife
+OL,17,G- Menschen, Momente, Geschichten...315
+OL,18,GLord of War - H{ndler des Todes....539
+OL,19,GNeue Geschichten vom Pumuckl.......385
 OL,20,G
 OL,21,
 OL,22,A]GMAnzeige schalten & Date finden..678G
@@ -66,20 +66,20 @@ OL,2,D]W=vF\]Wj A\]Wu0 \A]Glichen Frauen.800
 OL,3,D]W  F\]W  A\]W   \Q####################
 OL,4,CSENDUNGEN A-Z                     G3/5C
 OL,5,G
-OL,6,GPhantastische Tierwesen
-OL,7,Gund wo sie zu finden sind..........335
-OL,8,GPumuckl
-OL,9,Gund das gro~e Missverst{ndnis......386
-OL,10,GPunkt 12...........................321
-OL,11,GRTL Aktuell........................110
-OL,12,GRTL Nachtjournal...................324
-OL,13,GRTL Nachtjournal Spezial...........856
-OL,14,GRTL Samstag Nacht..................344
-OL,15,GSanta Baby.........................332
-OL,16,GSanta Baby 2.......................333
+OL,6,GNFL LIVE...........................201
+OL,7,GNFL Sideline.......................202
+OL,8,GPhantastische Tierwesen
+OL,9,Gund wo sie zu finden sind..........332
+OL,10,GPumuckl
+OL,11,Gund das gro~e Missverst{ndnis......386
+OL,12,GPunkt 12...........................321
+OL,13,GRTL Aktuell........................110
+OL,14,GRTL Nachtjournal...................324
+OL,15,GRTL Nachtjournal Spezial...........856
+OL,16,GRTL Samstag Nacht..................344
 OL,17,G
 OL,18,GSanta Clause
-OL,19,G- Eine sch|ne Bescherung...........336
+OL,19,G- Eine sch|ne Bescherung...........333
 OL,20,G
 OL,21,
 OL,22,A]GMBis zu 70% auf Zahnbehandlung   443
@@ -96,19 +96,19 @@ OL,3,D]W  F\]W  A\]W   \Q####################
 OL,4,CSENDUNGEN A-Z                     G4/5C
 OL,5,G
 OL,6,GSanta Clause 2
-OL,7,G- Eine noch sch|nere Bescherung....337
+OL,7,G- Eine noch sch|nere Bescherung....334
 OL,8,GSanta Clause 3
-OL,9,G- Eine frostige Bescherung.........338
+OL,9,G- Eine frostige Bescherung.........335
 OL,10,GSeitenwechsel
 OL,11,G- Die Welt mit anderen Augen sehen.847
-OL,12,GSissi..............................331
-OL,13,GSissi - Die junge Kaiserin.........339
+OL,12,GSissi..............................538
+OL,13,GSissi - Die junge Kaiserin.........336
 OL,14,GSissi
-OL,15,G- Schicksalsjahre einer Kaiserin...536
+OL,15,G- Schicksalsjahre einer Kaiserin...337
 OL,16,GSpiegel TV.........................316
 OL,17,Gstern TV...........................327
 OL,18,GThe Winter Palace
-OL,19,G- Verliebt in einen Prinz..........539
+OL,19,G- Verliebt in einen Prinz..........536
 OL,20,G
 OL,21,
 OL,22,A]GMBis zu 70% auf Zahnbehandlung   443G
@@ -132,7 +132,7 @@ OL,10,GUndercover Boss....................373
 OL,11,G
 OL,12,GUnter uns..........................603
 OL,13,G
-OL,14,GViel L{rm um Weihnachten...........538
+OL,14,GViel L{rm um Weihnachten...........339
 OL,15,G
 OL,16,GWer wird Million{r?................351
 OL,17,G
