@@ -61,9 +61,9 @@ PN,37703
 SC,0003
 PS,8240
 CT,8,T
-OL,1,D]WppF\]Wp0A\]W0  \
-OL,2,D]W=vF\]Wj A\]Wu0 \
-OL,3,D]W  F\]W  A\]W   \
+OL,1,D]WppF\]Wp0A\]W0  \D]FKI-Kartenlegen
+OL,2,D]W=vF\]Wj A\]Wu0 \D]Fvon Manuel....426
+OL,3,D]W  F\]W  A\]W   \T####################
 OL,4,CDer Blaulicht Report               3/4
 OL,5,G                       Fr 25.12.C05:45
 OL,6,G                                C
@@ -90,9 +90,9 @@ PN,37704
 SC,0004
 PS,8240
 CT,8,T
-OL,1,D]WppF\]Wp0A\]W0  \
-OL,2,D]W=vF\]Wj A\]Wu0 \
-OL,3,D]W  F\]W  A\]W   \
+OL,1,D]WppF\]Wp0A\]W0  \D]FKI-Kartenlegen
+OL,2,D]W=vF\]Wj A\]Wu0 \D]Fvon Manuel....426
+OL,3,D]W  F\]W  A\]W   \T####################
 OL,4,CDer Blaulicht Report               4/4
 OL,5,G                       Fr 25.12.C05:55
 OL,6,G                                C
