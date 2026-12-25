@@ -1,109 +1,27 @@
 DE,RTL Television
-PN,67101
+PN,67100
 SC,0000
 PS,8240
-CT,8,T
 OL,1,D]WppF\]Wp0A\]W0  \        S/////////o5
 OL,2,D]W=vF\]Wj A\]Wu0 \        C  SMS CHAT \
 OL,3,D]W  F\]W  A\]W   \        S|||||||||~5
 OL,4,G
 OL,5,A]CT]RKCE CHAT >692     ONLINE-CHAT >698
 OL,6,GACHAT-SEITEN: Wo ist was los?
-OL,7,GC672 Young+Fun    W///////
+OL,7,GC672 Young+Fun    W/////
 OL,8,GG673 Einsteiger   W/
 OL,9,GC674 Fankurve     W/
-OL,10,GG675 Flirt 1      W//
+OL,10,GG675 Flirt 1      W/
 OL,11,GC676 Flirt 2      W/
 OL,12,GG677 Freunde      W/
 OL,13,GC678 Dating 1     W////
-OL,14,GG679 Dating 2     W/
+OL,14,GG679 Dating 2     W//
 OL,15,GC680 Auf Achse    W/
-OL,16,GG681 Oldies 1     W//
+OL,16,GG681 Oldies 1     W///
 OL,17,GC682 Oldies 2     W//
 OL,18,GG683 Gay Club 1   S///////////////////
-OL,19,GC684 Gay Club 2   W/////
-OL,20,GG685 Aktuell      W///
-OL,21,GC686 VideoTausch  W/
-OL,22,G
-OL,23,A]CSo gehts 670C]A1:1 691A]CFotos 689
-PN,67102
-SC,0000
-PS,8240
-CT,8,T
-OL,1,D]WppF\]Wp0A\]W0  \        S/////////o5
-OL,2,D]W=vF\]Wj A\]Wu0 \        C  SMS CHAT \
-OL,3,D]W  F\]W  A\]W   \        S|||||||||~5
-OL,4,G
-OL,5,A]CT]RKCE CHAT >692     ONLINE-CHAT >698
-OL,6,GACHAT-SEITEN: Wo ist was los?
-OL,7,GC672 Young+Fun    W///////
-OL,8,GG673 Einsteiger   W/
-OL,9,GC674 Fankurve     W/
-OL,10,GG675 Flirt 1      W//
-OL,11,GC676 Flirt 2      W/
-OL,12,GG677 Freunde      W/
-OL,13,GC678 Dating 1     W////
-OL,14,GG679 Dating 2     W/
-OL,15,GC680 Auf Achse    W/
-OL,16,GG681 Oldies 1     W//
-OL,17,GC682 Oldies 2     W/
-OL,18,GG683 Gay Club 1   S///////////////////
-OL,19,GC684 Gay Club 2   W/////
-OL,20,GG685 Aktuell      W///
-OL,21,GC686 VideoTausch  W/
-OL,22,G
-OL,23,A]CSo gehts 670C]A1:1 691A]CFotos 689
-PN,67103
-SC,0000
-PS,8240
-CT,8,T
-OL,1,D]WppF\]Wp0A\]W0  \        S/////////o5
-OL,2,D]W=vF\]Wj A\]Wu0 \        C  SMS CHAT \
-OL,3,D]W  F\]W  A\]W   \        S|||||||||~5
-OL,4,G
-OL,5,A]CT]RKCE CHAT >692     ONLINE-CHAT >698
-OL,6,GACHAT-SEITEN: Wo ist was los?
-OL,7,GC672 Young+Fun    W///////
-OL,8,GG673 Einsteiger   W/
-OL,9,GC674 Fankurve     W/
-OL,10,GG675 Flirt 1      W//
-OL,11,GC676 Flirt 2      W/
-OL,12,GG677 Freunde      W/
-OL,13,GC678 Dating 1     W////
-OL,14,GG679 Dating 2     W/
-OL,15,GC680 Auf Achse    W/
-OL,16,GG681 Oldies 1     W//
-OL,17,GC682 Oldies 2     W/
-OL,18,GG683 Gay Club 1   S///////////////////
-OL,19,GC684 Gay Club 2   W//////
-OL,20,GG685 Aktuell      W///
-OL,21,GC686 VideoTausch  W/
-OL,22,G
-OL,23,A]CSo gehts 670C]A1:1 691A]CFotos 689
-PN,67104
-SC,0000
-PS,8240
-CT,8,T
-OL,1,D]WppF\]Wp0A\]W0  \        S/////////o5
-OL,2,D]W=vF\]Wj A\]Wu0 \        C  SMS CHAT \
-OL,3,D]W  F\]W  A\]W   \        S|||||||||~5
-OL,4,G
-OL,5,A]CT]RKCE CHAT >692     ONLINE-CHAT >698
-OL,6,GACHAT-SEITEN: Wo ist was los?
-OL,7,GC672 Young+Fun    W//////
-OL,8,GG673 Einsteiger   W/
-OL,9,GC674 Fankurve     W/
-OL,10,GG675 Flirt 1      W//
-OL,11,GC676 Flirt 2      W/
-OL,12,GG677 Freunde      W/
-OL,13,GC678 Dating 1     W////
-OL,14,GG679 Dating 2     W/
-OL,15,GC680 Auf Achse    W/
-OL,16,GG681 Oldies 1     W//
-OL,17,GC682 Oldies 2     W//
-OL,18,GG683 Gay Club 1   S///////////////////
-OL,19,GC684 Gay Club 2   W/////
-OL,20,GG685 Aktuell      W///
+OL,19,GC684 Gay Club 2   W////
+OL,20,GG685 Aktuell      W/
 OL,21,GC686 VideoTausch  W/
 OL,22,G
 OL,23,A]CSo gehts 670C]A1:1 691A]CFotos 689
