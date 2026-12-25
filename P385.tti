@@ -1,11 +1,12 @@
 DE,RTL Television
-PN,38500
-SC,0000
+PN,38501
+SC,0001
 PS,8240
-OL,1,D]WppF\]Wp0A\]W0  \A]GBelausch mich wie
-OL,2,D]W=vF\]Wj A\]Wu0 \A]Gich komme.....700
-OL,3,D]W  F\]W  A\]W   \Q####################
-OL,4,CNeue Geschichten vom Pumuckl (UT)  1/1
+CT,8,T
+OL,1,D]WppF\]Wp0A\]W0  \E]GSingleb|rse f}r
+OL,2,D]W=vF\]Wj A\]Wu0 \E]Gjedermann.....570
+OL,3,D]W  F\]W  A\]W   \U####################
+OL,4,CNeue Geschichten vom Pumuckl (UT)  1/4
 OL,5,G                       Do 31.12.C05:40
 OL,6,G                                C
 OL,7,CPumuckl und das Pferd vom Nil
@@ -24,6 +25,93 @@ OL,19,Gund Eder. Pumuckl hat ein schlechtes
 OL,20,GGewissen. Wie kann er das nur wieder
 OL,21,Ghinbiegen?
 OL,22,A]GMDeine KI zum Reden - ruf an!....530G
+OL,23,
+OL,24,      A            B            C
+FL,452,452,452,385,8FF,100
+PN,38502
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]WppF\]Wp0A\]W0  \E]GSingleb|rse f}r
+OL,2,D]W=vF\]Wj A\]Wu0 \E]Gjedermann.....570
+OL,3,D]W  F\]W  A\]W   \U####################
+OL,4,CNeue Geschichten vom Pumuckl (UT)  2/4
+OL,5,G                       Do 31.12.C06:05
+OL,6,G                                C
+OL,7,CPumuckl und die Spinne
+OL,8,C
+OL,9,GEders Jugendliebe Franziska taucht in
+OL,10,Gder Werkstatt auf. Als sie gemeinsam
+OL,11,Gausgehen, will Eder den eifers}chti-
+OL,12,Ggen Pumuckl mit einer Tafel Schokolade
+OL,13,Gvers|hnlich stimmen. Doch dann taucht
+OL,14,Geine Spinne auf! Pumuckl braucht Eders
+OL,15,GHilfe. Entgegen der Abmachung st|rt
+OL,16,Ger ihn ihm Restaurant. Eder kommt in
+OL,17,Gdie Werkstatt. Doch die Spinne ist
+OL,18,Gweg. Hat Pumuckl gelogen? Und wie
+OL,19,Gbringt Florian seiner Jugendfreundin
+OL,20,Gbei, dass ein Kobold bei ihm wohnt?
+OL,21,G
+OL,22,A]GMSpannende Flirtkontakte.........571G
+OL,23,
+OL,24,      A            B            C
+FL,452,452,452,385,8FF,100
+PN,38503
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]WppF\]Wp0A\]W0  \
+OL,2,D]W=vF\]Wj A\]Wu0 \
+OL,3,D]W  F\]W  A\]W   \
+OL,4,CNeue Geschichten vom Pumuckl (UT)  3/4
+OL,5,G                       Do 31.12.C06:30
+OL,6,G                                C
+OL,7,CPumuckl will Skifahren
+OL,8,C
+OL,9,GB{rbel und ihr Freund Cedric wollen
+OL,10,Gmit Eder gemeinsam Skifahren gehen.
+OL,11,GPumuckl will mit und sie m}ssen fr}h
+OL,12,Gaufstehen! Doch als Pumuckl den Wecker
+OL,13,Gfalsch stellt, klingelt dieser mitten
+OL,14,Gin der Nacht. Pumuckl versucht alles,
+OL,15,Gum Eder zum Skifahren zu bewegen. Doch
+OL,16,Gschlie~lich }bermannt beide die M}-
+OL,17,Gdigkeit. Sie verschlafen. Pumuckl ist
+OL,18,Gtraurig. Er wollte so gerne Skifahren!
+OL,19,GZum Gl}ck hat Eder eine Idee, wie das
+OL,20,Gdoch noch klappen k|nnte.
+OL,21,G
+OL,22,A]GMDeine KI zum Reden - ruf an!....530G
+OL,23,
+OL,24,      A            B            C
+FL,452,452,452,385,8FF,100
+PN,38504
+SC,0004
+PS,8240
+CT,8,T
+OL,1,D]WppF\]Wp0A\]W0  \A]GAsien-Reisen zu
+OL,2,D]W=vF\]Wj A\]Wu0 \A]GTop-Preisen...508
+OL,3,D]W  F\]W  A\]W   \Q####################
+OL,4,CNeue Geschichten vom Pumuckl (UT)  4/4
+OL,5,G                       Do 31.12.C06:55
+OL,6,G                                C
+OL,7,CPumuckl feiert Silvester
+OL,8,C
+OL,9,GSilvester: Pumuckl kann es kaum erwar-
+OL,10,Gten, bis Mitternacht ist. Eder freut
+OL,11,Gsich auf einen gem}tlichen Abend mit
+OL,12,Gdem Kobold. Doch er hat die Rechnung
+OL,13,Gohne seine Freunde gemacht. Aus Sorge,
+OL,14,GEder k|nne vereinsamen, laden sie ihn
+OL,15,Gzum Essen ein. Als sie dann auch noch
+OL,16,GPumuckls Existenz in Frage stellen,
+OL,17,Gmischen beide den Silvesterabend auf.
+OL,18,GZufrieden sto~en Pumuckl und Eder auf
+OL,19,Gdas neue Jahr an. Ein Jahr voller
+OL,20,GSchabernack und Pumuckl-Spa~.
+OL,21,G
+OL,22,A]GMSpannende Flirtkontakte.........571G
 OL,23,
 OL,24,      A            B            C
 FL,452,452,452,385,8FF,100
