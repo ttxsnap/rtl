@@ -1,6 +1,6 @@
 DE,RTL Television
 PN,70201
-SC,0001
+SC,0000
 PS,8240
 CT,8,T
 OL,1,*1,99EUR/Min.              - alle Netze-
@@ -29,6 +29,35 @@ OL,23,              W-%,%-%-%,%   * * * * -%-%
 OL,24,    Bvor         CFun       FVIP-News
 FL,702,703,800,150,8FF,100
 PN,70202
+SC,0001
+PS,8240
+CT,8,T
+OL,1,*1,99EUR/Min.              - alle Netze-
+OL,2,Qg,h3 `p#o~7`0 x}$  $4( t0&
+OL,3,Q" 8%` h b}||9k} (`0*a j
+OL,4,Q5 01 4 p|~wv  5h"0`'
+OL,5,Q5 9 h  j7?o?g~w    `h0#`"{
+OL,6,Q7!0$ 0` *}z/?5  * b %(`dp
+OL,7,Q5h h, (  + `p "! h "b"!4mp *
+OL,8,MVom Handy w{hleC36000Gf}r nur 1,49/Min
+OL,9,
+OL,10,AMal wieder Lust auf ne geile Nummer?
+OL,11,AIch hab meine Finger schon im Schritt!*
+OL,12,              Q75w57575w1`p n"{ n"{ 7575
+OL,13,              Q-%,%-%-%,%   *(. *(. -%-%
+OL,14,
+OL,15,CTriebhafte Luder stehen auf OV und AV
+OL,16,CTrau Dich! Nimm Sie hart ran         *
+OL,17,              S75w57575w1`p njp njp 7575
+OL,18,              S-%,%-%-%,%   **. **. -%-%
+OL,19,                  H  Awww.wixs.tv
+OL,20, Nymphomane Frauen ab 50 zu allem bereit
+OL,21, "Ich treib es wild mit Dir am Telefon"*
+OL,22,              W75w57575w1`p n"{0n"{07575
+OL,23,              W-%,%-%-%,%   * * * * -%-%
+OL,24,    Bvor         CFun       FVIP-News
+FL,702,703,800,150,8FF,100
+PN,70203
 SC,0002
 PS,8240
 CT,8,T
