@@ -1,55 +1,27 @@
 DE,RTL Television
-PN,78401
-SC,0001
+PN,78400
+SC,0000
 PS,8240
-CT,8,T
-OL,1,
-OL,2,SZ~?/o /// +wb?!
-OL,3,SZuppp0 pp     "o'  VH `~
-OL,4,SZ"###k ##     `~t  VH  5j 4j0`
-OL,5,SZ}|~? ||| xwb}0VH  0j 5j5j
-OL,6,SZppp0 ppp ppp0`ppp ppp p0  VHopuzpqzuz
-OL,7,SZ7kj 57k*o/j#55  VH +////////
-OL,8,SZ5jj 55j j j 55
-OL,9,SZuzj 5uz j jp55A]GDirekt vom
-OL,10,SZ7#!j 51 j j/55A]G  Handy
-OL,11,SZ/%  "/,/!/%+/ */ */ /%///C
-OL,12,
-OL,13, Du kannst keine 09005 w{hlen?
-OL,14, M|chtest auch von unterwegs entspannen?
-OL,15,
-OL,16,F]
-OL,17,A]@MW{hle exklusiv vom Handy:
-OL,18,
-OL,19,A]S ,l(,4<,h,4<l
-OL,20,A]S 7#j#!#k"#5#kGF}r nur 1,99E/Minute
-OL,21,A] S##"#!##"#!##@
-OL,22,F]
-OL,23,
-PN,78402
-SC,0002
-PS,8240
-CT,8,T
-OL,1,W                       8&0 js 5
-OL,2,Wh4 |`<,th<,th<l0    `p,)&)!*gso? i
-OL,3,Wjupjupjup?j5   `~t% dotp~! "4
-OL,4,Wj5 j5 j5+tj5`? `~/o} j}s3!`(!)
-OL,5,W"!p3"q0cr1 s2## `~7|/};t}|||}|0
-OL,6,W j5/j5j5j5/   ~/*5,"}{w||so0
-OL,7,W j5pj5j?uh7q  j|p.?17($(v;|
-OL,8,W "-'"-'*%/"-'  +}tn}{tx?fvo
-OL,9,W  4hh,4<lh,04h  "#ss;o6o}scs|n}v;/
-OL,10,W  =nj,55jj 5j5   z56}s/-+/o
-OL,11,W  %** %%**,!*%  z}k:?     "+o
-OL,12,W  b{b{jsj{j{   `?{w;o}k!        #
-OL,13,  W*,*,(.(.(. G
-OL,14,A DU M\CHTEST DICH ]BERALL
-OL,15,A ZWISCHENDURCH ENTSPANNEN?
-OL,16,A VIELLEICHT IN DER MITTAGSPAUSE AUF
-OL,17,A TOILETTE LAUSCHEN ODER MITST\HNEN?
-OL,18,A EGAL WAS DICH GEIL MACHT...GW[HLE
-OL,19,
-OL,20,W         ##5##57#!7#57#5
-OL,21,W         7#!7#!##5##5##5
-OL,22,W         -,$-,$,,%,,%,,%
-OL,23,  1,99EURO/Min. NUR VOM HANDY M\GLICH
+OL,1,UZ                     h75 *t
+OL,2,UZ                    `to5 "%
+OL,3,UZ                   `?#j4#% "%
+OL,4,UZ                   j h/t$ `
+OL,5,UZ                  `//0zp$zu!
+OL,6,UZ                  ju|| /5
+OL,7,G                UZ` o'`5!"?5
+OL,8,G  DIESER DIENST UZj  oup~5x>/o="%
+OL,9,G  STEHT IHNEN   UZj   o?!x$h$
+OL,10,G  ABE22:00 UHR  UZj   "a/q~?!
+OL,11,G  WIEDER ZUR    UZ  v0 *%
+OL,12,G  VERF]GUNG!    UZ *;t *'
+OL,13,G                UZ  *o}p*wpppp
+OL,14,UZ               UZ   +}?#/o;5
+OL,15,UZ                     "ow}|1 *t;4
+OL,16,UZ                      "o?y5   *}0
+OL,17,UZ                       *{5     *5
+OL,18,UZ                       j5     (0
+OL,19,UZ                      h%     (1
+OL,20,UZ                      ?       %
+OL,21,UZ                     j        4
+OL,22,UZ                     ~5
+OL,23,UZ                     !

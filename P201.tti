@@ -1,11 +1,12 @@
 DE,RTL Television
-PN,20100
-SC,0000
+PN,20101
+SC,0001
 PS,8240
+CT,8,T
 OL,1,D]WppF\]Wp0A\]W0  \A]GZahnersatz: Bis
 OL,2,D]W=vF\]Wj A\]Wu0 \A]Gzu 70% sparen.443
 OL,3,D]W  F\]W  A\]W   \Q####################
-OL,4,CNFL LIVE                           1/1
+OL,4,CNFL LIVE                           1/3
 OL,5,G                       So 27.12.C19:00
 OL,6,G                                C
 OL,7,CWEEK 16: Carolina Panthers at
@@ -24,6 +25,64 @@ OL,19,Gund Leidenschaft pr{sentiert das On-
 OL,20,GAir-Team die gr|~te Sportliga der
 OL,21,GWelt.
 OL,22,G]DMSorgen?Wir helfen Dir am Telefon!530
+OL,23,
+OL,24,      Azur}ck               Bvor
+FL,200,202,201,201,8FF,100
+PN,20102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]WppF\]Wp0A\]W0  \A]GNeu! Privater
+OL,2,D]W=vF\]Wj A\]Wu0 \A]GBoytreff....667
+OL,3,D]W  F\]W  A\]W   \Q####################
+OL,4,CNFL LIVE                           2/3
+OL,5,G                       So 27.12.C22:25
+OL,6,G                                C
+OL,7,CWEEK 16: San Francisco 49ers at Kansas
+OL,8,CCity Chiefs
+OL,9,GDas Herz der NFL schl{gt bei RTL und
+OL,10,GNITRO. Jeden Sonntag steht die Prime-
+OL,11,Gtime mit mindestens zwei Live-Spielen
+OL,12,Gder Regular Season ganz im Zeichen von
+OL,13,GAmerican Football. Inklusive aller
+OL,14,GNight Games k|nnen Fans die komplette
+OL,15,GNFL Game Week live bei RTL erleben.
+OL,16,GJeweils zwischen September und Februar
+OL,17,Gd}rfen sich Fans auf }ber 200 Live-
+OL,18,G]bertragungen freuen. Mit Expertise
+OL,19,Gund Leidenschaft pr{sentiert das On-
+OL,20,GAir-Team die gr|~te Sportliga der
+OL,21,GWelt.
+OL,22,A]GMSofortdates via Telefon -live-..571G
+OL,23,
+OL,24,      Azur}ck               Bvor
+FL,200,202,201,201,8FF,100
+PN,20103
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]WppF\]Wp0A\]W0  \A]GZahnersatz: Bis
+OL,2,D]W=vF\]Wj A\]Wu0 \A]Gzu 70% sparen.443
+OL,3,D]W  F\]W  A\]W   \Q####################
+OL,4,CNFL LIVE                           3/3
+OL,5,G                       Mo 28.12.C02:00
+OL,6,G                                C
+OL,7,CWEEK 16: Sunday Night:
+OL,8,CJacksonville Jaguars at Dallas Cowboys
+OL,9,GDie NFL liefert mit Sunday Night Foot-
+OL,10,Gball Woche f}r Woche ein echtes High-
+OL,11,Glight unter Flutlicht. RTL und Sky
+OL,12,GSport sind das Zuhause der NFL in
+OL,13,GDeutschland und bringen die Night
+OL,14,GGames direkt zu den Fans. Hier treffen
+OL,15,Gambitionierte Teams aufeinander. Es
+OL,16,Ggeht um wichtige Siege und starke Auf-
+OL,17,Gtritte auf gro~er B}hne. Die Anset-
+OL,18,Gzungen bieten regelm{~ig intensive
+OL,19,Gund packende Begegnungen, in denen je-
+OL,20,Gder Spielzug den Unterschied machen
+OL,21,Gkann.
+OL,22,D]GM  Livegespr{che mit Singles   570  G
 OL,23,
 OL,24,      Azur}ck               Bvor
 FL,200,202,201,201,8FF,100
