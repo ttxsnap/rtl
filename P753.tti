@@ -1,27 +1,55 @@
 DE,RTL Television
-PN,75300
-SC,0000
+PN,75301
+SC,0001
 PS,8240
-OL,1,UZ                     h75 *t
-OL,2,UZ                    `to5 "%
-OL,3,UZ                   `?#j4#% "%
-OL,4,UZ                   j h/t$ `
-OL,5,UZ                  `//0zp$zu!
-OL,6,UZ                  ju|| /5
-OL,7,G                UZ` o'`5!"?5
-OL,8,G  DIESER DIENST UZj  oup~5x>/o="%
-OL,9,G  STEHT IHNEN   UZj   o?!x$h$
-OL,10,G  ABE22:00 UHR  UZj   "a/q~?!
-OL,11,G  WIEDER ZUR    UZ  v0 *%
-OL,12,G  VERF]GUNG!    UZ *;t *'
-OL,13,G                UZ  *o}p*wpppp
-OL,14,UZ               UZ   +}?#/o;5
-OL,15,UZ                     "ow}|1 *t;4
-OL,16,UZ                      "o?y5   *}0
-OL,17,UZ                       *{5     *5
-OL,18,UZ                       j5     (0
-OL,19,UZ                      h%     (1
-OL,20,UZ                      ?       %
-OL,21,UZ                     j        4
-OL,22,UZ                     ~5
-OL,23,UZ                     !
+CT,8,T
+OL,1,          Q `>o}80 ]@Die Seite der
+OL,2,Q          6|uk{4 ]@speziellen Gel}ste!
+OL,3,Q         jjo?2>!
+OL,4,Q         jj5%   GOV-Verw|hnprogramm
+OL,5,Q         z"ex%7    Gbis du kommst!
+OL,6,Q         e08<>p`   GF}r nur 99ct!
+OL,7,Q        h5oj}0 G]@ 09005- 82 09 67
+OL,8,Q        j~j}
+OL,9,Q        jjj4CBei mir flie~t der
+OL,10,Q        "j5o5CSekt in Str|men
+OL,11,Q        `oj}i?5 ]@ 09005- 82 09 68
+OL,12,Q        ~ '0o?*e5
+OL,13,Q      `&j  5   p6#5GVulg{re Frauen -
+OL,14,Q     8! j  5 `&h! 5GVulg{rer Po-SEX
+OL,15,Q   `&   6 `%x! j `%G]@ 09005- 82 09 72
+OL,16,Q   ~t   5 j"5  j j
+OL,17,Q  j}0`% zj}t0j j CDiese Frauen nehmen
+OL,18,Q  j5?  5~ j Cdie Z}gel in die
+OL,19,Q ~k55 h%5 j C Hand. Bizarre
+OL,20,Qjj}! j(2o} j4CAbenteuer!
+OL,21,Qj%n% x*0o|r;! *0]@09005- 82 09 73
+OL,22,Q  "/q8.#d% #/p|``+%
+OL,23,                1,99E/Min.    -w-
+PN,75302
+SC,0002
+PS,8240
+CT,8,T
+OL,1,W ~//*%th?//j5 h?/%~//
+OL,2,W +/}j5kj5/}j5 j?/ +/}
+OL,3,W //'*%/ /"//'*//"//%//'
+OL,4,UzQUwo?!j###########################
+OL,5,UQUv?  jFBin sch}chtern,aber sehrUj
+OL,6,UQUo?(d jFlieb. Meldest Du Dich?  Uj
+OL,7,UQU k'   ijC       09005- 82 09 74  Uj
+OL,8,UQU `    jj,,,,,,,,,,,,,,,,,,,,,,,,,,n
+OL,9,UQUx}pp8!jGMinirock + High-Heels!  Uj
+OL,10,UQUu  jGUnd auf was stehst Du? U j
+OL,11,UQU}0jC       09005- 82 09 75  Uj
+OL,12,U4 ??j,,,,,,,,,,,,,,,,,,,,,,,,,,n
+OL,13,U+0+}?'xjFFlirten bis der ArztU    j
+OL,14,U ouh0## zjFkommt! Bin 22 + sehr s}~Uj
+OL,15,U`6o4}0 jjFblond + offen f}r Neues!Uj
+OL,16,U%":} jC       09005- 82 09 76  Uj
+OL,17,UQU}*hj,,,,,,,,,,,,,,,,,,,,,,,,,,n
+OL,18,UQUo4"jGNichts f}r dich dabei?  Uj
+OL,19,U}t *?  jGHier findest du nette  U j
+OL,20,U0!  jGSingles auf PartnersucheUj
+OL,21,U+}   jC       09005- 82 09 77  Uj
+OL,22,U           *,,,,,,,,,,,,,,,,,,,,,,,,,,.
+OL,23,                1,99E/Min.    -w-
