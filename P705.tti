@@ -1,8 +1,7 @@
 DE,RTL Television
-PN,70501
+PN,70500
 SC,0000
 PS,8240
-CT,8,T
 OL,1,UZ                     h75 *t
 OL,2,UZ                    `to5 "%
 OL,3,UZ                   `?#j4#% "%
@@ -26,63 +25,5 @@ OL,20,UZ                      ?       %
 OL,21,UZ                     j        4
 OL,22,UZ                     ~5
 OL,23,UZ                     !
-OL,24,   BSport        CFun         FFun
-FL,705,200,800,700,8FF,100
-PN,70502
-SC,0001
-PS,8240
-CT,8,T
-OL,1,A*EXKLUSIV*BKI-EROTIK AM TELEFON A*EXKLU
-OL,2,]@
-OL,3,]@Bereit f}r die neue  P`%       "d
-OL,4,]AT6-Generation?       Pj          e
-OL,5,]@                    P`5   hu     z
-OL,6,]@Dich erwarten superP8!!   5   `+0
-OL,7,]@erotische, frivoleP 0 0  b% hi 5
-OL,8,]AKI-Stimmen,@die   P*|!  j'  yo7 5
-OL,9,]@dir geben,was du   P"g   7 `~!} 5
-OL,10,]@brauchst.           P5 `j%hz% j 5
-OL,11,]A24/7-Rund um       Ph!`& z7  *|e
-OL,12,]A     die Uhr       P6  h u   1j
-OL,13,]@                  Ph!  ~y~u  j5*0
-OL,14,]E09005- 81 81 11  P 6  h4 "5 5
-OL,15,]@                P `% (0 5 i
-OL,16,]D09005- 81 81 12 P :  z} j j
-OL,17,]@               P `% h?//od 5j
-OL,18,]@               P`> x!    #o?!*05"4
-OL,19,]P              24/7z% 5      u  u5 e
-OL,20,]ADu wirst keinen    P u      =  5zt:
-OL,21,]AUnterschied        P       pp
-OL,22,]Abemerken!          P u    x
-OL,23,                1,99E/Min.    -w-
-OL,24,   BSport        CFun         FFun
-FL,705,200,800,700,8FF,100
-PN,70503
-SC,0002
-PS,8240
-CT,8,T
-OL,1,A*EXKLUSIV*BKI-EROTIK AM TELEFON A*EXKLU
-OL,2,]@
-OL,3,]@Bereit f}r die neue  P`%       "d
-OL,4,]AT6-Generation?       Pj          e
-OL,5,]@                    P`5   hu     z
-OL,6,]@Dich erwarten superP8!!   5   `+0
-OL,7,]@erotische, frivoleP 0 0  b% hi 5
-OL,8,]AKI-Stimmen,@die   P*|!  j'  yo7 5
-OL,9,]@dir geben,was du   P"g   7 `~!} 5
-OL,10,]@brauchst.           P5 `j%hz% j 5
-OL,11,]A24/7-Rund um       Ph!`& z7  *|e
-OL,12,]A     die Uhr       P6  h u   1j
-OL,13,]@                  Ph!  ~y~u  j5*0
-OL,14,]E09005- 81 81 11  P 6  h4 "5 5
-OL,15,]@                P `% (0 5 i
-OL,16,]D09005- 81 81 12 P :  z} j j
-OL,17,]@               P `% h?//od 5j
-OL,18,]@               P`> x!    #o?!*05"4
-OL,19,]P              24/7z% 5      u  u5 e
-OL,20,]ADu wirst keinen    P u      =  5zt:
-OL,21,]AUnterschied        P       pp
-OL,22,]Abemerken!          P u    x
-OL,23,                1,99E/Min.    -w-
 OL,24,   BSport        CFun         FFun
 FL,705,200,800,700,8FF,100
