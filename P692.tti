@@ -9,51 +9,51 @@ OL,3,D]W  F\]W  A\]W   \       S||||||||||~5
 OL,4,
 OL,5,A]CSMS Chat auch in t}rkisch!
 OL,6,C
-OL,7,G Teletext }zerinden  A*     AQh?#o'+}
-OL,8,G cep telefonunla SMS        Q ju   `
-OL,9,G yaz ve canli chat odasina  Q j}0x
-OL,10,G katilarak yeni insanlarlaG Q Qc?###!
-OL,11,G tanis ve sohbet et!         Q</
-OL,12,C                       A*S`pp|0  A*
-OL,13,G Iste hazirladigimiz     S7sc#k
-OL,14,G chat odasi:G            S5!  j   C A*
-OL,15,C                    A*   S}|||~
-OL,16,C                         S=n,=n
-OL,17,G       693 Flirt         Sw{sw{  A*
-OL,18,C                         Sws{
-OL,19,G                       A*S"###!     A*
-OL,20,C                             A*
-OL,21,D]GMCHAT: KURALLAR - BU KADAR KOLAY >>>
-OL,22,
-OL,23,A]CCHAT    693]A]C         Bilgiler 885
+OL,7,G
+OL,8,G
+OL,9,G    Der t}rkische Chat steht von
+OL,10,G
+OL,11,G     A 01:00 Uhr bis 06:00 Uhr
+OL,12,C
+OL,13,G         nicht zur Verf}gung!
+OL,14,G
+OL,15,C
+OL,16,C
+OL,17,G
+OL,18,C
+OL,19,G
+OL,20,C
+OL,21,
+OL,22,A]CMDeutschsprachiger Chat         >670
+OL,23,
 OL,24,   Azur}ck       Bvor         CFun
 FL,691,693,700,692,8FF,100
 PN,69202
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]WppF\]Wp0A\]W0  \        S/////////o5
-OL,2,D]W=vF\]Wj A\]Wu0 \        C  SMS CHAT \
-OL,3,D]W  F\]W  A\]W   \        S|||||||||~5
+OL,1,D]WppF\]Wp0A\]W0  \       S//////////o5
+OL,2,D]W=vF\]Wj A\]Wu0 \       C  SMS CHAT
+OL,3,D]W  F\]W  A\]W   \       S||||||||||~5
 OL,4,
-OL,5,A]CCHAT: BU KADAR KOLAY!          G2/3C
-OL,6,F
-OL,7,F  SMSini bu numaraya g|nderB901020 G
-OL,8,F  (NEU: 50ct/SMS, tek almanyadan)
-OL,9,F
-OL,10,F 1:CKendine Chat ismi d}s}n (3-8 harf)
-OL,11,F 2:CIlk login icin b|yle bir SMS
-OL,12,F   Cg|nder:FRTL <Chatsayfasi> <ismin>
-OL,13,F   Cmesela:FRTL 693 Ali
-OL,14,F 3:CSMS Sohbete basla: Chat yapmak
-OL,15,F   Cicin mesajini yaz ve 901020'ye
-OL,16,F   Cg|nder. mesela:FSelam millet!
-OL,17,F 4:FBYE!Cg|ndererek chat'ten
-OL,18,F   Ccikiyorsun
-OL,19,F 5:CYeni Chat:FRTL <Chatsayfasi>
-OL,20,F   CIsmin hen}z kayitli!
-OL,21,A
-OL,22,D]GMCHAT: EN COK SORULAN SORULAR    >>>
+OL,5,A]CSMS Chat auch in t}rkisch!
+OL,6,C
+OL,7,G
+OL,8,G
+OL,9,G    Der t}rkische Chat steht von
+OL,10,G
+OL,11,G     A 01:00 Uhr bis 06:00 Uhr
+OL,12,C
+OL,13,G         nicht zur Verf}gung!
+OL,14,G
+OL,15,C
+OL,16,C
+OL,17,G
+OL,18,C
+OL,19,G
+OL,20,C
+OL,21,
+OL,22,A]CMDeutschsprachiger Chat         >670
 OL,23,
 OL,24,   Azur}ck       Bvor         CFun
 FL,691,693,700,692,8FF,100
@@ -61,28 +61,28 @@ PN,69203
 SC,0003
 PS,8240
 CT,8,T
-OL,1,D]WppF\]Wp0A\]W0  \        S/////////o5
-OL,2,D]W=vF\]Wj A\]Wu0 \        C  SMS CHAT \
-OL,3,D]W  F\]W  A\]W   \        S|||||||||~5
+OL,1,D]WppF\]Wp0A\]W0  \       S//////////o5
+OL,2,D]W=vF\]Wj A\]Wu0 \       C  SMS CHAT
+OL,3,D]W  F\]W  A\]W   \       S||||||||||~5
 OL,4,
-OL,5,A]CCHAT: EN COK SORULAN SORULAR   G3/3C
-OL,6,F
-OL,7,ASoru: Ismimi nasil degistirebilirim?
-OL,8,CCevap:Yeni Isminizle tekrar kayitlanin
-OL,9,C\rnek:FRTL 693 Veli
-OL,10,ASoru: Baska sayfalara kayitlanmadan G
-OL,11,Anasil yazabilirim?
-OL,12,CCevap:Mesajin |n}ne sayfayi ve
-OL,13,Carkasina mesajini yazin, |rnek:
-OL,14,F693 Selam ben geldim, nasilsiniz?
-OL,15,ASoru:ANeden ismimin arkasinda bir sayi
-OL,16,Avar?   G
-OL,17,CCevap:CKullanmak istediginiz ismi su an
-OL,18,Cbaskasi kullaniyor, bu nedenle sizin
-OL,19,Cisminizin arkasinda sayi vardir.  G
-OL,20,A
-OL,21, A]GBilgiler                    >>> 885
-OL,22,D]GMCHATODASI                   >>> 693
+OL,5,A]CSMS Chat auch in t}rkisch!
+OL,6,C
+OL,7,G
+OL,8,G
+OL,9,G    Der t}rkische Chat steht von
+OL,10,G
+OL,11,G     A 01:00 Uhr bis 06:00 Uhr
+OL,12,C
+OL,13,G         nicht zur Verf}gung!
+OL,14,G
+OL,15,C
+OL,16,C
+OL,17,G
+OL,18,C
+OL,19,G
+OL,20,C
+OL,21,
+OL,22,A]CMDeutschsprachiger Chat         >670
 OL,23,
 OL,24,   Azur}ck       Bvor         CFun
 FL,691,693,700,692,8FF,100
