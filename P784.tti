@@ -1,5 +1,32 @@
 DE,RTL Television
 PN,78401
+SC,0000
+PS,8240
+CT,8,T
+OL,1,UZ                     h75 *t
+OL,2,UZ                    `to5 "%
+OL,3,UZ                   `?#j4#% "%
+OL,4,UZ                   j h/t$ `
+OL,5,UZ                  `//0zp$zu!
+OL,6,UZ                  ju|| /5
+OL,7,G                UZ` o'`5!"?5
+OL,8,G  DIESER DIENST UZj  oup~5x>/o="%
+OL,9,G  STEHT IHNEN   UZj   o?!x$h$
+OL,10,G  ABE22:00 UHR  UZj   "a/q~?!
+OL,11,G  WIEDER ZUR    UZ  v0 *%
+OL,12,G  VERF]GUNG!    UZ *;t *'
+OL,13,G                UZ  *o}p*wpppp
+OL,14,UZ               UZ   +}?#/o;5
+OL,15,UZ                     "ow}|1 *t;4
+OL,16,UZ                      "o?y5   *}0
+OL,17,UZ                       *{5     *5
+OL,18,UZ                       j5     (0
+OL,19,UZ                      h%     (1
+OL,20,UZ                      ?       %
+OL,21,UZ                     j        4
+OL,22,UZ                     ~5
+OL,23,UZ                     !
+PN,78402
 SC,0001
 PS,8240
 CT,8,T
@@ -26,7 +53,7 @@ OL,20,A]S 7#j#!#k"#5#kGF}r nur 1,99E/Minute
 OL,21,A] S##"#!##"#!##@
 OL,22,F]
 OL,23,
-PN,78402
+PN,78403
 SC,0002
 PS,8240
 CT,8,T
