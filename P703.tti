@@ -1,8 +1,7 @@
 DE,RTL Television
-PN,70301
+PN,70300
 SC,0000
 PS,8240
-CT,8,T
 OL,1,UZ                    h75 *t
 OL,2,UZ                   `to5 "%
 OL,3,UZ                  `?#j4#% "%
@@ -26,34 +25,5 @@ OL,20,UZ                     ?       %
 OL,21,UZ                    j        4
 OL,22,UZ                    ~5
 OL,23,UZ                    !
-OL,24, BSMS-Flirt      CFun         FFun
-FL,703,671,800,700,8FF,100
-PN,70302
-SC,0002
-PS,8240
-CT,8,T
-OL,1,R        h,4t`4<l   <,h 4<l(l,hhh
-OL,2,R        jp05!5up p05 jp5uz j jjj
-OL,3,R          55 5 j   5 j 55j j jjj
-OL,4,R        *,%% %-.   -,* %%* * (((
-OL,5,
-OL,6,C  * VERDORBEN * LIVE * GRATIS-VIDEO *
-OL,7,Q ppppppppppp0pppppppppppp0pppppppppppp0
-OL,8,Q 5GGeile   Q55GVersaute Q55GJe Oller Q5
-OL,9,Q 5GMaus 20+Q55GMilf 40+ Q55GJe DollerQ5
-OL,10,Q 5         Q55          Q55G         Q5
-OL,11,Q 5C  F51   Q55C  F52    Q55C  F53    Q5
-OL,12,Q -,,,,,,,,,,%-,,,,,,,,,,,%-,,,,,,,,,,,%
-OL,13,Q ppppppppppp0pppppppppppp0pppppppppppp0
-OL,14,Q 5GHart vonQ55GOrdin{resQ55GFrisch   Q5
-OL,15,Q 5GHinten  Q55GMundspielQ55GSekt & CoQ5
-OL,16,Q 5         Q55          Q55G         Q5
-OL,17,Q 5C  F54   Q55C  F55    Q55C  F56    Q5
-OL,18,Q -,,,,,,,,,,%-,,,,,,,,,,,%-,,,,,,,,,,,%
-OL,19,Q
-OL,20, R7####################################5
-OL,21, R5     CSENDE z.B.AF52CanA83100      R5
-OL,22, Rupppppppppppppppppppppppppppppppppppp5
-OL,23,C             nur 99ct/SMS
 OL,24, BSMS-Flirt      CFun         FFun
 FL,703,671,800,700,8FF,100
