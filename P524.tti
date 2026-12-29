@@ -10,15 +10,15 @@ OL,4,D]G  Weltweit Reisen    K|lnerstr. 16
 OL,5,D]G  UST:DE-123664007   51379 Leverkusen
 OL,6,A]GNur Flug: www.columbusweltweit.de
 OL,7, ]AMallorcaD147ADom.Rep.D645ABangkokD668
-OL,8, ]AHurghadaD267AKuba    D753AColomboD674
+OL,8, ]AHurghadaD247ARIO     D753AColomboD674
 OL,9, ]ATunesienD229AJamaica D659AMombasaD657
 OL,10, ]AT}rkei  D167AMauritius598AMiami  D567
 OL,11, ]AKanaren D258AMexico  D657APhuketD 695
 OL,12, D]G   Lastminute schnell buchen
 OL,13, ]AT}rkei   Side Crwon     5*AI 2Wo D689
 OL,14, ]ATunesien Eden Jasmine   4*AI 2Wo D579
-OL,15, ]AHurghada Makadi Palace  5*AI 2WoD 748
-OL,16,D]GT}rkei   Orange Resort  5*AI 2Wo  685
+OL,15, ]AHurghada Makadi Palace  5*AI 2WoD 848
+OL,16,D]GT}rkei   Orange Resort  5*AI 2Wo  785
 OL,17, ]AT}rkei    Aska Beach     4*AI 2Wo 598
 OL,18, ]ATunesien  Medina Belisir 4*AI 2Wo 584
 OL,19, ]AHurghada  Swiss Inn      4+AI 2Wo 794
@@ -52,7 +52,7 @@ OL,17,D]GBulgarien Gladiola Resor 4*AI 2W  584
 OL,18, ]DKreta     Aqua Sun Vill. 4*AI 2W  757
 OL,19,G]DRhodos    Marianna Beach 4*AI 2W  825
 OL,20, ]DFuerteven SBH Costa Calm 4*AI 2W  942
-OL,21,G]DG.Canaria Club Lucana    4*AI 2W  984
+OL,21,G]DG.Canaria Club Lucana    4*AI 2W 1245
 OL,22,D]GMallorca  Allsun Paguera 4*AI 1W  874
 OL,23,A]GColumbus Weltweit: Tel 02171 743221
 OL,24,      CWetter             FWerbung
@@ -65,24 +65,24 @@ OL,1, Wichtige Reise-Infos auf RTL S.549I-w-
 OL,2,D]S<,4pph 0``pphp00` p0G]D  Tel.
 OL,3,D]Sup0uzj0uzjjjjp5uzby$G]D 02171-743221
 OL,4,D]G  Weltweit Reisen
-OL,5, ]AHWinter 2026/27 Langzeiturlaub buchen
-OL,6,A]GT}rkei     Kleopatra Htl 4*AI 4W  754
+OL,5, ]AHWinter 2027 Langzeiturlaub buchen
+OL,6,A]GT}rkei     Kleopatra Htl 4*AI 4W  854
 OL,7,A]GT}rkei     Side Crown    5*AI 4W 1158
-OL,8,A]GT}rkei     Seher Kumk|y  5*AI 4W 1098
-OL,9,A]GTunesien   Riadh Palms   4*AI 4W  795
-OL,10,A]GDjerba     Djerba Resort 4*AI 4W  755
-OL,11,A]GHurghada   Grand Resort  4+AI 4W 1248
-OL,12,A]GHurghada   Grand Makadi  5*AI 4W 1392
-OL,13, ]ATeneriffa  Blue Sea Htl. 4*AI 4W 1674
+OL,8,A]GT}rkei     Seher Kumk|y  5*AI 4W 1298
+OL,9,A]GTunesien   Riadh Palms   4*AI 4W  895
+OL,10,A]GDjerba     Djerba Resort 4*AI 4W  855
+OL,11,A]GHurghada   Grand Resort  4+AI 4W 1348
+OL,12,A]GHurghada   Grand Makadi  5*AI 4W 1692
+OL,13, ]ATeneriffa  Blue Sea Htl. 4*AI 4W 1774
 OL,14, ]AG.Canaria  Buenaventura  4*AI 3W 1785
-OL,15, ]AFuerteven  Royal Suite   3*AI 3W 1394
+OL,15, ]AFuerteven  Royal Suite   3*AI 3W 1594
 OL,16,D]GThailand   Pattaya Garden3*]F 4W 1125
-OL,17, ]DPhuket     Best Western  3*]F 4W 1288
+OL,17, ]DPhuket     Best Western  3*]F 4W 1588
 OL,18, ]DKoh Samui  Mai Samui     4*]F 4W 1674
-OL,19, ]DKhao Lak   Palm Beach    4*]F 4W 1398
+OL,19, ]DKhao Lak   Palm Beach    4*]F 4W 1698
 OL,20, ]DDom.Rep    Viva Wyndham  4*AI 2W 1689
 OL,21, ]DDom.Rep.   Arena Blanca  4*AI 2W 1697
-OL,22, ]DKenia      Kenya Bay     4*HP 4W 1254
+OL,22, ]DKenia      Kenya Bay     4*HP 4W 1454
 OL,23,A]G Columbus Weltweit:Tel. 02171 743221
 OL,24,      CWetter             FWerbung
 FL,524,524,180,891,8FF,100
