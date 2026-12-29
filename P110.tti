@@ -11,13 +11,13 @@ OL,5,G
 OL,6,CNEWS    > 112Q,,,,,,,,,,,,,,,,,,,,,,,,
 OL,7,GUN-Sicherheitsrat: Kuba-Sitzung....120
 OL,8,GOtte:Bundeswehr-Tempo zu langsam...121
-OL,9,GLeverkusen: Noch sechs Vermisste...122
+OL,9,GErmittlungen nach Hauseinsturz.....122
 OL,10,GSPD: Keine geheime Kanzlerwahl?....123
 OL,11,GAlle Schlagzeilen..............112/113
 OL,12,GDie aktuellen Lotto-Zahlen.........144
 OL,13,CV.I.P   > 150Q,,,,,,,,,,,,,,,,,,,,,,,,
 OL,14,GRonaldo: Fast 1.000 Tore...........151
-OL,15,GKaufmann will zu "Let's Dance".....156
+OL,15,G...................................156
 OL,16,CWETTER  > 180Q,,,,,,,,,,,,,,,,,,,,,,,,
 OL,17,GWolken & Regen bestimmen das Bild..181
 OL,18,GKalt und wechselhaft ins neue Jahr.183
@@ -40,13 +40,13 @@ OL,5,G
 OL,6,CNEWS    > 112Q,,,,,,,,,,,,,,,,,,,,,,,,
 OL,7,GUN-Sicherheitsrat: Kuba-Sitzung....120
 OL,8,GOtte:Bundeswehr-Tempo zu langsam...121
-OL,9,GLeverkusen: Noch sechs Vermisste...122
+OL,9,GErmittlungen nach Hauseinsturz.....122
 OL,10,GSPD: Keine geheime Kanzlerwahl?....123
 OL,11,GAlle Schlagzeilen..............112/113
 OL,12,GDie aktuellen Lotto-Zahlen.........144
 OL,13,CV.I.P   > 150Q,,,,,,,,,,,,,,,,,,,,,,,,
 OL,14,GRonaldo: Fast 1.000 Tore...........151
-OL,15,GKaufmann will zu "Let's Dance".....156
+OL,15,G...................................156
 OL,16,CWETTER  > 180Q,,,,,,,,,,,,,,,,,,,,,,,,
 OL,17,GWolken & Regen bestimmen das Bild..181
 OL,18,GKalt und wechselhaft ins neue Jahr.183
@@ -58,6 +58,35 @@ OL,23,
 OL,24,ASchlagzeilen   Bvor   CWetter    FSport
 FL,112,112,180,200,8FF,100
 PN,11003
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]WppF\]Wp0A\]W0  \E]GH}bsche Single
+OL,2,D]W=vF\]Wj A\]Wu0 \E]GFrauen ab 20 J.470
+OL,3,D]W  F\]W  A\]W   \U####################
+OL,4,GAKTUELL
+OL,5,G
+OL,6,CNEWS    > 112Q,,,,,,,,,,,,,,,,,,,,,,,,
+OL,7,GUN-Sicherheitsrat: Kuba-Sitzung....120
+OL,8,GOtte:Bundeswehr-Tempo zu langsam...121
+OL,9,GErmittlungen nach Hauseinsturz.....122
+OL,10,GSPD: Keine geheime Kanzlerwahl?....123
+OL,11,GAlle Schlagzeilen..............112/113
+OL,12,GDie aktuellen Lotto-Zahlen.........144
+OL,13,G...................................126
+OL,14,GKassen{rzte:Termin-"Verknappung"...127
+OL,15,G
+OL,16,GBiontech-Gr}nder gehen neue Wege...128
+OL,17,GWohnungskauf g}nstiger.............129
+OL,18,GMindestlohn steigt zum 1. Januar...130
+OL,19,GTeure Umweltsch{den f}r 2026.......131
+OL,20,CWeitere Meldungen..................113
+OL,21,
+OL,22,G]DMSorgen? Deine KI zum Reden......530
+OL,23,
+OL,24,Azur}ck     Bvor     CProgramm    FSport
+FL,112,112,180,200,8FF,100
+PN,11004
 SC,0003
 PS,8240
 CT,8,T
@@ -69,13 +98,13 @@ OL,5,G
 OL,6,CNEWS    > 112Q,,,,,,,,,,,,,,,,,,,,,,,,
 OL,7,GUN-Sicherheitsrat: Kuba-Sitzung....120
 OL,8,GOtte:Bundeswehr-Tempo zu langsam...121
-OL,9,GLeverkusen: Noch sechs Vermisste...122
+OL,9,GErmittlungen nach Hauseinsturz.....122
 OL,10,GSPD: Keine geheime Kanzlerwahl?....123
 OL,11,GAlle Schlagzeilen..............112/113
 OL,12,GDie aktuellen Lotto-Zahlen.........144
 OL,13,CV.I.P   > 150Q,,,,,,,,,,,,,,,,,,,,,,,,
 OL,14,GRonaldo: Fast 1.000 Tore...........151
-OL,15,GKaufmann will zu "Let's Dance".....156
+OL,15,G...................................156
 OL,16,CWETTER  > 180Q,,,,,,,,,,,,,,,,,,,,,,,,
 OL,17,GWolken & Regen bestimmen das Bild..181
 OL,18,GKalt und wechselhaft ins neue Jahr.183
@@ -86,7 +115,7 @@ OL,22,C]DMBis zu 70% sparen auf Zahnersatz 443
 OL,23,
 OL,24,ASchlagzeilen   Bvor   CWetter    FSport
 FL,112,112,180,200,8FF,100
-PN,11004
+PN,11005
 SC,0004
 PS,8240
 CT,8,T
@@ -98,13 +127,13 @@ OL,5,G
 OL,6,CNEWS    > 112Q,,,,,,,,,,,,,,,,,,,,,,,,
 OL,7,GUN-Sicherheitsrat: Kuba-Sitzung....120
 OL,8,GOtte:Bundeswehr-Tempo zu langsam...121
-OL,9,GLeverkusen: Noch sechs Vermisste...122
+OL,9,GErmittlungen nach Hauseinsturz.....122
 OL,10,GSPD: Keine geheime Kanzlerwahl?....123
 OL,11,GAlle Schlagzeilen..............112/113
 OL,12,GDie aktuellen Lotto-Zahlen.........144
 OL,13,CV.I.P   > 150Q,,,,,,,,,,,,,,,,,,,,,,,,
 OL,14,GRonaldo: Fast 1.000 Tore...........151
-OL,15,GKaufmann will zu "Let's Dance".....156
+OL,15,G...................................156
 OL,16,CWETTER  > 180Q,,,,,,,,,,,,,,,,,,,,,,,,
 OL,17,GWolken & Regen bestimmen das Bild..181
 OL,18,GKalt und wechselhaft ins neue Jahr.183
