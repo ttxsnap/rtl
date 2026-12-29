@@ -3,9 +3,9 @@ PN,38501
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]WppF\]Wp0A\]W0  \E]GSingleb|rse f}r
-OL,2,D]W=vF\]Wj A\]Wu0 \E]Gjedermann.....570
-OL,3,D]W  F\]W  A\]W   \U####################
+OL,1,D]WppF\]Wp0A\]W0  \A]GBelausch mich wie
+OL,2,D]W=vF\]Wj A\]Wu0 \A]Gich komme.....700
+OL,3,D]W  F\]W  A\]W   \Q####################
 OL,4,CNeue Geschichten vom Pumuckl (UT)  1/6
 OL,5,G                       Do 31.12.C05:40
 OL,6,G                                C
@@ -14,14 +14,14 @@ OL,8,C
 OL,9,GEders Freund Michi will zum Karneval
 OL,10,Ggehen. Er bittet Eder, am Abend bei
 OL,11,Gden Kindern nach dem Rechten zu sehen.
-OL,12,GPumuckl ist nur interessiert an Kon-
-OL,13,Grad, dem unsichtbaren Freund von Mi-
-OL,14,Gchis Stieftochter. Doch als er mitbe-
-OL,15,Gkommt, dass deren Freunde nicht an un-
-OL,16,Gsichtbare Wesen glauben, mischt
-OL,17,GPumuckl den Abend geh|rig auf. Am
-OL,18,GEnde sind alle zerstritten, auch Michi
-OL,19,Gund Eder. Pumuckl hat ein schlechtes
+OL,12,GPumuckl ist nur interessiert an
+OL,13,GKonrad, dem unsichtbaren Freund von
+OL,14,GMichis Stieftochter. Doch als er
+OL,15,Gmitbekommt, dass deren Freunde nicht
+OL,16,Gan unsichtbare Wesen glauben, mischt
+OL,17,GPumuckl den Abend geh|rig auf. Am Ende
+OL,18,Gsind alle zerstritten, auch Michi und
+OL,19,GEder. Pumuckl hat ein schlechtes
 OL,20,GGewissen. Wie kann er das nur wieder
 OL,21,Ghinbiegen?
 OL,22,A]GMDeine KI zum Reden - ruf an!....530G
@@ -32,9 +32,9 @@ PN,38502
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]WppF\]Wp0A\]W0  \E]GSingleb|rse f}r
-OL,2,D]W=vF\]Wj A\]Wu0 \E]Gjedermann.....570
-OL,3,D]W  F\]W  A\]W   \U####################
+OL,1,D]WppF\]Wp0A\]W0  \A]GBelausch mich wie
+OL,2,D]W=vF\]Wj A\]Wu0 \A]Gich komme.....700
+OL,3,D]W  F\]W  A\]W   \Q####################
 OL,4,CNeue Geschichten vom Pumuckl (UT)  2/6
 OL,5,G                       Do 31.12.C06:05
 OL,6,G                                C
@@ -42,16 +42,16 @@ OL,7,CPumuckl und die Spinne
 OL,8,C
 OL,9,GEders Jugendliebe Franziska taucht in
 OL,10,Gder Werkstatt auf. Als sie gemeinsam
-OL,11,Gausgehen, will Eder den eifers}chti-
-OL,12,Ggen Pumuckl mit einer Tafel Schokolade
+OL,11,Gausgehen, will Eder den eifers}chtigen
+OL,12,GPumuckl mit einer Tafel Schokolade
 OL,13,Gvers|hnlich stimmen. Doch dann taucht
 OL,14,Geine Spinne auf! Pumuckl braucht Eders
-OL,15,GHilfe. Entgegen der Abmachung st|rt
-OL,16,Ger ihn ihm Restaurant. Eder kommt in
-OL,17,Gdie Werkstatt. Doch die Spinne ist
-OL,18,Gweg. Hat Pumuckl gelogen? Und wie
-OL,19,Gbringt Florian seiner Jugendfreundin
-OL,20,Gbei, dass ein Kobold bei ihm wohnt?
+OL,15,GHilfe. Entgegen der Abmachung st|rt er
+OL,16,Gihn ihm Restaurant. Eder kommt in die
+OL,17,GWerkstatt. Doch die Spinne ist weg.
+OL,18,GHat Pumuckl gelogen? Und wie bringt
+OL,19,GFlorian seiner Jugendfreundin bei,
+OL,20,Gdass ein Kobold bei ihm wohnt?
 OL,21,G
 OL,22,A]GMSpannende Flirtkontakte.........571G
 OL,23,
@@ -76,12 +76,12 @@ OL,12,Gaufstehen! Doch als Pumuckl den Wecker
 OL,13,Gfalsch stellt, klingelt dieser mitten
 OL,14,Gin der Nacht. Pumuckl versucht alles,
 OL,15,Gum Eder zum Skifahren zu bewegen. Doch
-OL,16,Gschlie~lich }bermannt beide die M}-
-OL,17,Gdigkeit. Sie verschlafen. Pumuckl ist
-OL,18,Gtraurig. Er wollte so gerne Skifahren!
-OL,19,GZum Gl}ck hat Eder eine Idee, wie das
-OL,20,Gdoch noch klappen k|nnte.
-OL,21,G
+OL,16,Gschlie~lich }bermannt beide die
+OL,17,GM}digkeit. Sie verschlafen. Pumuckl
+OL,18,Gist traurig. Er wollte so gerne
+OL,19,GSkifahren! Zum Gl}ck hat Eder eine
+OL,20,GIdee, wie das doch noch klappen
+OL,21,Gk|nnte.
 OL,22,A]GMDeine KI zum Reden - ruf an!....530G
 OL,23,
 OL,24,      A            B            C
@@ -98,19 +98,19 @@ OL,5,G                       Do 31.12.C06:55
 OL,6,G                       Fr 01.01.C07:00
 OL,7,CPumuckl feiert Silvester
 OL,8,C
-OL,9,GSilvester: Pumuckl kann es kaum erwar-
-OL,10,Gten, bis Mitternacht ist. Eder freut
-OL,11,Gsich auf einen gem}tlichen Abend mit
-OL,12,Gdem Kobold. Doch er hat die Rechnung
-OL,13,Gohne seine Freunde gemacht. Aus Sorge,
-OL,14,GEder k|nne vereinsamen, laden sie ihn
-OL,15,Gzum Essen ein. Als sie dann auch noch
-OL,16,GPumuckls Existenz in Frage stellen,
-OL,17,Gmischen beide den Silvesterabend auf.
-OL,18,GZufrieden sto~en Pumuckl und Eder auf
-OL,19,Gdas neue Jahr an. Ein Jahr voller
-OL,20,GSchabernack und Pumuckl-Spa~.
-OL,21,G
+OL,9,GSilvester: Pumuckl kann es kaum
+OL,10,Gerwarten, bis Mitternacht ist. Eder
+OL,11,Gfreut sich auf einen gem}tlichen Abend
+OL,12,Gmit dem Kobold. Doch er hat die
+OL,13,GRechnung ohne seine Freunde gemacht.
+OL,14,GAus Sorge, Eder k|nne vereinsamen,
+OL,15,Gladen sie ihn zum Essen ein. Als sie
+OL,16,Gdann auch noch Pumuckls Existenz in
+OL,17,GFrage stellen, mischen beide den
+OL,18,GSilvesterabend auf. Zufrieden sto~en
+OL,19,GPumuckl und Eder auf das neue Jahr an.
+OL,20,GEin Jahr voller Schabernack und
+OL,21,GPumuckl-Spa~.
 OL,22,A]GMSpannende Flirtkontakte.........571G
 OL,23,
 OL,24,      A            B            C
@@ -132,12 +132,12 @@ OL,10,Gist ganz aufgeregt, doch eine laute
 OL,11,GHundebesitzerin, ein Taucher in Eders
 OL,12,GAngelschnur, ein hungriger Hund und
 OL,13,Gstreitende Kinder tr}ben die Idylle
-OL,14,Gauf dem Land. Als Pumuckl dann pl|tz-
-OL,15,Glich einen Fisch am Haken hat, ger{t
-OL,16,Ger auch noch in Lebensgefahr. Eder
-OL,17,Gmuss ihn retten. Sie haben den Fisch
-OL,18,Ggefangen, doch Pumuckl zweifelt, als
-OL,19,GEder erkl{rt, was er mit dem Fisch
+OL,14,Gauf dem Land. Als Pumuckl dann
+OL,15,Gpl|tzlich einen Fisch am Haken hat,
+OL,16,Gger{t er auch noch in Lebensgefahr.
+OL,17,GEder muss ihn retten. Sie haben den
+OL,18,GFisch gefangen, doch Pumuckl zweifelt,
+OL,19,Gals Eder erkl{rt, was er mit dem Fisch
 OL,20,Gjetzt vorhat.
 OL,21,G
 OL,22,A]GMDeine KI zum Reden - ruf an!....530G
@@ -157,18 +157,18 @@ OL,6,G                                C
 OL,7,CPumuckl wird verzaubert
 OL,8,C
 OL,9,GEder wird von der Vermieterin Frau
-OL,10,GKorbmann um Hilfe gebeten, einen ka-
-OL,11,Gputten K}chenschrank bei den Bahn-
-OL,12,Gm}llers zu reparieren. Das junge, ur-
-OL,13,Glaubsbereite Paar wirkt nerv|s, als
-OL,14,Gdie Vermieterin samt Eder in der Woh-
-OL,15,Gnung steht. Pumuckl entdeckt ein Kla-
-OL,16,Gvier - und ist kurz darauf nicht mehr
-OL,17,Gunsichtbar! Ist er verzaubert? Als
-OL,18,Gdann auch noch ungenehmigte Untermie-
-OL,19,Gter in der T}r stehen, ist das Chaos
-OL,20,Gkomplett. Kann Eder Pumuckl rechtzei-
-OL,21,Gtig retten?
+OL,10,GKorbmann um Hilfe gebeten, einen
+OL,11,Gkaputten K}chenschrank bei den
+OL,12,GBahnm}llers zu reparieren. Das junge,
+OL,13,Gurlaubsbereite Paar wirkt nerv|s, als
+OL,14,Gdie Vermieterin samt Eder in der
+OL,15,GWohnung steht. Pumuckl entdeckt ein
+OL,16,GKlavier - und ist kurz darauf nicht
+OL,17,Gmehr unsichtbar! Ist er verzaubert?
+OL,18,GAls dann auch noch ungenehmigte
+OL,19,GUntermieter in der T}r stehen, ist das
+OL,20,GChaos komplett. Kann Eder Pumuckl
+OL,21,Grechtzeitig retten?
 OL,22,A]GMSpannende Flirtkontakte.........571G
 OL,23,
 OL,24,      A            B            C
