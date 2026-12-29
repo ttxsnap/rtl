@@ -1,6 +1,6 @@
 DE,RTL Television
 PN,74201
-SC,0001
+SC,0000
 PS,8240
 CT,8,T
 OL,1,W   6 h$`h     E
@@ -27,6 +27,33 @@ OL,21,E]G        M09005- 24 00 53
 OL,22,
 OL,23,                1,99E/Min.    -w-
 PN,74202
+SC,0001
+PS,8240
+CT,8,T
+OL,1,W   6 h$`h     E
+OL,2,W  z  (zt ("4  GSexy Girls,21+,diskret
+OL,3,W h% #row5 h (0 Gund professionell!
+OL,4,W b " {|;1  d (0F]@  09005- 24 00 32
+OL,5,W ht0`h}r "  1 C
+OL,6,W j=.-$  4 E20+, unkompliziert
+OL,7,W j5~? "7x&  4b Gund stelle keine
+OL,8,W "iq#$%`. h!! EFragen! Ich bringe
+OL,9,W  | )x}pp4 !a Gdich um den Verstand!
+OL,10,W  o7~58 *G]E  09005- 24 00 33
+OL,11,W   ki5}5 C
+OL,12,W    uk5 EOV-Expertin bringt
+OL,13,W   ~owj  GDich sicher zum Finale
+OL,14,W  ~j  EIhre Lippen sind der
+OL,15,W zo7  Greine Wahnsinn
+OL,16,W w+/////'e>u F]@  09005- 24 00 34
+OL,17,M Sch}chtern war gestern! Schnell rei~e
+OL,18,
+OL,19,M ich (20+) meine Klamotten vom Leib!
+OL,20,
+OL,21,E]G        M09005- 24 00 53
+OL,22,
+OL,23,                1,99E/Min.    -w-
+PN,74203
 SC,0002
 PS,8240
 CT,8,T
