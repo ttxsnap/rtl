@@ -1,28 +1,58 @@
 DE,RTL Television
-PN,53800
-SC,0000
+PN,53801
+SC,0001
 PS,8240
+CT,8,T
 OL,1,D]WppF\]Wp0A\]W0  \
 OL,2,D]W=vF\]Wj A\]Wu0 \
 OL,3,D]W  F\]W  A\]W   \
-OL,4,C                                   1/1
-OL,5,C                       Fr 01.01.C15:50
-OL,6,G                       So 03.01.C09:20
-OL,7,CIce Age (UT)
+OL,4,C                                   1/2
+OL,5,C                       Fr 01.01.C17:10
+OL,6,G                                C
+OL,7,CMinions (UT)
 OL,8,C
-OL,9,GZu Beginn der Eiszeit geraten das
-OL,10,Gsture Mammut Manfred, das ungehobelte
-OL,11,GFaultier Sid, der verschlagene
-OL,12,GS{belzahntiger Diego und Scrat, eine
-OL,13,GMischung aus Eichh|rnchen und Ratte in
-OL,14,Gschier unvorstellbare Abenteuer.
-OL,15,GManny, Sid und Diego sollen das
-OL,16,Gzuf{llig gerettete Menschenkind Roshan
-OL,17,Gzu dessen Familie zur}ckbringen. Da
-OL,18,Gist es nicht gerade hilfreich, dass
-OL,19,GScrat eine riesige Lawine ausl|st und
-OL,20,GDiego mit Roshan B|ses im Schilde
-OL,21,Gf}hrt.
+OL,9,GEs ist die Bestimmung der Minions, im-
+OL,10,Gmer dem schlimmsten B|sewicht zu die-
+OL,11,Gnen. Leider haben die kleinen, treuen
+OL,12,GHelferlein nicht immer ein gl}ckli-
+OL,13,Gches H{ndchen, den auserw{hlten
+OL,14,GSchurken am Leben zu halten. Nach Jah-
+OL,15,Gren vergeblicher Suche finden Stuart,
+OL,16,GKevin und Bob in Scarlett Overkill,
+OL,17,Gder ersten weiblichen Superschurkin,
+OL,18,Gendlich ihren "neuen Meister". Die
+OL,19,GLady beauftragt sie, die ber}hmten
+OL,20,GKronjuwelen aus dem Buckingham Palace
+OL,21,Gzu stehlen.
+OL,22,A]GMDer ganze Text im ]berblick.....101
+OL,23,
+OL,24,      CWetter             FWerbung
+FL,538,538,180,891,8FF,100
+PN,53802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]WppF\]Wp0A\]W0  \
+OL,2,D]W=vF\]Wj A\]Wu0 \
+OL,3,D]W  F\]W  A\]W   \
+OL,4,C                                   2/2
+OL,5,C                       So 03.01.C10:45
+OL,6,G                                C
+OL,7,CMinions (UT)
+OL,8,C
+OL,9,GEs ist die Bestimmung der Minions, im-
+OL,10,Gmer dem schlimmsten B|sewicht zu die-
+OL,11,Gnen. Leider haben die kleinen, treuen
+OL,12,GHelferlein nicht immer ein gl}ckli-
+OL,13,Gches H{ndchen, den auserw{hlten
+OL,14,GSchurken am Leben zu halten. Nach Jah-
+OL,15,Gren vergeblicher Suche finden Stuart,
+OL,16,GKevin und Bob in Scarlett Overkill,
+OL,17,Gder ersten weiblichen Superschurkin,
+OL,18,Gendlich ihren "neuen Meister". Die
+OL,19,GLady beauftragt sie, die ber}hmten
+OL,20,GKronjuwelen aus dem Buckingham Palace
+OL,21,Gzu stehlen.
 OL,22,A]GMDer ganze Text im ]berblick.....101
 OL,23,
 OL,24,      CWetter             FWerbung
