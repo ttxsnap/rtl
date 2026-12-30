@@ -1,6 +1,6 @@
 DE,RTL Television
 PN,73201
-SC,0001
+SC,0000
 PS,8240
 CT,8,T
 OL,1,C]A11896-SOFORTKONTAKTE:ANRUF ODER SMS
@@ -29,6 +29,35 @@ OL,23,A]BSende auchCSUSANNEBanC11896B*
 OL,24,Azur}ck       Bvor       CFun       FFun
 FL,731,733,800,700,8FF,100
 PN,73202
+SC,0001
+PS,8240
+CT,8,T
+OL,1,C]A11896-SOFORTKONTAKTE:ANRUF ODER SMS
+OL,2,   RUF AN ODER SENDE DEN NAMEN ANB11896
+OL,3,                1,99E/Min.    -w-
+OL,4,
+OL,5, ]DUnzufriedene Hausfrau, oft allein,
+OL,6, ]Dsucht  Sex-Abenteuer o. Verpflichtung
+OL,7, ] \ AuskunftC11896GverlangeCJUTTAA*
+OL,8,A]#BSende auchCJUTTABanC11896B*
+OL,9,
+OL,10,C]DHei~e Lady wartet im Schlafzimmer.
+OL,11,C]DLass sie nicht warten!
+OL,12,C] \GAuskunftC11896GverlangeCILSEA*
+OL,13,A]#BSende auchCILSEBanC11896B*
+OL,14,
+OL,15, ]DFrauen im hei~en Doppel: Jung(20+) &
+OL,16, ]Dreif,40+, sind offen f}r Neues!
+OL,17, ] \ AuskunftC11896GverlangeCMIAA*
+OL,18,A]#BSende auchCMIABanC11896B*
+OL,19,
+OL,20,C]DSTAR,32:Sehr neugierig auf ausgefall.
+OL,21,C]DSpass mit Natursekt
+OL,22,C] \GAuskunftC11896GverlangeCSUSANNEA*]
+OL,23,A]BSende auchCSUSANNEBanC11896B*
+OL,24,Azur}ck       Bvor       CFun       FFun
+FL,731,733,800,700,8FF,100
+PN,73203
 SC,0002
 PS,8240
 CT,8,T
