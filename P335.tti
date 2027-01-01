@@ -1,28 +1,58 @@
 DE,RTL Television
-PN,33500
-SC,0000
+PN,33501
+SC,0001
 PS,8240
-OL,1,D]WppF\]Wp0A\]W0  \E]Gin die Kiste f}r
-OL,2,D]W=vF\]Wj A\]Wu0 \E]Gnur 99ct/SMS 790
-OL,3,D]W  F\]W  A\]W   \U####################
-OL,4,C                                   1/1
-OL,5,C                       Fr 01.01.C10:45
+CT,8,T
+OL,1,D]WppF\]Wp0A\]W0  \D]FKartenleger,G
+OL,2,D]W=vF\]Wj A\]Wu0 \D]FHellseher ab S.410
+OL,3,D]W  F\]W  A\]W   \T####################
+OL,4,C                                   1/2
+OL,5,C                       Fr 01.01.C17:10
 OL,6,G                                C
-OL,7,CVaiana (UT)
+OL,7,CMinions (UT)
 OL,8,C
-OL,9,GDie junge Vaiana ist die Tochter des
-OL,10,GStammesh{uptlings einer polynesischen
-OL,11,GInsel. Als die Fischer ihrer Heimat
-OL,12,Gkeine Fische mehr fangen, erf{hrt
-OL,13,GVaiana, dass diese Plage durch den
-OL,14,GHalbgott Maui verursacht wurde, der
-OL,15,Gdas Herz der G|ttin Te Fiti gestohlen
-OL,16,Ghat. Vaiana begibt sich auf eine Reise
-OL,17,G}bers Meer, um Maui, der sich in ver-
-OL,18,Gschiedene Tiere verwandeln kann, dazu
-OL,19,Gzu bewegen, das gestohlene Herz zu-
-OL,20,Gr}ckzugeben.
-OL,21,G
+OL,9,GEs ist die Bestimmung der Minions, im-
+OL,10,Gmer dem schlimmsten B|sewicht zu die-
+OL,11,Gnen. Leider haben die kleinen, treuen
+OL,12,GHelferlein nicht immer ein gl}ckli-
+OL,13,Gches H{ndchen, den auserw{hlten
+OL,14,GSchurken am Leben zu halten. Nach Jah-
+OL,15,Gren vergeblicher Suche finden Stuart,
+OL,16,GKevin und Bob in Scarlett Overkill,
+OL,17,Gder ersten weiblichen Superschurkin,
+OL,18,Gendlich ihren "neuen Meister". Die
+OL,19,GLady beauftragt sie, die ber}hmten
+OL,20,GKronjuwelen aus dem Buckingham Palace
+OL,21,Gzu stehlen.
+OL,22,G]DMDeine KI-Freunde spenden Trost!.530G
+OL,23,
+OL,24,   Azur}ck       Bvor       FVIP-News
+FL,334,336,335,150,8FF,100
+PN,33502
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]WppF\]Wp0A\]W0  \D]FKartenleger,G
+OL,2,D]W=vF\]Wj A\]Wu0 \D]FHellseher ab S.410
+OL,3,D]W  F\]W  A\]W   \T####################
+OL,4,C                                   2/2
+OL,5,C                       So 03.01.C10:50
+OL,6,G                                C
+OL,7,CMinions (UT)
+OL,8,C
+OL,9,GEs ist die Bestimmung der Minions, im-
+OL,10,Gmer dem schlimmsten B|sewicht zu die-
+OL,11,Gnen. Leider haben die kleinen, treuen
+OL,12,GHelferlein nicht immer ein gl}ckli-
+OL,13,Gches H{ndchen, den auserw{hlten
+OL,14,GSchurken am Leben zu halten. Nach Jah-
+OL,15,Gren vergeblicher Suche finden Stuart,
+OL,16,GKevin und Bob in Scarlett Overkill,
+OL,17,Gder ersten weiblichen Superschurkin,
+OL,18,Gendlich ihren "neuen Meister". Die
+OL,19,GLady beauftragt sie, die ber}hmten
+OL,20,GKronjuwelen aus dem Buckingham Palace
+OL,21,Gzu stehlen.
 OL,22,G]DMDeine KI-Freunde spenden Trost!.530G
 OL,23,
 OL,24,   Azur}ck       Bvor       FVIP-News
