@@ -2,9 +2,9 @@ DE,RTL Television
 PN,30700
 SC,0000
 PS,8240
-OL,1,D]WppF\]Wp0A\]W0  \A]GChatten, Flirten
-OL,2,D]W=vF\]Wj A\]Wu0 \A]Gund Daten.....800
-OL,3,D]W  F\]W  A\]W   \Q####################
+OL,1,D]WppF\]Wp0A\]W0  \
+OL,2,D]W=vF\]Wj A\]Wu0 \
+OL,3,D]W  F\]W  A\]W   \
 OL,4,CTV-PROGRAMMD]GSa 02.01. \         G1/1C
 OL,5,G
 OL,6,G18:45 RTL Aktuell..................110
@@ -14,9 +14,9 @@ OL,9,G      Geschichten..................315
 OL,10,G
 OL,11,G20:15 Beetlejuice Beetlejuice (UT)
 OL,12,G
-OL,13,G22:15 Operation Fortune (UT).......336
+OL,13,G22:15 Operation Fortune (UT).......333
 OL,14,G
-OL,15,G00:15 A Working Man (UT)...........337
+OL,15,G00:15 A Working Man (UT)...........334
 OL,16,G
 OL,17,G
 OL,18,G
